@@ -1,245 +1,137 @@
 {
-  "updated": "2026-11-30 17:48:15 UTC",
-  "news": [
-    {
-      "title": "Will AI Break Cryptography This Week?",
-      "description": "[SCHNEIER] Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "date": "2026-11-30T17:45:16Z"
-    },
-    {
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "description": "[FEEDS] A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8...",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "date": "2026-11-30T16:38:52Z"
-    },
-    {
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "description": "[ISC] There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that...",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "date": "2026-11-30T16:34:34Z"
-    },
-    {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "description": "[BLEEPINGCOMPUTER] Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "date": "2026-11-30T16:20:14Z"
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "description": "[FEEDS] A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its...",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "date": "2026-11-30T16:02:56Z"
-    },
-    {
-      "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "description": "[FEEDS] A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production...",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "date": "2026-11-30T15:16:38Z"
-    },
-    {
-      "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice",
-      "description": "[BLEEPINGCOMPUTER] AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how...",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "date": "2026-11-30T15:01:11Z"
-    },
-    {
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "description": "[BLEEPINGCOMPUTER] Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "date": "2026-11-30T13:08:08Z"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "description": "[BLEEPINGCOMPUTER] An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "date": "2026-11-30T12:39:54Z"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "description": "[FEEDS] A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the...",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "date": "2026-11-30T12:23:02Z"
-    },
-    {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "description": "[FEEDS] China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by...",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "date": "2026-11-30T12:04:14Z"
-    },
-    {
-      "title": "Reclaiming AI for the Public Good",
-      "description": "[SCHNEIER] This essay originally appeared as part of a round table discussion in The MIT Press. How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "date": "2026-11-30T12:03:29Z"
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "description": "[BLEEPINGCOMPUTER] One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "date": "2026-11-30T11:24:10Z"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "description": "[FEEDS] RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the...",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "date": "2026-11-30T10:43:14Z"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "description": "[BLEEPINGCOMPUTER] Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "date": "2026-11-30T10:10:14Z"
-    },
-    {
-      "title": "Rajya Sabha Data Breach: Hacker Group Claims MPs' Health Cards, Tax Records & Confidential Papers Allegedly Leaked",
-      "description": "[FREE PRESS JOURNAL] Hacker group Evil Markhors claims to have leaked 10 GB of Rajya Sabha data, including MPs",
-      "url": "https://www.freepressjournal.in/tech/rajya-sabha-data-breach-hacker-group-claims-mps-health-cards-tax-records-confidential-papers-allegedly-leaked",
-      "date": "2026-11-30T05:44:43Z"
-    },
-    {
-      "title": "AI hackers strike SAT administrator College Board, exposing student information as financial aid portal goes dark",
-      "description": "[THE ECONOMIC TIMES] The College Board is currently looking into a cybersecurity breach affecting user accounts and personal information. Hackers allegedly used an AI tool called ARTEX to gain unauthorized access to the systems. This breach has disrupted the College...",
-      "url": "https://economictimes.indiatimes.com/world/us/ai-hackers-strike-sat-administrator-college-board-exposing-student-information-as-financial-aid-portal-goes-dark/articleshow/136282754.cms",
-      "date": "2026-11-30T05:17:00Z"
-    },
-    {
-      "title": "Australia's financial system faces mounting cybersecurity risks amid AI advances",
-      "description": "[FIRSTPOST] Australia's central bank has warned that artificial intelligence is making cyberattacks more sophisticated, raising concerns about the resilience of the country's financial system. The warning comes as Elon Musk draws attention to unverified claims...",
-      "url": "https://www.firstpost.com/tech/australias-financial-system-faces-mounting-cybersecurity-risks-amid-ai-advances-14063517.html",
-      "date": "2026-11-30T04:54:21Z"
-    },
-    {
-      "title": "Rajya Sabha Data Breach: Hackers Allegedly Leak MPs' Personal Details And Health Records",
-      "description": "[TIMES NOW] A hacker group claims to have stolen nearly 10GB of Rajya Sabha data, including MPs' attendance and health documents. Assam Rifles and GAIL are also allegedly targeted, raising fresh cybersecurity concerns., Technology & Science, Times Now",
-      "url": "https://www.timesnownews.com/technology-science/rajya-sabha-data-breach-hackers-allegedly-leak-mps-personal-details-and-health-records-article-156586492",
-      "date": "2026-11-30T04:44:54Z"
-    },
-    {
-      "title": "Buda crypto exchange discloses data breach affecting nearly 190,000 people",
-      "description": "[CRYPTO NEWS] Crypto exchange Buda has disclosed a security breach affecting nearly 190,000 people across Chile, Colombia, and Peru after an external accounting system intrusion.",
-      "url": "https://crypto.news/buda-crypto-exchange-discloses-data-breach-affecting-nearly-190000-people/",
-      "date": "2026-11-30T04:17:00Z"
-    },
-    {
-      "title": "Rajya Sabha data breach reported, hackers allegedly put sensitive info online",
-      "description": "[INDIA TODAY] A hacker group, Evil Markhors, claims to have stolen data from the Rajya Sabha. The group says that it has obtained sensitive information including private documents of MPs and posted it online.",
-      "url": "https://www.indiatoday.in/technology/news/story/rajya-sabha-data-breach-reported-hackers-allegedly-put-sensitive-info-online-3050013-2026-11-30",
-      "date": "2026-11-30T04:03:27Z"
-    },
-    {
-      "title": "TNB: Smart meters equipped with cybersecurity features to prevent tampering",
-      "description": "[MALAY MAIL] KUALA LUMPUR, Nov 30 \u2014 Smart meters installed by Tenaga Nasional Berhad (TNB) come with cybersecurity features and undergo assessment and testing against technical standards to...",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/tnb-smart-meters-equipped-with-cybersecurity-features-to-prevent-tampering/245309",
-      "date": "2026-11-30T03:54:00Z"
-    },
-    {
-      "title": "Tech hiring in India may grow 12",
-      "description": "[THE ECONOMIC TIMES] India\u2019s technology hiring is expected to grow 12-15% in 2027, driven by demand for specialist skills in AI, cloud, cybersecurity and data engineering, according to a Quess Corp report. Global capability centres (GCCs) are expected to remain a key...",
-      "url": "https://economictimes.indiatimes.com/jobs/fresher/tech-hiring-in-india-may-grow-12-15-in-2027-led-by-gccs/articleshow/136280548.cms",
-      "date": "2026-11-30T03:34:14Z"
-    },
-    {
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33558",
-      "date": "2026-11-30T02:00:03Z"
-    },
-    {
-      "title": "Cook County court website down after cybersecurity incident last week",
-      "description": "[CHICAGO SUN-TIMES] The Cook County Circuit Court clerk said proceedings will move forward with paper documentation, and there doesn't appear to be a leak of personal information, according to a news release.",
-      "url": "https://chicago.suntimes.com/illinois/2026/11/29/cook-county-court-website-down-after-cybersecurity-incident-last-week",
-      "date": "2026-11-29T23:02:24Z"
-    },
-    {
-      "title": "Anthropic engineer sparks AI cybersecurity panic with vague cryptography post",
-      "description": "[NEW YORK POST] A top engineer at AI giant Anthropic sparked panic over the weekend with a vague post about cryptography amid fears AI could trigger global chaos through accessing banking encryption.",
-      "url": "https://nypost.com/2026/11/29/tech/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/",
-      "date": "2026-11-29T21:55:43Z"
-    },
-    {
-      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-      "description": "[ISC] The \"SANS 2026 Holiday Hack Challenge&#xe2;&#x201e;&#xa2;: The Pyramid on the Ice\" is now open and can be found here.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33544",
-      "date": "2026-11-29T09:24:12Z"
-    },
-    {
-      "title": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-      "description": "[ISC] YARA-X&&#x23;x26;&#x23;39&&#x23;x26;&#x23;x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33542",
-      "date": "2026-11-29T09:23:32Z"
-    },
-    {
-      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-      "description": "[ISC] Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33540",
-      "date": "2026-11-29T09:21:14Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "description": "[SCHNEIER] The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "date": "2026-11-27T22:01:25Z"
-    },
-    {
-      "title": "Recent Outages Have Economic Causes",
-      "description": "[SCHNEIER] This essay originally appeared in The Guardian. It&#8217;s an expanded version of the one I posted as &#8220;We Get the Infrastructure We Pay For.&#8221; It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "date": "2026-11-27T12:02:23Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-27T12:00:00Z"
-    },
-    {
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "description": "[SCHNEIER] Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "date": "2026-11-25T12:07:21Z"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-25T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33554",
-      "date": "2026-11-25T02:00:03Z"
-    },
-    {
-      "title": "We Get the Infrastructure We Pay For",
-      "description": "[SCHNEIER] This essay originally appeared as part of a round table in The Free Press entitled &#8220;Is America\u2019s Infrastructure Under Attack?&#8221; Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace....",
-      "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-      "date": "2026-11-24T12:06:50Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp; CVE-2026-132165 Drupal...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-24T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability &nbsp;CVE-2026-134624 N-able Mail Assure...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-23T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-20T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-18T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-11-30 23:54 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "Imperva.com"
+            },
+            "author": "Shaked Vax",
+            "title": "The Management-Plane Blind Spot",
+            "description": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security On November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers didn\u2019t bother trying to break the data plane. They went straig\u2026",
+            "url": "https://www.imperva.com/blog/the-management-plane-blind-spot/",
+            "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+            "publishedAt": "2026-11-29T23:43:22Z",
+            "content": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security\r\nOn November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers d\u2026 [+9250 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Imperva.com"
+            },
+            "author": "Shaked Vax",
+            "title": "Two Breaches, One Day: How Secure Are the Keys in Your Management APIs?",
+            "description": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security On November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers didn\u2019t bother trying to break the data plane. They went straig\u2026",
+            "url": "https://www.imperva.com/blog/two-breaches-one-day-how-secure-are-the-keys-in-your-management-apis/",
+            "urlToImage": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+            "publishedAt": "2026-11-29T23:43:22Z",
+            "content": "What the Cloud WAF and Azure API Management Incidents Teach Us About API Security\r\nOn November 19, 2026, two major security incidents converged around the exact same architectural lesson: attackers d\u2026 [+9250 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "pymnts.com"
+            },
+            "author": "PYMNTS",
+            "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
+            "description": "Coinbase says it has uncovered no proof that artificial intelligence advances threaten the security of its customers\u2019 assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the science u\u2026",
+            "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+            "urlToImage": "https://www.pymnts.com/wp-content/uploads/2022/10/PYMNTS_2022_open_graph_1280x720.jpg",
+            "publishedAt": "2026-11-29T22:55:18Z",
+            "content": "Coinbase says it has uncovered no proof that artificial intelligence advances threaten the security of its customers assets.The cryptocurrency exchange issued this statement Saturday (Nov. 28) in res\u2026 [+2690 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "pymnts.com"
+            },
+            "author": "PYMNTS",
+            "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
+            "description": "Coinbase says it has uncovered no proof that artificial intelligence (AI) advances threaten the security of its customers\u2019 assets. \u00a0 The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the sc\u2026",
+            "url": "https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+            "urlToImage": "https://www.pymnts.com/wp-content/uploads/2022/10/PYMNTS_2022_open_graph_1280x720.jpg",
+            "publishedAt": "2026-11-29T22:55:18Z",
+            "content": "Coinbase says it has uncovered no proof that artificial intelligence (AI) advances threaten the security of its customers\u2019 assets.\r\nThe cryptocurrency exchange issued this statement Saturday (Nov. 28\u2026 [+2715 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Anthony Blair",
+            "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography",
+            "description": "\"Does anyone at Anthropic understand how to actually communicate with human beings?\" one social media user wrote.",
+            "url": "https://nypost.com/2026/11/29/us-news/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150394402.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-11-29T21:55:43Z",
+            "content": "A top engineer at AI giant Anthropic sparked panic on Sunday after he made a vague post about cryptography amid rumors AI could be on the verge of cracking protocols that have secured the internet fo\u2026 [+2562 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Anthony Blair",
+            "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography",
+            "description": "\"Does anyone at Anthropic understand how to actually communicate with human beings?\" one social media user wrote.",
+            "url": "https://nypost.com/2026/11/29/tech/anthropic-engineer-sparks-ai-cybersecurity-panic-with-vague-cryptography-post/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150394402.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-11-29T21:55:43Z",
+            "content": "A top engineer at AI giant Anthropic sparked panic on Sunday after he made a vague post about cryptography amid rumors AI could be on the verge of cracking protocols that have secured the internet fo\u2026 [+2545 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Mahendra Yadav",
+            "title": "Setting up AI at home? What to know about hardware, servers and security",
+            "description": "Harnessing the power of AI on personal computers is now feasible with appropriate tools and configurations. To get started, evaluate your hardware's performance and the software needed to meet your project ambitions. Clearly articulating the tasks your AI nee\u2026",
+            "url": "https://timesofindia.indiatimes.com/technology/aiq/setting-up-ai-at-home-what-to-know-about-hardware-servers-and-security/articleshow/136275997.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136276006/136276006.jpg",
+            "publishedAt": "2026-11-29T21:54:06Z",
+            "content": "Running an AI model on a home computer is now relatively straightforward. Tools such as Ollama allow users to download models and run them through a terminal, without relying on a cloud service for e\u2026 [+13629 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Theeconomiccollapseblog.com"
+            },
+            "author": "Michael",
+            "title": "The U.S. Government Has Developed A Plan For A Catastrophic Level 5 \u201cBlack\u201d Cyberattack",
+            "description": "Are they expecting some sort of catastrophic cyberattack to happen soon? The U.S. has formulated a response strategy for a Level 5 \u201cBlack\u201d cyberattack\u2014its highest threat designation\u2014to address cascading failures across power grids, water, finance, communicati\u2026",
+            "url": "http://theeconomiccollapseblog.com/the-u-s-government-has-developed-a-plan-for-a-catastrophic-level-5-black-cyberattack/",
+            "urlToImage": "http://theeconomiccollapseblog.com/wp-content/uploads/2026/11/Snip20261129_1.png",
+            "publishedAt": "2026-11-29T21:00:47Z",
+            "content": "Are they expecting some sort of catastrophic cyberattack to happen soon? The U.S. has formulated a response strategy for a Level 5 \u201cBlack\u201d cyberattackits highest threat designationto address cascadin\u2026 [+8243 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Raw Story"
+            },
+            "author": "Alexander Willis",
+            "title": "'Brace yourselves': Veteran reporter warns Trump just ushered in 'the apocalypse'",
+            "description": "Veteran reporter Alisa Valdes-Rodriguez issued a dire warning Sunday that President Donald Trump\u2019s sweeping deregulation campaign has opened the door to \u201cthe apocalypse\u201d as warning signs pile up at an alarming pace.\"All I can say is brace yourselves,\" Valdes-\u2026",
+            "url": "https://www.rawstory.com/trump-2678565827/",
+            "urlToImage": "https://www.rawstory.com/media-library/image.jpg?id=68799985&width=1200&height=1200&coordinates=333%2C0%2C334%2C0",
+            "publishedAt": "2026-11-29T20:58:28Z",
+            "content": "Veteran reporter Alisa Valdes-Rodriguez issued a dire warning Sunday that President Donald Trumps sweeping deregulation campaign has opened the door to the apocalypse as warning signs pile up at an a\u2026 [+2151 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": null,
+            "title": "Dev7/Micro Stealer Ransomware Plugin (.cryptedmicro) Support Topic",
+            "description": "Page 1 of 3 - Dev7/Micro Stealer Ransomware Plugin (.cryptedmicro) Support Topic - posted in Ransomware Help & Tech Support: \n\nAny files that are encrypted by Dev7/Stealer Ransomware Plugin will be renamed with a .cryptedmicro extension appended to the end of\u2026",
+            "url": "https://www.bleepingcomputer.com/forums/t/817162/dev7micro-stealer-ransomware-plugin-cryptedmicro-support-topic/",
+            "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+            "publishedAt": "2026-11-29T20:53:39Z",
+            "content": "Any files that are encrypted by Dev7/Stealer Ransomware Plugin will be renamed with a .cryptedmicro extension appended to the end of the encrypted data filename.\r\nThe Stealer Ransomware Plugin is use\u2026 [+1118 chars]"
+        }
+    ]
 }
