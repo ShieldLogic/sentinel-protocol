@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-03 09:36:03 UTC",
-  "news": [
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "description": "[FEEDS] A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed...",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "date": "2026-12-03T09:33:45Z"
-    },
-    {
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "description": "[BLEEPINGCOMPUTER] The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "date": "2026-12-03T09:08:34Z"
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "description": "[FEEDS] Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to...",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "date": "2026-12-03T08:56:46Z"
-    },
-    {
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "description": "[BLEEPINGCOMPUTER] Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "date": "2026-12-03T07:25:58Z"
-    },
-    {
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "description": "[FEEDS] The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed...",
-      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "date": "2026-12-03T07:03:36Z"
-    },
-    {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "description": "[FEEDS] JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a...",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "date": "2026-12-03T06:44:42Z"
-    },
-    {
-      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-      "description": "[FEEDS] A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary...",
-      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-      "date": "2026-12-03T05:44:47Z"
-    },
-    {
-      "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "description": "[ISC] &#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;&#x26;#x23&#x26;#x3b;39&#x26;#x3b;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1&#x5d;.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33546",
-      "date": "2026-12-03T03:17:01Z"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33572",
-      "date": "2026-12-03T02:00:03Z"
-    },
-    {
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "description": "[BLEEPINGCOMPUTER] Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "date": "2026-12-02T22:32:39Z"
-    },
-    {
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "description": "[BLEEPINGCOMPUTER] Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "date": "2026-12-02T21:06:22Z"
-    },
-    {
-      "title": "The NSA wants everyone handling vital data to get ready for a postquantum encryption world",
-      "description": "[SCIENTIFIC AMERICAN] While the agency didn\u2019t cite a specific incident, the new advisory comes just days after Anthropic claimed it found an algorithm that could threaten even the most powerful cybersecurity",
-      "url": "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/",
-      "date": "2026-12-02T21:00:00Z"
-    },
-    {
-      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
-      "description": "[BLEEPINGCOMPUTER] A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "date": "2026-12-02T20:57:23Z"
-    },
-    {
-      "title": "It\u2019s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
-      "description": "[CNBC] Cybersecurity is needed now more than ever, and Wall Street is taking notice.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
-      "date": "2026-12-02T20:37:09Z"
-    },
-    {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "description": "[ISC] People who&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on &#x25;&#x25;port:22&#x25;&#x25;...",
-      "url": "https://isc.sans.edu/diary/rss/33570",
-      "date": "2026-12-02T20:15:39Z"
-    },
-    {
-      "title": "Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak",
-      "description": "[THE ECONOMIC TIMES] Bank of India anticipates a need for interest rate hikes as cheap deposits are diminishing. CEO Rajneesh Karnatak highlights that corporate and retail credit growth may remain resilient despite challenges. The bank's loan pricing aligns with repo...",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136396561.cms",
-      "date": "2026-12-02T20:09:00Z"
-    },
-    {
-      "title": "Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak",
-      "description": "[THE ECONOMIC TIMES] Bank of India anticipates a need for interest rate hikes as cheap deposits are diminishing. CEO Rajneesh Karnatak highlights that corporate and retail credit growth may remain resilient despite challenges. The bank's loan pricing aligns with repo...",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
-      "date": "2026-12-02T20:09:00Z"
-    },
-    {
-      "title": "Foxconn hit by data breach as hackers demand $15 million ransom, threaten to leak stolen files on December 19",
-      "description": "[HINDUSTAN TIMES] Foxconn has confirmed that hackers compromised some of its servers after a group called WhiteArmor claimed to steal 55 GB of data.",
-      "url": "https://www.hindustantimes.com/world-news/us-news/foxconn-hit-by-data-breach-as-hackers-demand-15-million-ransom-threaten-to-leak-stolen-files-on-december-19-101796241214045.html",
-      "date": "2026-12-02T20:07:34Z"
-    },
-    {
-      "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
-      "description": "[BLEEPINGCOMPUTER] Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-      "date": "2026-12-02T19:30:57Z"
-    },
-    {
-      "title": "College Board data breach puts students at risk",
-      "description": "[FOX NEWS] College Board confirmed a data breach exposing account information and prompting password resets. Investigators suspect an AI-powered attack framework may have been involved.",
-      "url": "https://www.foxnews.com/tech/college-board-data-breach-puts-students-risk",
-      "date": "2026-12-02T19:30:50Z"
-    },
-    {
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "description": "[TECHCRUNCH] An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "date": "2026-12-02T19:08:06Z"
-    },
-    {
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "description": "[ISC] Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers &#xe2;&#x20ac;&#x201c; whether in the form of identification of vulnerabilities in the Linux...",
-      "url": "https://isc.sans.edu/diary/rss/33562",
-      "date": "2026-12-02T19:03:55Z"
-    },
-    {
-      "title": "US NSA urges organisations to upgrade cybersecurity systems against future quantum computing threat",
-      "description": "[CNBC TV18] The US intelligence agency warns that hackers could eventually use powerful quantum computers to break today\u2019s encryption systems, urging organisations to upgrade their digital security before sensitive information is exposed.",
-      "url": "https://www.cnbctv18.com/technology/us-nsa-urges-organisations-to-upgrade-cybersecurity-against-quantum-computing-threat-20046921.htm",
-      "date": "2026-12-02T18:33:37Z"
-    },
-    {
-      "title": "Indian investors lose money in overseas stock accounts after data breach; Sebi issues warning",
-      "description": "[THE ECONOMIC TIMES] Sebi has issued a warning to Indian investors about the dangers of investing in foreign securities. The regulatory body has noted that many financial losses arise from unauthorized access to trading accounts on international platforms. It stressed...",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-investors-lose-money-in-overseas-stock-accounts-after-data-breach-sebi-issues-warning/articleshow/136385848.cms",
-      "date": "2026-12-02T17:51:00Z"
-    },
-    {
-      "title": "Indian investors lose money in overseas stock accounts after data breach; Sebi issues warning",
-      "description": "[THE ECONOMIC TIMES] Sebi has issued a warning to Indian investors about the dangers of investing in foreign securities. The regulatory body has noted that many financial losses arise from unauthorized access to trading accounts on international platforms. It stressed...",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/indian-investors-lose-money-in-overseas-stock-accounts-after-data-breach-sebi-issues-warning/articleshow/136385848.cms",
-      "date": "2026-12-02T17:51:00Z"
-    },
-    {
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "description": "[FEEDS] Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the...",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "date": "2026-12-02T15:30:43Z"
-    },
-    {
-      "title": "Location Detection Using Quantum Mechanics",
-      "description": "[SCHNEIER] Totally impractical, but interesting: Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "date": "2026-12-02T12:04:37Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33566",
-      "date": "2026-12-02T02:00:02Z"
-    },
-    {
-      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-      "description": "[ISC] As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout...",
-      "url": "https://isc.sans.edu/diary/rss/33564",
-      "date": "2026-12-01T13:13:06Z"
-    },
-    {
-      "title": "A Three-Point Plan for AI Regulation",
-      "description": "[SCHNEIER] This essay was written with Nathan E. Sanders, and originally appeared in The Guardian. This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217;...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-      "date": "2026-12-01T12:02:04Z"
-    },
-    {
-      "title": "Will AI Break Cryptography This Week?",
-      "description": "[SCHNEIER] Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "date": "2026-11-30T17:45:16Z"
-    },
-    {
-      "title": "Reclaiming AI for the Public Good",
-      "description": "[SCHNEIER] This essay originally appeared as part of a round table discussion in The MIT Press. How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "date": "2026-11-30T12:03:29Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-30T12:00:00Z"
-    },
-    {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "description": "[CISA] Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns....",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "date": "2026-11-30T12:00:00Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "description": "[SCHNEIER] The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "date": "2026-11-27T22:01:25Z"
-    },
-    {
-      "title": "Recent Outages Have Economic Causes",
-      "description": "[SCHNEIER] This essay originally appeared in The Guardian. It&#8217;s an expanded version of the one I posted as &#8220;We Get the Infrastructure We Pay For.&#8221; It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "date": "2026-11-27T12:02:23Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-27T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-25T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability&nbsp; CVE-2026-132165 Drupal...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-24T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability &nbsp;CVE-2026-134624 N-able Mail Assure...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-23T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-03 13:04 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "Offsec.com"
+            },
+            "author": "OffSec Team",
+            "title": "What Should You Do With a Training Budget Too Small for Your Team?",
+            "description": "How do you train your security team in the skills they need to keep projects moving forward? We'll show you how.\nThe post What Should You Do With a Training Budget Too Small for Your Team? appeared first on OffSec.",
+            "url": "https://www.offsec.com/blog/what-to-do-with-a-small-security-training-budget/",
+            "urlToImage": "https://www.offsec.com/app/uploads/2026/12/What-Should-You-Do-With-a-Training-Budget-Too-Small-for-Everyone_-1200x628-1.png",
+            "publishedAt": "2026-12-02T13:02:37Z",
+            "content": "The need for security training is growing, but training budgets are not. So how do you train your team in the skills they need to keep projects moving forward?\r\nScenario: Youre scheduled to move a cu\u2026 [+9708 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": null,
+            "title": "Foxconn: Part of our information systems attacked",
+            "description": "Hon Hai Precision Industry Co., Ltd., also known as Foxconn, posted a statement on Wednesday that a part of its information systems was attacked, confirming previous media reports of a cybersecurity b...",
+            "url": "https://biztoc.com/x/cb13f46c24a01480",
+            "urlToImage": "https://cdn.biztoc.com/cb13f46c24a01480_s.webp",
+            "publishedAt": "2026-12-02T13:02:01Z",
+            "content": "Hon Hai Precision Industry Co., Ltd., also known as Foxconn, posted a statement on Wednesday that a part of its information systems was attacked, confirming previous media reports of a cybersecurity \u2026 [+69 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "SiliconANGLE News"
+            },
+            "author": "Duncan Riley",
+            "title": "Novee\u2019s Infrastructure Pentesting takes offensive AI inside internal networks",
+            "description": "Artificial intelligence penetration testing startup Novee Cyber Security Ltd. today announced the launch of Infrastructure Pentesting, a new capability that extends its autonomous offensive AI into internal networks to allow security teams to see how an attac\u2026",
+            "url": "https://siliconangle.com/2026/12/02/novees-infrastructure-pentesting-takes-offensive-ai-inside-internal-networks/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/noveepentesting-800x456.png",
+            "publishedAt": "2026-12-02T13:00:04Z",
+            "content": "Artificial intelligence penetration testing startup Novee Cyber Security Ltd. today announced the launch of Infrastructure Pentesting, a new capability that extends its autonomous offensive AI into i\u2026 [+4740 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "PCMag.com"
+            },
+            "author": "Ruben Circelli",
+            "title": "I've Watched 11,000 Hours of TV and Every Tracker Failed Me, So I Built My Own With AI",
+            "description": "Why pay a subscription for a glorified spreadsheet? I used Fable 5.2 and GPT-6.2 Astra to build a better one that's free.\nI watch a lot of TV. Over the course of my life, including anime, cartoons, K-dramas, Western prestige shows, and more, I\u2019ve spent well o\u2026",
+            "url": "https://uk.pcmag.com/ai/168840/ive-watched-11000-hours-of-tv-and-every-tracker-failed-me-so-i-built-my-own-with-ai",
+            "urlToImage": "https://sm.pcmag.com/pcmag_uk/explainers/i/ive-watche/ive-watched-11000-hours-of-tv-and-every-tracker-failed-me-so_96gd.jpg",
+            "publishedAt": "2026-12-02T13:00:00Z",
+            "content": "I watch a lot of TV. Over the course of my life, including anime, cartoons, K-dramas, Western prestige shows, and more, Ive spent well over 11,000 hours consuming what I consider to be some of the ve\u2026 [+19995 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "iPhone in Canada"
+            },
+            "author": "John Quintet",
+            "title": "Feds Finally Put a Number on Military Export Hack: 125,000 Files Stolen",
+            "description": "The feds say at least 125,000 files were stolen from an export permit portal. Businesses still need answers about what was taken and when they\u2019ll be told.",
+            "url": "https://www.iphoneincanada.ca/2026/12/02/feds-finally-put-a-number-on-military-export-hack-125000-files-stolen/",
+            "urlToImage": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/11/parliament-hill-cyberattack-illustration.jpg",
+            "publishedAt": "2026-12-02T12:00:57Z",
+            "content": "On Monday, the feds said Canadas military export portal was back online. On Tuesday, Foreign Affairs Minister Anita Anand said hackers had stolen at least 125,000 files containing military and commer\u2026 [+2032 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nist.gov"
+            },
+            "author": "Kristina Rigopoulos",
+            "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft",
+            "description": "The NIST National Cybersecurity Center of Excellence (NCCoE) released the Second Public Draft of NIST Internal Report (NIST IR) 8546, Cybersecurity Framework (CSF) 2.0 Semiconductor Manufacturing Community Profile, as a discussion draft for community",
+            "url": "https://www.nist.gov/news-events/news/2026/12/nist-csf-20-semiconductor-manufacturing-profile-revised-draft",
+            "urlToImage": "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png",
+            "publishedAt": "2026-12-02T12:00:00Z",
+            "content": "The NIST National Cybersecurity Center of Excellence (NCCoE) released the Second Public Draft of NIST Internal Report (NIST IR) 8546,\u00a0Cybersecurity Framework (CSF) 2.0 Semiconductor Manufacturing Com\u2026 [+2019 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Drupal.org"
+            },
+            "author": null,
+            "title": "Drupal AI Initiative: Drupal AI Summit Paris 2026: Session Recap & Slide Decks",
+            "description": "Returning to Paris for its second consecutive year and doubling in size, the Drupal AI Summit brought together end customers, digital agencies, and consultancies actively implementing artificial intelligence solutions.\r\n\n\r\n\nSpeakers, including Drupal AI leade\u2026",
+            "url": "https://www.drupal.org/about/ai/initiatives/blog/drupal-ai-summit-paris-2026-session-recap-slide-decks",
+            "urlToImage": null,
+            "publishedAt": "2026-12-02T11:54:08Z",
+            "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe\u2026 [+12 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Business Standard"
+            },
+            "author": "Surbhi Gloria Singh",
+            "title": "H-1B visa holders: What's your Plan B if your employer pulls an IBM?",
+            "description": "IBM H-1B visa holders issue Explained: From finding a new visa sponsor to relocating to India, here are the options H-1B workers and their families should consider if they lose their jobs in the US",
+            "url": "https://www.business-standard.com/immigration/h-1b-visa-holders-what-s-your-plan-b-if-your-employer-pulls-an-ibm-126120200731_1.html",
+            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-03/28/full/1743146553-1278.jpg",
+            "publishedAt": "2026-12-02T11:53:30Z",
+            "content": "From finding a new visa sponsor to relocating to India, here are the options H-1B workers and their families should consider if they lose their jobs in the US\r\nAccording to US government data, more t\u2026 [+7467 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Securityweek.com"
+            },
+            "author": "Associated Press",
+            "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+            "description": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach.\nThe post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek.",
+            "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+            "urlToImage": "https://www.securityweek.com/wp-content/uploads/2026/12/Canada.jpeg",
+            "publishedAt": "2026-12-02T11:33:56Z",
+            "content": "Canadas defense minister said Tuesday that data was stolen in a cyberattack on government networks, as Prime Minister Mark Carney warned that advances in artificial intelligence posed a growing threa\u2026 [+3652 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Tom's Hardware UK"
+            },
+            "author": "sayem.ahmed@futurenet.com (Sayem Ahmed) , Sayem Ahmed",
+            "title": "Jensen Huang\u2019s five-page statement sheds light on Nvidia\u2019s next steps in the AI race",
+            "description": "Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair. Huang said in a lengthy five-page statement that \"America must win the global AI competition,\" and conti\u2026",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/aQTXZmhgfWyj9NUk4nGwXi-1920-80.jpg",
+            "publishedAt": "2026-12-02T11:30:00Z",
+            "content": "Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair, and his reasoning against some of the White \u2026 [+6458 chars]"
+        }
+    ]
 }
