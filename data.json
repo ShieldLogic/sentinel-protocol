@@ -1,11 +1,107 @@
 {
-  "updated": "2026-12-04 07:01:10 UTC",
+  "updated": "2026-12-04 16:31:16 UTC",
   "news": [
     {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "description": "[BLEEPINGCOMPUTER] AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI...",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "date": "2026-12-04T15:00:10Z"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "description": "[BLEEPINGCOMPUTER] A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "date": "2026-12-04T14:15:23Z"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "description": "[BLEEPINGCOMPUTER] Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "date": "2026-12-04T13:05:24Z"
+    },
+    {
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "description": "[SCHNEIER] S\u00d8PHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: &#8220;S\u00d8PHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "date": "2026-12-04T12:02:30Z"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "description": "[FEEDS] A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has...",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "date": "2026-12-04T12:02:04Z"
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "description": "[FEEDS] Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will...",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "date": "2026-12-04T11:36:14Z"
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "description": "[FEEDS] On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code...",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "date": "2026-12-04T11:01:47Z"
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "description": "[BLEEPINGCOMPUTER] Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "date": "2026-12-04T10:50:25Z"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "description": "[FEEDS] Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google...",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-04T09:56:39Z"
+    },
+    {
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "description": "[BLEEPINGCOMPUTER] The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "date": "2026-12-04T09:44:22Z"
+    },
+    {
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "description": "[BLEEPINGCOMPUTER] Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "date": "2026-12-04T08:38:40Z"
+    },
+    {
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "description": "[FEEDS] An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of...",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "date": "2026-12-04T07:26:58Z"
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "description": "[FEEDS] The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As...",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "date": "2026-12-04T07:08:57Z"
+    },
+    {
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "description": "[FEEDS] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its...",
+      "description": "[THE HACKER NEWS] CISA adds CVE-2026-87887 to its KEV catalog after Acronis confirms targeted attacks exploiting its Backup plugin for cPanel and WHM.",
       "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "date": "2026-12-04T04:19:14Z"
+      "date": "2026-12-04T04:19:00Z"
+    },
+    {
+      "title": "DoorDash confirms customer addresses, phone numbers stolen after data breach by rogue AI",
+      "description": "[PERTHNOW] DoorDash has confirmed customer data, including phone numbers and home addresses, has been compromised after a rogue AI agent hacked its system.",
+      "url": "https://www.perthnow.com.au/news/doordash-confirms-customer-addresses-phone-numbers-stolen-after-data-breach-by-rogue-ai-c-23252707",
+      "date": "2026-12-04T03:56:39Z"
+    },
+    {
+      "title": "Big Tech races to protect encryption from AI and quantum computers",
+      "description": "[THE HINDU] Cybersecurity agencies, banks and technology companies are urging organisations to replace the encryption that protects online banking, messaging apps and software updates",
+      "url": "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece",
+      "date": "2026-12-04T03:56:14Z"
+    },
+    {
+      "title": "Sensitive patient data yet to be published after breach",
+      "description": "[THE CANBERRA TIMES] A major fertility services group is the latest company targeted by hackers in a data breach that has...",
+      "url": "https://www.canberratimes.com.au/story/9403129/sensitive-patient-data-yet-to-be-published-after-breach/",
+      "date": "2026-12-04T03:43:46Z"
     },
     {
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -14,130 +110,46 @@
       "date": "2026-12-04T02:30:12Z"
     },
     {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "description": "[BLEEPINGCOMPUTER] DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "date": "2026-12-04T01:08:48Z"
+      "title": "Factbox-Australian cyber breaches mount in 2026",
+      "description": "[THE STAR] Dec 4 (Reuters) - Australia's Monash IVF said on Friday that \u2060a data breach had exposed sensitive health and treatment information of some individuals and potentially their financial details, the latest in \u2060a string of attacks on major Australian...",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
+      "date": "2026-12-04T02:25:00Z"
+    },
+    {
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals muted opening ahead of RBI policy; global cues mixed",
+      "description": "[MONEYCONTROL] Sensex Today | Stock Market LIVE Updates: US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about \u200bencryption, while Nvidia dipped after CEO Jensen Huang faced his first public congressional hearing. The S&P 500 climbed...",
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-04-12-2026-alpha-liveblog-14095530.html",
+      "date": "2026-12-04T01:30:00Z"
+    },
+    {
+      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
+      "description": "[FIRSTPOST] The American food delivery giant said an unauthorised actor used AI tools to access its internal systems between October 22 and November 25, exposing customers' names, email addresses, phone numbers and delivery details",
+      "url": "https://www.firstpost.com/tech/doordash-confirms-major-data-breach-hackers-accessed-names-emails-and-delivery-addresses-14064453.html",
+      "date": "2026-12-04T01:03:57Z"
+    },
+    {
+      "title": "What a cybersecurity expert is doing to prepare for a digital doomsday",
+      "description": "[THE NEW ZEALAND HERALD] Experts worry the maths and hacking powers of artificial intelligence are getting dangerously strong. That could threaten encryption and leave text messages,...",
+      "url": "https://www.nzherald.co.nz/business/what-a-cybersecurity-expert-is-doing-to-prepare-for-a-digital-doomsday/premium/TUUSDACCMFCM3IYQWPOJ53V5MU/",
+      "date": "2026-12-04T01:00:00Z"
+    },
+    {
+      "title": "Monash IVF cyberattack exposes patient data",
+      "description": "[THE STRAITS TIMES] Monash IVF says cyberattack exposed sensitive patient information and financial details in a data breach affecting some individuals. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/asia/australianz/australias-monash-ivf-says-cyberattack-exposed-sensitive-patient-information",
+      "date": "2026-12-04T00:45:00Z"
+    },
+    {
+      "title": "Should I buy and hold the Betashares HACK ETF?",
+      "description": "[THE MOTLEY FOOL AUSTRALIA] Is the Betashares Global Cybersecurity ETF (ASX: HACK) worth buying after the latest cybersecurity rally? Here's my long-term investment case.",
+      "url": "https://www.fool.com.au/2026/12/04/should-i-buy-and-hold-the-betashares-hack-etf/",
+      "date": "2026-12-04T00:39:01Z"
     },
     {
       "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
       "description": "[ISC] The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and...",
       "url": "https://isc.sans.edu/diary/rss/33568",
       "date": "2026-12-03T22:54:45Z"
-    },
-    {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "description": "[BLEEPINGCOMPUTER] Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "date": "2026-12-03T22:14:03Z"
-    },
-    {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "description": "[BLEEPINGCOMPUTER] The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "date": "2026-12-03T21:39:06Z"
-    },
-    {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "description": "[BLEEPINGCOMPUTER] A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "date": "2026-12-03T21:04:26Z"
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "description": "[BLEEPINGCOMPUTER] A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "date": "2026-12-03T19:21:39Z"
-    },
-    {
-      "title": "What to Do After a Data Breach: 7 Steps to Protect Your Identity",
-      "description": "[TECHBULLION] Learn what to do after a data breach to protect your personal information and minimize risks of identity theft.",
-      "url": "https://techbullion.com/what-to-do-after-a-data-breach-7-steps-to-protect-your-identity/",
-      "date": "2026-12-03T18:51:14Z"
-    },
-    {
-      "title": "Crypto Stocks Plunge as Cybersecurity Shares Rally on AI Fears",
-      "description": "[COINTELEGRAPH] Crypto stocks tumble while cybersecurity and quantum computing shares rally as investors weigh security risks and potential business opportunities.",
-      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
-      "date": "2026-12-03T18:49:01Z"
-    },
-    {
-      "title": "Shiv Nadar University sets up Centre for Cybersecurity",
-      "description": "[THE HINDU] Shiv Nadar University, Chennai launches a Centre for Cybersecurity focusing on Enterprise Security, Security Analytics, and Hardware Security & Post-Quantum Cryptography.",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/shiv-nadar-university-sets-up-centre-for-cybersecurity/article71774126.ece",
-      "date": "2026-12-03T18:48:23Z"
-    },
-    {
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "description": "[FEEDS] A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of...",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "date": "2026-12-03T18:23:43Z"
-    },
-    {
-      "title": "Anthropic to set up frontier AI lab in India early next year",
-      "description": "[THE FINANCIAL EXPRESS] Anthropic plans to establish an applied frontier AI lab in India by 2027, collaborating with government and institutions to enhance public welfare, cybersecurity, and citizen services across local languages.",
-      "url": "https://www.financialexpress.com/business/news-anthropic-to-set-up-frontier-ai-lab-in-india-early-next-year-4401046/",
-      "date": "2026-12-03T18:18:43Z"
-    },
-    {
-      "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
-      "description": "[INVESTOR'S BUSINESS DAILY] CrowdStrike stock has popped over 130% in 2026 as the company makes acquisitions to build a broad AI, cloud cybersecurity platform.",
-      "url": "https://www.investors.com/research/ibd-stock-of-the-day/crowdstrike-stock-crwd-artificial-intelligence-cybersecurity-battle-intensifies/",
-      "date": "2026-12-03T18:03:20Z"
-    },
-    {
-      "title": "Europe calls to beef up cybersecurity against AI, quantum threats",
-      "description": "[THE NEW ZEALAND HERALD] Europe has joined US calls to beef up cyber security to counter growing threats posed by AI and quantum computing to data security. The latest flurry of...",
-      "url": "https://www.nzherald.co.nz/world/europe-calls-to-beef-up-cybersecurity-against-ai-quantum-threats/YZWLWLKK2JHHBFC3BH2JHLYXBY/",
-      "date": "2026-12-03T18:00:51Z"
-    },
-    {
-      "title": "Anthropic Stock Surges Nearly 9%, Reaches New All-Time-High",
-      "description": "[COINGAPE] Anthropic stock jumps over 9% to a record $123.18 as quantum security concerns lift cybersecurity names, while Bitcoin and chipmakers fall.",
-      "url": "https://coingape.com/anthropic-stock-surges-nearly-9-reaches-new-all-time-high-amid-ai-security-concerns/",
-      "date": "2026-12-03T17:49:29Z"
-    },
-    {
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "description": "[FEEDS] It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect...",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "date": "2026-12-03T17:45:35Z"
-    },
-    {
-      "title": "Collective Defence launches Q-Defence to protect companies and governments against the risk of Q-Day",
-      "description": "[PR NEWSWIRE UK] /PRNewswire/ -- Collective Defence, the Luxembourg-headquartered defence technology company, today launched Q-Defence, a new cybersecurity service that helps...",
-      "url": "https://www.prnewswire.co.uk/news-releases/collective-defence-launches-q-defence-to-protect-companies-and-governments-against-the-risk-of-q-day-302957183.html",
-      "date": "2026-12-03T17:45:00Z"
-    },
-    {
-      "title": "Jaishankar meets Temasek and Anthropic officials to discuss cooperation",
-      "description": "[THE HINDU BUSINESS LINE] Jaishankar meets Temasek and Anthropic officials in Delhi to discuss investment, technology collaboration and trusted partnerships amid cybersecurity concerns.",
-      "url": "https://www.thehindubusinessline.com/info-tech/jaishankar-meets-temasek-chairman-and-anthropic-official-to-discuss-investment-and-technology-cooperation/article71774510.ece",
-      "date": "2026-12-03T17:44:22Z"
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "description": "[FEEDS] A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network...",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "date": "2026-12-03T17:43:10Z"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "description": "[FEEDS] An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to...",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "date": "2026-12-03T17:24:41Z"
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "description": "[FEEDS] Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto...",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "date": "2026-12-03T17:04:49Z"
-    },
-    {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "description": "[BLEEPINGCOMPUTER] ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "date": "2026-12-03T15:01:11Z"
     },
     {
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
@@ -198,12 +210,6 @@
       "description": "[SCHNEIER] Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names...",
       "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
       "date": "2026-11-30T17:45:16Z"
-    },
-    {
-      "title": "Reclaiming AI for the Public Good",
-      "description": "[SCHNEIER] This essay originally appeared as part of a round table discussion in The MIT Press. How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is...",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "date": "2026-11-30T12:03:29Z"
     },
     {
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
