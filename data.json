@@ -1,245 +1,124 @@
 {
-  "updated": "2026-12-07 10:44:56 UTC",
-  "news": [
-    {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "description": "[BLEEPINGCOMPUTER] The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "date": "2026-12-07T09:34:17Z"
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "date": "2026-12-07T08:30:41Z"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting...",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "date": "2026-12-07T08:28:10Z"
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "description": "[FEEDS] Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's...",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "date": "2026-12-07T06:16:21Z"
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "description": "[FEEDS] Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8....",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "date": "2026-12-07T05:42:14Z"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33580",
-      "date": "2026-12-07T02:15:11Z"
-    },
-    {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "description": "[BLEEPINGCOMPUTER] An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "date": "2026-12-06T21:27:55Z"
-    },
-    {
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "description": "[ISC] A new major Wireshark version was released: version 5.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "date": "2026-12-06T21:21:01Z"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "description": "[BLEEPINGCOMPUTER] Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "date": "2026-12-06T21:01:30Z"
-    },
-    {
-      "title": "South Africa's Transnet declares force majeure after cybersecurity incident",
-      "description": "[CNBC TV18] The company had detected malicious software on one of its operating systems on Friday.",
-      "url": "https://www.cnbctv18.com/world/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident-20049238.htm",
-      "date": "2026-12-06T20:23:49Z"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "description": "[BLEEPINGCOMPUTER] Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "date": "2026-12-06T18:36:49Z"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "description": "[BLEEPINGCOMPUTER] The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks....",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "date": "2026-12-06T17:23:14Z"
-    },
-    {
-      "title": "Assisted Data Breach Affecting User Contact Information \u2013 NaturalNews.com",
-      "description": "[NATURAL NEWS] DoorDash Inc. said unauthorized actors used artificial intelligence (AI) tools to gain access to information about its users during a five-week period, according to a notice the company posted on its help center. The food delivery company said it...",
-      "url": "https://www.naturalnews.com/2026-12-06-doordash-reports-ai-data-breach-user-info.html",
-      "date": "2026-12-06T17:05:55Z"
-    },
-    {
-      "title": "Standard Chartered suspends digital banking services for cybersecurity upgrade",
-      "description": "[THE NEWS INTERNATIONAL] Standard Chartered temporarily suspended internet and mobile banking services across several Asian and African markets over the weekend of December 5\u20136, 2026, citing precautionary...",
-      "url": "https://www.thenews.com.pk/latest/1426612-standard-chartered-suspends-digital-banking-services-for-cybersecurity-upgrade",
-      "date": "2026-12-06T16:58:00Z"
-    },
-    {
-      "title": "DoorDash data breach exposes personal info in AI attack",
-      "description": "[NEWSBREAK] DoorDash says hackers used AI tools to access customer contact info, and experts warn the data breach could fuel convincing phishing scams targeting users.",
-      "url": "https://www.newsbreak.com/fox-news-510075/5051665300339-doordash-data-breach-exposes-personal-info-in-ai-attack",
-      "date": "2026-12-06T15:09:38Z"
-    },
-    {
-      "title": "DoorDash data breach exposes personal info in AI attack",
-      "description": "[FOX NEWS] DoorDash data breach: hackers used AI tools to access user contact information, a DoorDash spokesperson says. Here's how criminals could use it for phishing scams.",
-      "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
-      "date": "2026-12-06T15:09:38Z"
-    },
-    {
-      "title": "Ex-cybercriminal reveals what makes companies easy targets for hackers in the age of AI: Report",
-      "description": "[FIRSTPOST] An ex-cybercriminal turned cybersecurity professional explains how hackers assess potential targets, exploit security weaknesses and use AI to scale attacks, while highlighting the importance of having containment measures in place.",
-      "url": "https://www.firstpost.com/tech/ex-cybercriminal-reveals-what-makes-companies-easy-targets-for-hackers-in-the-age-of-ai-report-14064850.html",
-      "date": "2026-12-06T11:53:17Z"
-    },
-    {
-      "title": "Corporate demand for cyber insurance rising as premium rates soften",
-      "description": "[THE HINDU BUSINESS LINE] Rising cyber insurance demand in India as rates soften, with corporates seeking higher limits amid ransomware and data breach risks.",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/corporate-demand-for-cyber-insurance-rising-as-premium-rates-soften/article71783425.ece",
-      "date": "2026-12-06T10:00:53Z"
-    },
-    {
-      "title": "Standard Chartered suffers widespread digital banking outage",
-      "description": "[CNBC TV18] Standard Chartered Plc digital banking services suffered outages across Asia and Africa after the lender implemented new cybersecurity measures.",
-      "url": "https://www.cnbctv18.com/business/standard-chartered-suffers-widespread-digital-banking-outage-20049085.htm",
-      "date": "2026-12-06T09:20:44Z"
-    },
-    {
-      "title": "Standard Chartered begins restoring digital banking after widespread outage",
-      "description": "[BUSINESS STANDARD] The bank temporarily suspended internet and mobile banking across several markets to implement additional cybersecurity measures, disrupting services for customers in India and elsewhere",
-      "url": "https://www.business-standard.com/world-news/standard-chartered-digital-banking-outage-cybersecurity-maintenance-services-126120600338_1.html",
-      "date": "2026-12-06T09:09:51Z"
-    },
-    {
-      "title": "\u2018Five commissioners must take independent decisions\u2019: Bengaluru chief police commissioner",
-      "description": "[HINDUSTAN TIMES] Bengaluru Chief Commissioner of Police R Hitendra discusses the city\u2019s priorities on women\u2019s safety, cybersecurity, traffic management and drug-related crime | Bengaluru News",
-      "url": "https://www.hindustantimes.com/cities/bengaluru-news/five-commissioners-must-take-independent-decisions-bengaluru-chief-police-commissioner-101796544096249.html",
-      "date": "2026-12-06T08:01:35Z"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "description": "[FEEDS] Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the...",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "date": "2026-12-05T18:12:30Z"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "description": "[FEEDS] Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have...",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "date": "2026-12-05T17:28:53Z"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "description": "[FEEDS] Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google...",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "date": "2026-12-05T11:17:01Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "description": "[SCHNEIER] The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "2026-12-04T22:03:12Z"
-    },
-    {
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "description": "[ISC] About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s BASE64 decoder can be exploited by passing specially crafted...",
-      "url": "https://isc.sans.edu/diary/rss/33576",
-      "date": "2026-12-04T17:26:31Z"
-    },
-    {
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "description": "[SCHNEIER] S\u00d8PHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: &#8220;S\u00d8PHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "2026-12-04T12:02:30Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33574",
-      "date": "2026-12-04T02:30:12Z"
-    },
-    {
-      "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "description": "[ISC] The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and...",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "date": "2026-12-03T22:54:45Z"
-    },
-    {
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "description": "[SCHNEIER] The NSA just published a press release&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "date": "2026-12-03T12:25:37Z"
-    },
-    {
-      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-      "description": "[SCHNEIER] We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-      "date": "2026-12-03T12:07:51Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-03T12:00:00Z"
-    },
-    {
-      "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "description": "[ISC] &#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;&#x26;#x23&#x26;#x3b;39&#x26;#x3b;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1&#x5d;.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33546",
-      "date": "2026-12-03T03:17:01Z"
-    },
-    {
-      "title": "Location Detection Using Quantum Mechanics",
-      "description": "[SCHNEIER] Totally impractical, but interesting: Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "date": "2026-12-02T12:04:37Z"
-    },
-    {
-      "title": "A Three-Point Plan for AI Regulation",
-      "description": "[SCHNEIER] This essay was written with Nathan E. Sanders, and originally appeared in The Guardian. This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217;...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-      "date": "2026-12-01T12:02:04Z"
-    },
-    {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "description": "[CISA] Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns....",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "date": "2026-11-30T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-30T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-27T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-25T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-08 00:17 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "Pypi.org"
+            },
+            "author": null,
+            "title": "open-security-agent 0.5.0",
+            "description": "AI-powered cybersecurity team plugin and local evidence toolkit for coding agents",
+            "url": "https://pypi.org/project/open-security-agent/0.5.0/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T00:14:28Z",
+            "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe\u2026 [+12 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pypi.org"
+            },
+            "author": null,
+            "title": "open-security-agent added to PyPI",
+            "description": "AI-powered cybersecurity team plugin and local evidence toolkit for coding agents",
+            "url": "https://pypi.org/project/open-security-agent/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T00:14:25Z",
+            "content": "An AI-powered cybersecurity toolkit for pentest-oriented review, defense, and remediation. Give your coding agent a scoped change. The team traces risk in code, cloud reports, and configuration, chal\u2026 [+14884 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Shivanghi Payal",
+            "title": "Wall Street goes 23/5: What US stock market's new trading hours mean for investors",
+            "description": "From Monday onwards, Wall Street will offer trading for US stocks for 23 hours every day. This new schedule aims to provide global investors more opportunities for trading American equities. However, there are concerns regarding the impact on liquidity and ri\u2026",
+            "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-goes-23/5-what-us-stock-markets-new-trading-hours-mean-for-investors/articleshow/136511560.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136511575/136511575.jpg",
+            "publishedAt": "2026-12-07T00:13:32Z",
+            "content": "Wall Street is getting ready for a big change, and investors around the world could soon have more time to trade US stocks. From Monday, American shares will be available for trading for 23 hours a d\u2026 [+5480 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Securityaffairs.com"
+            },
+            "author": "Pierluigi Paganini",
+            "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
+            "description": "Transnet declares force majeure after malware disrupts five South African container terminals, forcing NAVIS system isolation. Transnet Port Terminals (TPT) has declared force majeure after a cyber incident hit one of its core systems, and the effects reach a\u2026",
+            "url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+            "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/12/immagine.jpg",
+            "publishedAt": "2026-12-07T00:12:57Z",
+            "content": "Transnet declares force majeure after cyber incident disrupts South African ports\r\nTransnet Port Terminals (TPT) has declared force majeure after a cyber incident hit one of its core systems, and the\u2026 [+3622 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": null,
+            "title": "How Transnational Gangs Are Trying to Rip You Off This Christmas",
+            "description": "The holiday season is also peak season for fraud\u2013especially cyber scams. With rapid advances in technology, including artificial intelligence, scammers have more tools than ever to prey on unsuspecting targets. Under a Trump executive order, multiple federal \u2026",
+            "url": "https://radio.foxnews.com/2026/12/06/how-transnational-gangs-are-trying-to-rip-you-off-this-christmas/",
+            "urlToImage": "https://static-radio.foxnews.com/radio.foxnews.com/content/uploads/2026/10/FEATURED_IMAGE_THE_FOX_NEWS_RUNDOWN_PODCAST.jpg",
+            "publishedAt": "2026-12-07T00:06:03Z",
+            "content": "The holiday season is also peak season for fraud\u2013especially cyber scams. With rapid advances in technology, including artificial intelligence, scammers have more tools than ever to prey on unsuspecti\u2026 [+972 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": "Jean J. Ryoo",
+            "title": "How secret work by female programmers laid the foundations for computing",
+            "description": "Stories of women at the US National Security Agency raise questions about who controls technology today.",
+            "url": "https://www.nature.com/articles/d41586-026-03963-7",
+            "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03963-7/d41586-026-03963-7_54058226.jpg",
+            "publishedAt": "2026-12-07T00:00:00Z",
+            "content": "Queens of Code: Inspiring True Stories from NSAs Computing WomenEileen Buckholtz MIT Press (2026)\r\nThese women helped to shape quantum mechanics its time to recognize them\r\nOne of the most important \u2026 [+4350 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Substack.com"
+            },
+            "author": "December 7",
+            "title": "Avenue Q\u2019s Schadenfreude",
+            "description": "This will sound awfully nerdy\u2026 I know\u2026 but I spent much of Thursday watching the live public hearing of the Senate Banking Committee.",
+            "url": "https://chinaarticles.substack.com/p/avenue-qs-schadenfreude",
+            "urlToImage": "https://substackcdn.com/image/fetch/$s_!iwig!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb96c7077-c087-48f8-9854-194ad207ac02_1565x962.jpeg",
+            "publishedAt": "2026-12-07T00:00:00Z",
+            "content": "Friends,\r\nThis will sound awfully nerdy I know but I spent much of Thursday watching the live public hearing of the Senate Banking Committee.\r\nWow just wow.\r\nAnyone who tuned in or watched the record\u2026 [+102911 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Universe Today"
+            },
+            "author": "Matthew Williams, Matthew Williams (https://www.universetoday.com/authors/houseofwilliams",
+            "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
+            "description": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare potential astronauts for space exploration but could also lead to \u2026",
+            "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
+            "urlToImage": "https://www.universetoday.com/article_images/Mars_Desert_Research_Station_2020_20261206_231442.jpg",
+            "publishedAt": "2026-12-06T23:52:44Z",
+            "content": "With so many plans underway by space agencies and commercial space ventures, it seems clear that humanity is getting closer to becoming interplanetary. By 2030, NASA and China will send astronauts (a\u2026 [+9247 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news-au",
+                "name": "ABC News (AU)"
+            },
+            "author": "Ange Lavoipierre",
+            "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+            "description": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
+            "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/45e68dc715cea7367892885b0cf81c2c?impolicy=wcms_crop_resize&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485",
+            "publishedAt": "2026-12-06T23:49:34Z",
+            "content": "The personal data of 10.3 million Woolworths customers is being advertised for sale on the dark web, after the retail giant was hacked late last week.\r\nIt was listed for sale early Monday morning by \u2026 [+2954 chars]"
+        }
+    ]
 }
