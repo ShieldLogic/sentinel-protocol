@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-08 00:58:17 UTC",
+  "updated": "2026-12-08 12:35:42 UTC",
   "news": [
+    {
+      "title": "What Apple Knows About Its Users",
+      "description": "[SCHNEIER] Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "date": "2026-12-08T12:07:27Z"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "description": "[FEEDS] TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and...",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "date": "2026-12-08T11:39:46Z"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "description": "[BLEEPINGCOMPUTER] The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "date": "2026-12-08T11:35:20Z"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "description": "[FEEDS] A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as...",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "date": "2026-12-08T11:20:18Z"
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "description": "[FEEDS] Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of...",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "date": "2026-12-08T10:49:13Z"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "description": "[BLEEPINGCOMPUTER] Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "date": "2026-12-08T09:57:06Z"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "description": "[FEEDS] HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own...",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "date": "2026-12-08T08:48:17Z"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "description": "[BLEEPINGCOMPUTER] Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "date": "2026-12-08T08:38:40Z"
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "description": "[FEEDS] Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp...",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "date": "2026-12-08T07:44:42Z"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "description": "[BLEEPINGCOMPUTER] Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "date": "2026-12-08T07:36:09Z"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "description": "[FEEDS] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability,...",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "date": "2026-12-08T06:10:57Z"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33586",
+      "date": "2026-12-08T02:00:03Z"
+    },
+    {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "description": "[BLEEPINGCOMPUTER] AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "date": "2026-12-08T01:25:53Z"
+    },
+    {
+      "title": "India's IT services firms sniff Y2K redux amid cybersecurity worries",
+      "description": "[LIVEMINT] The trigger for the optimism was a 2 December advisory from the US NSA, urging organizations handling sensitive national security information to accelerate their shift to post-quantum cryptography.",
+      "url": "https://www.livemint.com/market/stock-market-news/india-it-stocks-ai-bubble-cybersecurity-quantum-computing-cryptography-11796633137436.html",
+      "date": "2026-12-08T00:00:12Z"
+    },
+    {
+      "title": "18,000 people data hit by cyberattack",
+      "description": "[CP24 TORONTO] The Immigration Department is confirming a cybersecurity incident that compromised the personal data of about 18,000 people.",
+      "url": "https://www.cp24.com/news/canada/2026/12/07/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack/",
+      "date": "2026-12-07T23:00:59Z"
+    },
+    {
+      "title": "New HSE data leak latest scandal to hit Health minister Jennifer Carroll MacNeill",
+      "description": "[RSVP LIVE] The latest scandal involves an alleged data breach of private patient information by Minister MacNeill in order to put a person back on a waiting list",
+      "url": "https://www.rsvplive.ie/news/irish-news/new-hse-data-leak-latest-37954569",
+      "date": "2026-12-07T22:51:51Z"
+    },
     {
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
       "description": "[BLEEPINGCOMPUTER] Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
@@ -8,10 +104,22 @@
       "date": "2026-12-07T22:32:02Z"
     },
     {
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "description": "[BLEEPINGCOMPUTER] Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "date": "2026-12-07T22:15:18Z"
+      "title": "Immigration department says personal data of about 18,000 people hit by cyberattack",
+      "description": "[BAYTODAY] OTTAWA \u2014 The Immigration Department is confirming a cybersecurity incident that compromised the personal data of about 18,000 people.",
+      "url": "https://www.baytoday.ca/national-news/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack-13104297",
+      "date": "2026-12-07T22:30:35Z"
+    },
+    {
+      "title": "Immigration department says personal data of about 18,000 people hit by cyberattack",
+      "description": "[SOOTODAY] OTTAWA \u2014 The Immigration Department is confirming a cybersecurity incident that compromised the personal data of about 18,000 people.",
+      "url": "https://www.sootoday.com/national-news/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack-13104297",
+      "date": "2026-12-07T22:30:35Z"
+    },
+    {
+      "title": "What 401(k) investors should know",
+      "description": "[CNBC] In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "date": "2026-12-07T22:27:44Z"
     },
     {
       "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
@@ -20,94 +128,34 @@
       "date": "2026-12-07T21:49:52Z"
     },
     {
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "description": "[BLEEPINGCOMPUTER] LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "date": "2026-12-07T20:30:40Z"
+      "title": "Ambulance service launches investigation following cyber security data breach",
+      "description": "[LBC] The ambulance service has confirmed that emergency and non-emergency services remain unaffected as it works with NHS England to establish the extent of the breach",
+      "url": "https://www.lbc.co.uk/article/ambulance-service-launches-investigation-following-cyber-security-data-breach-5Hjdp8G_2/",
+      "date": "2026-12-07T21:40:13Z"
+    },
+    {
+      "title": "CSA: Agentic AI threats and the future of cloud security",
+      "description": "[EUROPE SAYS] As artificial intelligence reshapes the cybersecurity landscape, cloud security teams are facing a new generation of threats \u2014 from increasingly",
+      "url": "https://www.europesays.com/3427591/",
+      "date": "2026-12-07T21:00:40Z"
+    },
+    {
+      "title": "Hackers Target KitKat Maker Nestl\u00e9, Threaten to Leak Stolen Data: $80 Million Or Your Secrets Go Public",
+      "description": "[TIMES NOW] Engaging cybersecurity experts, Nestl\u00e9 is looking into the matter, which has been attributed to a group called Emperador, Europe, Times Now",
+      "url": "https://www.timesnownews.com/world/europe/kitkat-maker-nestle-hack-80-million-crypto-ransom-data-leak-article-156631752",
+      "date": "2026-12-07T20:44:25Z"
+    },
+    {
+      "title": "Why I believe HACK ETF could double in 2027",
+      "description": "[THE MOTLEY FOOL AUSTRALIA] As cybersecurity tailwinds build toward an all-time high in 2027, HACK ETF could have momentum to double over the next 12 months.",
+      "url": "https://www.fool.com.au/2026/12/08/why-i-believe-hack-etf-could-double-in-2027/",
+      "date": "2026-12-07T20:30:00Z"
     },
     {
       "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
       "description": "[ISC] If you&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous...",
       "url": "https://isc.sans.edu/diary/rss/33582",
       "date": "2026-12-07T20:05:35Z"
-    },
-    {
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "description": "[BLEEPINGCOMPUTER] Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "date": "2026-12-07T18:25:28Z"
-    },
-    {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "description": "[FEEDS] An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary...",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "date": "2026-12-07T17:50:04Z"
-    },
-    {
-      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "description": "[FEEDS] How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in...",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "date": "2026-12-07T16:12:42Z"
-    },
-    {
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "description": "[BLEEPINGCOMPUTER] Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose...",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "date": "2026-12-07T15:00:10Z"
-    },
-    {
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "description": "[BLEEPINGCOMPUTER] Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "date": "2026-12-07T14:51:42Z"
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "description": "[FEEDS] Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move...",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "date": "2026-12-07T13:44:30Z"
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "description": "[FEEDS] TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS...",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "date": "2026-12-07T12:56:26Z"
-    },
-    {
-      "title": "JNR Management Recognised in Forbes India DGEMS 2026 Select 200 for Cybersecurity Excellence",
-      "description": "[THE TRIBUNE] New Delhi [India], December 7: JNR Management Resources Private Limited, an Indian enterprise specialising in cybersecurity, digital trust and cryptographic security solutions, has been recognised among the Select 200 Companies with Global Business...",
-      "url": "https://www.tribuneindia.com/news/business/jnr-management-recognised-in-forbes-india-dgems-2026-select-200-for-cybersecurity-excellence/",
-      "date": "2026-12-07T12:37:49Z"
-    },
-    {
-      "title": "JNR Management Recognised in Forbes India DGEMS 2026 Select 200 for Cybersecurity Excellence",
-      "description": "[LOKMAT TIMES] JNR Management Recognised in Forbes India DGEMS 2026 Select 200 for Cybersecurity Excellence - JNR Management Resources Private Limited, an Indian enterprise specialising in cybersecurity, digital trust and cryptographic security solutions, has been...",
-      "url": "https://www.lokmattimes.com/business/jnr-management-recognised-in-forbes-india-dgems-2026-select-200-for-cybersecurity-excellence-a001-w01/",
-      "date": "2026-12-07T12:29:22Z"
-    },
-    {
-      "title": "Centre sets mandate to spend 15% of IT budgets on cybersecurity: MeitY Secretary",
-      "description": "[THE HINDU BUSINESS LINE] MeitY urges 15% IT budget on cybersecurity; post-quantum adoptions, AI compute demands, and Tamil Nadu leadership highlighted at CII CONNECT 2026.",
-      "url": "https://www.thehindubusinessline.com/info-tech/centre-sets-mandate-to-spend-15-of-it-budgets-on-cybersecurity-meity-secretary/article71786854.ece",
-      "date": "2026-12-07T12:14:51Z"
-    },
-    {
-      "title": "OpenText to Divest Non-Core Cybersecurity SMB/C Business for US$800 Million",
-      "description": "[THE EXPOSITOR] WATERLOO, ON, Dec. 7, 2026 /CNW/ -- Open Text Corporation (NASDAQ: OTEX), (TSX: OTEX), a global leader in trusted context and connected data for",
-      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/opentext-to-divest-non-core-cybersecurity-smb-c-business-for-us800-million/",
-      "date": "2026-12-07T12:13:32Z"
-    },
-    {
-      "title": "OpenText to Divest Non-Core Cybersecurity SMB/C Business for US$800 Million",
-      "description": "[NATIONAL POST] WATERLOO, ON, Dec. 7, 2026 /CNW/ -- Open Text Corporation (NASDAQ: OTEX), (TSX: OTEX), a global leader in trusted context and connected data for",
-      "url": "https://nationalpost.com/press-releases/pr-newswire/opentext-to-divest-non-core-cybersecurity-smb-c-business-for-us800-million/",
-      "date": "2026-12-07T12:11:59Z"
-    },
-    {
-      "title": "An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps",
-      "description": "[THE ECONOMIC TIMES] On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape,...",
-      "url": "https://economictimes.indiatimes.com/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops/articleshow/136528377.cms",
-      "date": "2026-12-07T12:10:46Z"
     },
     {
       "title": "Privacy Violations in LLMs",
@@ -120,42 +168,6 @@
       "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
       "date": "2026-12-07T12:00:00Z"
-    },
-    {
-      "title": "CISA: Chinese steel industry should resist disorderly competition",
-      "description": "[STEELORBIS] \u201cThe industry has entered a phase of declining volume, while cutting prices to grab orders won't win the market.\u201d Luo Tiejun, CISA vice president, ...",
-      "url": "https://www.steelorbis.com/steel-news/latest-news/cisa-chinese-steel-industry-should-resist-disorderly-competition-1496137.htm",
-      "date": "2026-12-07T11:47:35Z"
-    },
-    {
-      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "description": "[FEEDS] Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents,...",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "date": "2026-12-07T11:39:40Z"
-    },
-    {
-      "title": "LG Energy Solution cyberattack: Two hackings in two weeks, here's what we know so far about the suspected ransomware attack",
-      "description": "[THE ECONOMIC TIMES] LG Energy Solution has resumed activities across seven manufacturing sites after a brief suspension caused by a suspected cyberattack. This incident comes closely on the heels of a data leak that compromised employee email addresses. The company...",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/lg-energy-solution-cyberattack-two-hackings-in-two-weeks-heres-what-we-know-so-far-about-the-suspected-ransomware-attack/articleshow/136526837.cms",
-      "date": "2026-12-07T11:33:00Z"
-    },
-    {
-      "title": "CSM Technologies Gets CERT-In Empanelment for Cybersecurity Audits",
-      "description": "[DECCAN CHRONICLE] Recognition authorises Bhubaneswar-based firm to conduct security audits, vulnerability assessments and penetration testing for government and other organisations.",
-      "url": "https://www.deccanchronicle.com/technology/csm-technologies-gets-cert-in-empanelment-for-cybersecurity-audits-2011628",
-      "date": "2026-12-07T10:39:48Z"
-    },
-    {
-      "title": "AI is giving cybercriminals 'superpowers' as Mass. communities scramble to keep up",
-      "description": "[MASSLIVE] Lawmakers say budget pressures and local sovereignty keep statewide cybersecurity standards out of reach, despite rising threats.",
-      "url": "https://www.masslive.com/news/2026/12/cyber-threats-are-moving-at-machine-speed-mass-laws-are-struggling-to-keep-up.html",
-      "date": "2026-12-07T10:30:00Z"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting...",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "date": "2026-12-07T08:28:10Z"
     },
     {
       "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
@@ -194,12 +206,6 @@
       "date": "2026-12-04T12:00:00Z"
     },
     {
-      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33574",
-      "date": "2026-12-04T02:30:12Z"
-    },
-    {
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
       "description": "[SCHNEIER] The NSA just published a press release&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent...",
       "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
@@ -216,12 +222,6 @@
       "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "date": "2026-12-03T12:00:00Z"
-    },
-    {
-      "title": "Location Detection Using Quantum Mechanics",
-      "description": "[SCHNEIER] Totally impractical, but interesting: Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "date": "2026-12-02T12:04:37Z"
     },
     {
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
