@@ -1,17 +1,149 @@
 {
-  "updated": "2026-12-09 00:26:05 UTC",
+  "updated": "2026-12-09 13:56:06 UTC",
   "news": [
     {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "description": "[BLEEPINGCOMPUTER] Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC)....",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "date": "2026-12-08T22:56:57Z"
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "description": "[FEEDS] Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said...",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "date": "2026-12-09T12:40:00Z"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "description": "[BLEEPINGCOMPUTER] A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "date": "2026-12-08T22:26:09Z"
+      "title": "AI\u2019s Cryptography Breakthroughs Present a Danger\u2014and an Opportunity",
+      "description": "[SCHNEIER] This essay originally appeared in The Guardian. It&#8217;s been a crazy week for cryptography and AI. For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email,...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "date": "2026-12-09T12:03:32Z"
+    },
+    {
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "description": "[BLEEPINGCOMPUTER] Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "date": "2026-12-09T11:56:28Z"
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "description": "[FEEDS] For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between...",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "date": "2026-12-09T11:30:00Z"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "description": "[FEEDS] A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of...",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "date": "2026-12-09T11:26:24Z"
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue...",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "date": "2026-12-09T11:07:42Z"
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "description": "[BLEEPINGCOMPUTER] A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "date": "2026-12-09T11:00:00Z"
+    },
+    {
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "description": "[BLEEPINGCOMPUTER] \u200bIvanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "date": "2026-12-09T10:50:25Z"
+    },
+    {
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "description": "[BLEEPINGCOMPUTER] Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "date": "2026-12-09T09:44:22Z"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "description": "[BLEEPINGCOMPUTER] A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from...",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "date": "2026-12-09T09:00:37Z"
+    },
+    {
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "description": "[BLEEPINGCOMPUTER] SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "date": "2026-12-09T08:25:38Z"
+    },
+    {
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "description": "[FEEDS] A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can...",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "date": "2026-12-09T07:04:21Z"
+    },
+    {
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "description": "[FEEDS] A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the...",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "date": "2026-12-09T06:42:54Z"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33590",
+      "date": "2026-12-09T02:00:02Z"
+    },
+    {
+      "title": "'Trust breached': Australia Post apologises for hack",
+      "description": "[THE CANBERRA TIMES] Organisations are being urged to question cybersecurity approaches as artificial intelligence fuels more frequent attacks, after Australia Post...",
+      "url": "https://www.canberratimes.com.au/story/9405759/trust-breached-australia-post-apologises-for-hack/",
+      "date": "2026-12-09T01:44:36Z"
+    },
+    {
+      "title": "Trump\u2019s AI task force to hold White House cybersecurity roundtable with Wall Street, tech CEOs",
+      "description": "[CNBC TV18] Vice President JD Vance is also expected to attend, along with JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon, among other tech and business leaders.",
+      "url": "https://www.cnbctv18.com/world/trumps-ai-task-force-to-hold-white-house-cybersecurity-roundtable-with-wall-street-tech-ceos-20050140.htm",
+      "date": "2026-12-09T01:36:12Z"
+    },
+    {
+      "title": "ever month of cyber attacks that experts fear is being fuelled by AI",
+      "description": "[ABC (AUSTRALIAN BROADCASTING CORPORATION)] Australia has just had its worst ever months for cyber-attacks, according to data compiled by third party service CyberSecurity Hunter.",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150",
+      "date": "2026-12-09T01:25:26Z"
+    },
+    {
+      "title": "OpenAI launching 'binary scanning service' to help businesses find security flaws in hardware",
+      "description": "[FORTUNE] Cybersecurity products could become an important revenue stream for OpenAI as it plans for a potential 2027 IPO.",
+      "url": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/",
+      "date": "2026-12-09T01:11:12Z"
+    },
+    {
+      "title": "Anthropic bars Claude from breaking encryption amid NSA warning over cybersecurity vulnerabilities",
+      "description": "[HINDUSTAN TIMES] The revised rules also prohibit efforts \"to solve the mathematical problems\" that form the foundation of cryptography.",
+      "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-bars-claude-from-breaking-encryption-amid-nsa-warning-over-cybersecurity-vulnerabilities-101796769833314.html",
+      "date": "2026-12-09T01:02:10Z"
+    },
+    {
+      "title": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says",
+      "description": "[THE STAR] Dec 8 (Reuters) - President \u2060Donald Trump's AI task force will host \u2060a cybersecurity roundtable on Wednesday bringing together leaders \u200cfrom banking, utilities and other critical infrastructure sectors and senior US officials, according to an...",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/trump-ai-task-force-to-host-cybersecurity-roundtable-with-critical-infrastructure-executives-official-says",
+      "date": "2026-12-09T00:52:00Z"
+    },
+    {
+      "title": "Megaport cybersecurity incident: 20 servers accessed",
+      "description": "[THE STRAITS TIMES] Megaport says 20 servers were accessed in a cybersecurity incident involving its cloud platform Latitude.sh, with some customer data notified. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/business/australias-megaport-says-20-servers-accessed-in-cybersecurity-incident",
+      "date": "2026-12-09T00:40:00Z"
+    },
+    {
+      "title": "Cybersecurity requires new skills, certifications to help close the gap",
+      "description": "[ITWIRE] How to invest in continuous learning and professional development to keep pace with the ever-evolving threat landscape.",
+      "url": "https://itwire.com/guest-articles/guest-opinion/cybersecurity-requires-new-skills-certifications-to-help-close-the-gap",
+      "date": "2026-12-09T00:17:53Z"
+    },
+    {
+      "title": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says",
+      "description": "[DEVDISCOURSE] Read more about Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says on Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4018585-trump-ai-task-force-to-host-cybersecurity-roundtable-with-critical-infrastructure-executives-official-says",
+      "date": "2026-12-09T00:03:05Z"
+    },
+    {
+      "title": "Anthropic bans Claude bots from trying to break cryptography amid cybersecurity fears",
+      "description": "[NEW YORK POST] Anthropic has updated its usage policy to ban Claude AI models from attempting to break widely used cryptography following NSA warnings.",
+      "url": "https://nypost.com/2026/12/08/business/anthropic-bans-claude-bots-from-trying-to-break-cryptography-amid-cybersecurity-fears/",
+      "date": "2026-12-08T23:24:50Z"
     },
     {
       "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
@@ -20,130 +152,10 @@
       "date": "2026-12-08T22:19:54Z"
     },
     {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "description": "[BLEEPINGCOMPUTER] AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "date": "2026-12-08T21:55:55Z"
-    },
-    {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "description": "[BLEEPINGCOMPUTER] A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "date": "2026-12-08T20:55:48Z"
-    },
-    {
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "description": "[BLEEPINGCOMPUTER] Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "date": "2026-12-08T19:55:16Z"
-    },
-    {
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "description": "[BLEEPINGCOMPUTER] The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts...",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "date": "2026-12-08T19:34:56Z"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents...",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "date": "2026-12-08T16:41:03Z"
-    },
-    {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "description": "[FEEDS] Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it...",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "date": "2026-12-08T13:31:48Z"
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "description": "[FEEDS] Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check...",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "date": "2026-12-08T12:50:20Z"
-    },
-    {
-      "title": "Australia Post data breach exposes personal information of 5 million customers, employee records also accessed",
-      "description": "[FIRSTPOST] Australia Post says the December 4 cyber security incident exposed sender and receiver information belonging to five million customers, along with employment details of 335,000 current and former staff members.",
-      "url": "https://www.firstpost.com/tech/australia-post-data-breach-exposes-personal-information-of-5-million-customers-employee-records-also-accessed-14065300.html",
-      "date": "2026-12-08T12:07:42Z"
-    },
-    {
       "title": "What Apple Knows About Its Users",
       "description": "[SCHNEIER] Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you...",
       "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
       "date": "2026-12-08T12:07:27Z"
-    },
-    {
-      "title": "First Global's Devina Mehra remains positive on markets; favours pharma, healthcare and auto components",
-      "description": "[CNBC TV18] Devina Mehra, Founder, Chairperson and Managing Director of First Global, shares her outlook on Indian markets, preferred sectors and opportunities for IT companies amid growing AI and cybersecurity demand.",
-      "url": "https://www.cnbctv18.com/market/first-global-remains-positive-on-markets-favours-pharma-healthcare-auto-components-20050637.htm",
-      "date": "2026-12-08T11:47:46Z"
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "description": "[FEEDS] TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and...",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "date": "2026-12-08T11:39:46Z"
-    },
-    {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "description": "[FEEDS] A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as...",
-      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "date": "2026-12-08T11:20:18Z"
-    },
-    {
-      "title": "BYOD Ransomware is Schooling Universities, Infecting Health Centers: Superna Offers Incident Readiness Assessment to Help Organizations Protect Data Where It Lives",
-      "description": "[THE LONDON FREE PRESS] Following the NSA's urgent post-quantum advisory and a wave of credential-based ransomware attacks, Superna invites customers and prospects to measure",
-      "url": "https://lfpress.com/press-releases/business-wire/byod-ransomware-is-schooling-universities-infecting-health-centers-superna-offers-incident-readiness-assessment-to-help-organizations-protect-data-where-it-lives/",
-      "date": "2026-12-08T11:17:33Z"
-    },
-    {
-      "title": "BYOD Ransomware is Schooling Universities, Infecting Health Centers: Superna Offers Incident Readiness Assessment to Help Organizations Protect Data Where It Lives",
-      "description": "[NATIONAL POST] Following the NSA's urgent post-quantum advisory and a wave of credential-based ransomware attacks, Superna invites customers and prospects to measure",
-      "url": "https://nationalpost.com/press-releases/business-wire/byod-ransomware-is-schooling-universities-infecting-health-centers-superna-offers-incident-readiness-assessment-to-help-organizations-protect-data-where-it-lives/",
-      "date": "2026-12-08T11:17:18Z"
-    },
-    {
-      "title": "Hong Kongs banking regulator urges banks to prepare for quantum threats",
-      "description": "[LIVEMINT] HONGKONG-CYBERSECURITY-HKMA:Hong Kong's banking regulator urges banks to prepare for quantum threats",
-      "url": "https://www.livemint.com/technology/hong-kongs-banking-regulator-urges-banks-to-prepare-for-quantum-threats-11796728522809.html",
-      "date": "2026-12-08T11:15:22Z"
-    },
-    {
-      "title": "Australia Post says hack exposed data of five million customers",
-      "description": "[TNW] Australia Post says a data breach exposed names, addresses, and emails of five million customers, plus salary details for 335,000 current and former staff.",
-      "url": "https://thenextweb.com/news/australia-post-data-breach-5-million-customers",
-      "date": "2026-12-08T11:13:20Z"
-    },
-    {
-      "title": "Experts say consumers should limit what they share online as data breaches mount",
-      "description": "[BNN BLOOMBERG] Cybersecurity experts say consumers need to rethink how they share information online amid frequent corporate data breaches.",
-      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/08/experts-say-consumers-should-limit-what-they-share-online-as-data-breaches-mount/",
-      "date": "2026-12-08T11:08:21Z"
-    },
-    {
-      "title": "Experts say consumers should limit what they share online as data breaches mount",
-      "description": "[CP24 TORONTO] Cybersecurity experts say consumers need to rethink how they share information online amid frequent corporate data breaches.",
-      "url": "https://www.cp24.com/news/money/2026/12/08/experts-say-consumers-should-limit-what-they-share-online-as-data-breaches-mount/",
-      "date": "2026-12-08T11:08:21Z"
-    },
-    {
-      "title": "Related Cybersecurity Risks Raise Concerns For Financial Markets, Says Sebi Member",
-      "description": "[OUTLOOK MONEY] Sebi member K.V.R. Murty says threats linked to artificial intelligence are becoming an immediate concern as the regulator works with international counterparts to address cybersecurity risks",
-      "url": "https://www.outlookmoney.com/invest/ai-related-cybersecurity-risks-raise-concerns-for-financial-markets-says-sebi-member",
-      "date": "2026-12-08T11:07:35Z"
-    },
-    {
-      "title": "Australia Post data breach puts 5 million customers at risk",
-      "description": "[THE NEWS INTERNATIONAL] Australia Post, Government-owned postal service company on Tuesday confirmed that it was hit by a cyber security incident that breached the personal information of about 5 million customers and...",
-      "url": "https://www.thenews.com.pk/latest/1426858-australia-post-data-breach-puts-5-million-customers-at-risk",
-      "date": "2026-12-08T11:04:00Z"
-    },
-    {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "description": "[FEEDS] Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of...",
-      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "date": "2026-12-08T10:49:13Z"
     },
     {
       "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
@@ -182,12 +194,6 @@
       "date": "2026-12-07T02:15:11Z"
     },
     {
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "description": "[ISC] A new major Wireshark version was released: version 5.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "date": "2026-12-06T21:21:01Z"
-    },
-    {
       "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
       "description": "[SCHNEIER] The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
@@ -210,12 +216,6 @@
       "description": "[SCHNEIER] The NSA just published a press release&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent...",
       "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
       "date": "2026-12-03T12:25:37Z"
-    },
-    {
-      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-      "description": "[SCHNEIER] We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-      "date": "2026-12-03T12:07:51Z"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
