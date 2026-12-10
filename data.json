@@ -1,23 +1,167 @@
 {
-  "updated": "2026-12-10 04:49:16 UTC",
+  "updated": "2026-12-10 21:37:37 UTC",
   "news": [
     {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "description": "[BLEEPINGCOMPUTER] IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "date": "2026-12-09T23:05:10Z"
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+      "description": "[ISC] &#xd; UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch &#x2a;sounds&#x2a; more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new...",
+      "url": "https://isc.sans.edu/diary/rss/33600",
+      "date": "2026-12-10T20:25:34Z"
     },
     {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "description": "[BLEEPINGCOMPUTER] Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "date": "2026-12-09T20:57:15Z"
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "description": "[BLEEPINGCOMPUTER] Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "date": "2026-12-10T20:18:19Z"
     },
     {
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
-      "description": "[BLEEPINGCOMPUTER] A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "date": "2026-12-09T20:11:08Z"
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "description": "[BLEEPINGCOMPUTER] The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly...",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "date": "2026-12-10T19:39:59Z"
+    },
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "description": "[FEEDS] A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in...",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "date": "2026-12-10T18:44:25Z"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "description": "[FEEDS] Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature...",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "date": "2026-12-10T18:18:28Z"
+    },
+    {
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "description": "[FEEDS] How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s...",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "date": "2026-12-10T18:07:02Z"
+    },
+    {
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "description": "[FEEDS] Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an...",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "date": "2026-12-10T17:43:18Z"
+    },
+    {
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "description": "[BLEEPINGCOMPUTER] Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and...",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "date": "2026-12-10T17:28:06Z"
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "description": "[BLEEPINGCOMPUTER] Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "date": "2026-12-10T17:14:11Z"
+    },
+    {
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "description": "[FEEDS] Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often...",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "date": "2026-12-10T16:23:21Z"
+    },
+    {
+      "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
+      "description": "[BLEEPINGCOMPUTER] Nestl\u00e9 has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "date": "2026-12-10T14:04:41Z"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "description": "[FEEDS] A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was...",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "date": "2026-12-10T14:00:57Z"
+    },
+    {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "description": "[BLEEPINGCOMPUTER] ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "date": "2026-12-10T12:15:11Z"
+    },
+    {
+      "title": "Character.ai Wants to Sell Its Personal Data",
+      "description": "[SCHNEIER] The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we&#8217;ve seen data as a valuable asset in a...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "date": "2026-12-10T12:03:43Z"
+    },
+    {
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "description": "[CISA] Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as \u201cNemesIIS,\u201d is a code-injection vulnerability that can...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "date": "2026-12-10T12:00:00Z"
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-10T12:00:00Z"
+    },
+    {
+      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33598",
+      "date": "2026-12-10T10:35:11Z"
+    },
+    {
+      "title": "Cybersecurity Has Become a Tax Compliance Issue. Are You Ready?",
+      "description": "[BLOOMBERG TAX NEWS] Cybersecurity is now a tax compliance issue, and simple precautions can help taxpayers and professionals prevent costly identity theft and fraud, write Caplin & Drysdale\u2019s Carolyn Schenck and Conor Desmond.",
+      "url": "https://news.bloombergtax.com/daily-tax-report/cybersecurity-has-become-a-tax-compliance-issue-are-you-ready",
+      "date": "2026-12-10T09:30:03Z"
+    },
+    {
+      "title": "This cybersecurity stock could deliver another 40% return after rallying 30% in just a week. Do you own?",
+      "description": "[THE ECONOMIC TIMES] Monarch Networth Capital sees Ivalue Infosolutions as a key beneficiary of the global shift towards post-quantum cryptography (PQC), as governments, banks and businesses upgrade cybersecurity infrastructure to tackle emerging threats from quantum...",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/this-cybersecurity-stock-could-deliver-another-40-return-after-rallying-30-in-just-a-week-do-you-own/articleshow/136617460.cms",
+      "date": "2026-12-10T09:25:56Z"
+    },
+    {
+      "title": "Changi Airport Group hit by cybersecurity incident; personal data of about 1.7 million passengers stolen",
+      "description": "[CNA] No critical airport systems have been affected, and no credit card or banking details were compromised.",
+      "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226",
+      "date": "2026-12-10T09:20:06Z"
+    },
+    {
+      "title": "FIT and Okta to team up on AI and cybersecurity skills provision",
+      "description": "[SILICONREPUBLIC.COM] Irish upskilling nonprofit Fastrack into Information Technology and AI identity tech company Okta will partner on an AI and cybersecurity skills initiative.",
+      "url": "https://www.siliconrepublic.com/careers/fit-and-okta-to-team-up-on-ai-and-cybersecurity-skills-provision",
+      "date": "2026-12-10T09:17:39Z"
+    },
+    {
+      "title": "Bunnings hacked amid alert over fake tech calls",
+      "description": "[THE CANBERRA TIMES] Another big-name business has revealed it's among the victims of a flurry of hacks, while the nation's cybersecurity...",
+      "url": "https://www.canberratimes.com.au/story/9406405/bunnings-hacked-amid-alert-over-fake-tech-calls/",
+      "date": "2026-12-10T08:23:56Z"
+    },
+    {
+      "title": "Hackers breach Bangladesh government's systems; CIRT issues critical alert",
+      "description": "[THE STAR] DHAKA: Cybersecurity investigators have confirmed intrusions at multiple government institutions in Bangladesh, with compromised servers used to reach internal networks and access databases, according to BGD e-GOV CIRT.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/hackers-breach-bangladesh-government039s-systems-cirt-issues-critical-alert",
+      "date": "2026-12-10T08:20:00Z"
+    },
+    {
+      "title": "Government Website Hacking In Bangladesh",
+      "description": "[THE DAILY STAR] Government Website Hacking In Bangladesh: Cybersecurity investigators have confirmed intrusions at multiple government institutions in Bangladesh, with compromised servers used to reach internal networks and access databases, according to BGD e-GOV...",
+      "url": "https://www.thedailystar.net/news/technology/news/hackers-breach-government-systems-cirt-issues-critical-alert-4357501",
+      "date": "2026-12-10T07:55:03Z"
+    },
+    {
+      "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+      "description": "[NEWS24] Unemployment insurance websites in several US states were down on Wednesday, with one of the affected states saying the disruption was caused by a cybersecurity incident.",
+      "url": "https://www.news24.com/business/tech/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-20261210/",
+      "date": "2026-12-10T07:49:10Z"
+    },
+    {
+      "title": "Jensen Huang to David Calhoun: 7 CEOs who took pay cuts or gave up bonuses after company setbacks",
+      "description": "[HINDUSTAN TIMES] From cybersecurity failures to corporate scandals, company crises have affected the earnings of several top executives. | Trending",
+      "url": "https://www.hindustantimes.com/trending/jensen-huang-to-david-calhoun-7-ceos-who-took-pay-cuts-or-gave-up-bonuses-after-company-setbacks-101796884315440.html",
+      "date": "2026-12-10T07:06:37Z"
+    },
+    {
+      "title": "South Korea targets crypto theft and quantum threats in new cybersecurity strategy",
+      "description": "[CRYPTO NEWS] South Korea unveils its 2026 National Cybersecurity Strategy to combat cryptocurrency theft, protect critical infrastructure and advance quantum defenses.",
+      "url": "https://crypto.news/south-korea-crypto-theft-quantum-strategy/",
+      "date": "2026-12-10T07:01:32Z"
     },
     {
       "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
@@ -32,102 +176,6 @@
       "date": "2026-12-09T18:12:08Z"
     },
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the...",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "date": "2026-12-09T17:28:54Z"
-    },
-    {
-      "title": "UK launches cybersecurity plan as AI risks grow",
-      "description": "[THE MANILA TIMES] LONDON \u2014 The UK government on Wednesday unveiled more than 40 measures to strengthen national cybersecurity, amid growing concerns over the cyber risks posed by advances in artificial intelligence.",
-      "url": "https://www.manilatimes.net/2026/12/10/world/americas-emea/uk-launches-cybersecurity-plan-as-ai-risks-grow/2487078",
-      "date": "2026-12-09T16:03:00Z"
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "description": "[BLEEPINGCOMPUTER] A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET...",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "date": "2026-12-09T15:52:58Z"
-    },
-    {
-      "title": "AI could help spot cybersecurity gaps in at-home medical monitoring",
-      "description": "[MEDICAL XPRESS] While we usually think of our home as our safe haven, most people are unaware that they are vulnerable to an increasingly common cybersecurity threat within their own house.",
-      "url": "https://medicalxpress.com/news/2026-12-ai-cybersecurity-gaps-home-medical.html",
-      "date": "2026-12-09T15:40:14Z"
-    },
-    {
-      "title": "How to trade Wall Street's cybersecurity bull market call",
-      "description": "[CNBC] Cybersecurity spending is getting harder to cut as AI hacking fears multiply, but cyber stocks are no safe haven",
-      "url": "https://www.cnbc.com/2026/12/09/ai-hacking-encryption-cybersecurity-stocks.html",
-      "date": "2026-12-09T15:05:14Z"
-    },
-    {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "description": "[BLEEPINGCOMPUTER] Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity...",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "date": "2026-12-09T15:01:11Z"
-    },
-    {
-      "title": "Government to ban public sector from paying hackers a ransom",
-      "description": "[CITY A.M.] The government has said it plans to introduce legislation to ban public bodies from paying cyber criminals ransomware demands as part of the National Cyber Action Plan.",
-      "url": "https://www.cityam.com/government-to-ban-public-sector-from-paying-hackers-a-ransom/",
-      "date": "2026-12-09T14:58:41Z"
-    },
-    {
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "description": "[FEEDS] A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and...",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "date": "2026-12-09T14:54:01Z"
-    },
-    {
-      "title": "UK unveils cyber defence plan amid AI and Iranian hacking threats",
-      "description": "[EURONEWS] The new strategy includes a ban on ransomware payments by critical infrastructure providers and investment in AI-powered cybersecurity tools.",
-      "url": "https://www.euronews.com/2026/12/09/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-threats",
-      "date": "2026-12-09T14:53:07Z"
-    },
-    {
-      "title": "AI race without brakes: Apple outages, cyber threats raise questions over global financial stability",
-      "description": "[CNBC TV18] AI is advancing faster than companies and governments can manage, raising fresh concerns about cybersecurity and the safety of critical systems. With Microsoft pushing for stricter rules, can the US and China work together to keep AI risks under...",
-      "url": "https://www.cnbctv18.com/technology/cybersecurity-threats-global-ai-regulation-apple-outage-financial-sector-risks-20051640.htm",
-      "date": "2026-12-09T14:51:27Z"
-    },
-    {
-      "title": "Cyberattacks and hacking swamp NAB, Victorian health services and NDIS",
-      "description": "[AUSTRALIAN FINANCIAL REVIEW] The wave of cybersecurity breaches continued in Australia with more firms, banks and health services announcing they had been hacked. Follow updates.",
-      "url": "https://www.afr.com/politics/federal/australia-news-live-updates-cyberattacks-sweep-big-four-banks-state-health-services-20261210-p61l8r",
-      "date": "2026-12-09T14:43:41Z"
-    },
-    {
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas,...",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "date": "2026-12-09T14:27:04Z"
-    },
-    {
-      "title": "Positive Technologies Brings Free Cybersecurity Conference to Goa as India\u2019s Digital Economy Passes One Billion Users",
-      "description": "[REPUBLIC WORLD] Positive Hack Talks Goa on December 10 will feature global cybersecurity experts, hands-on hacking labs, Hindi subtitles and an eight-hour hacking contest with USD 1,000 in prizes.",
-      "url": "https://www.republicworld.com/initiatives/positive-technologies-brings-free-cybersecurity-conference-to-goa-as-indias-digital-economy-passes-one-billion-users-2026-12-09-142925",
-      "date": "2026-12-09T14:05:25Z"
-    },
-    {
-      "title": "Trump administration recruits 1,000 AI cybersecurity engineers to protect federal systems",
-      "description": "[THE NEWS INTERNATIONAL] The Trump administration is working to hire cybersecurity software engineers who can use AI to safeguard critical federal systems.According to the report, the US Office of Personnel Management is...",
-      "url": "https://www.thenews.com.pk/latest/1426992-trump-administration-recruits-1000-ai-cybersecurity-engineers-to-protect-federal-systems",
-      "date": "2026-12-09T14:02:00Z"
-    },
-    {
-      "title": "Australia fines TikTok over social media ban as cybersecurity concerns mount across the country",
-      "description": "[FIRSTPOST] Australia's eSafety regulator has issued TikTok its first penalty under the country's landmark under-16 social media ban, as concerns mount over platforms' compliance with the law a year after its introduction.",
-      "url": "https://www.firstpost.com/tech/australia-fines-tiktok-over-social-media-ban-as-cybersecurity-concerns-mount-across-the-country-14065527.html",
-      "date": "2026-12-09T13:42:17Z"
-    },
-    {
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "description": "[FEEDS] Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said...",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "date": "2026-12-09T12:40:00Z"
-    },
-    {
       "title": "AI\u2019s Cryptography Breakthroughs Present a Danger\u2014and an Opportunity",
       "description": "[SCHNEIER] This essay originally appeared in The Guardian. It&#8217;s been a crazy week for cryptography and AI. For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email,...",
       "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
@@ -138,24 +186,6 @@
       "description": "[CISA] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-09T12:00:00Z"
-    },
-    {
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "description": "[BLEEPINGCOMPUTER] Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "date": "2026-12-09T11:56:28Z"
-    },
-    {
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "description": "[FEEDS] For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between...",
-      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "date": "2026-12-09T11:30:00Z"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "description": "[FEEDS] A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of...",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "date": "2026-12-09T11:26:24Z"
     },
     {
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
@@ -174,18 +204,6 @@
       "description": "[SCHNEIER] Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you...",
       "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
       "date": "2026-12-08T12:07:27Z"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33586",
-      "date": "2026-12-08T02:00:03Z"
-    },
-    {
-      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-      "description": "[ISC] All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the...",
-      "url": "https://isc.sans.edu/diary/rss/33584",
-      "date": "2026-12-07T21:49:52Z"
     },
     {
       "title": "Privacy Violations in LLMs",
@@ -218,28 +236,10 @@
       "date": "2026-12-04T12:00:00Z"
     },
     {
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "description": "[SCHNEIER] The NSA just published a press release&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "date": "2026-12-03T12:25:37Z"
-    },
-    {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "date": "2026-12-03T12:00:00Z"
-    },
-    {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "description": "[CISA] Update December 8, 2026: CISA has updated this Alert to add additional resources on this activity.&nbsp; Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "date": "2026-11-30T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-30T12:00:00Z"
     }
   ]
 }
