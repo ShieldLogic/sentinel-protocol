@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-10 21:37:37 UTC",
-  "news": [
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "description": "[ISC] &#xd; UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch &#x2a;sounds&#x2a; more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new...",
-      "url": "https://isc.sans.edu/diary/rss/33600",
-      "date": "2026-12-10T20:25:34Z"
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "date": "2026-12-10T20:18:19Z"
-    },
-    {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "description": "[BLEEPINGCOMPUTER] The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly...",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "date": "2026-12-10T19:39:59Z"
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "description": "[FEEDS] A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in...",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "date": "2026-12-10T18:44:25Z"
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "description": "[FEEDS] Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature...",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "date": "2026-12-10T18:18:28Z"
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "description": "[FEEDS] How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s...",
-      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "date": "2026-12-10T18:07:02Z"
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "description": "[FEEDS] Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an...",
-      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "date": "2026-12-10T17:43:18Z"
-    },
-    {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "description": "[BLEEPINGCOMPUTER] Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and...",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "date": "2026-12-10T17:28:06Z"
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "date": "2026-12-10T17:14:11Z"
-    },
-    {
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "description": "[FEEDS] Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often...",
-      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "date": "2026-12-10T16:23:21Z"
-    },
-    {
-      "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
-      "description": "[BLEEPINGCOMPUTER] Nestl\u00e9 has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "date": "2026-12-10T14:04:41Z"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "description": "[FEEDS] A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was...",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "date": "2026-12-10T14:00:57Z"
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "description": "[BLEEPINGCOMPUTER] ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "date": "2026-12-10T12:15:11Z"
-    },
-    {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "description": "[SCHNEIER] The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we&#8217;ve seen data as a valuable asset in a...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "date": "2026-12-10T12:03:43Z"
-    },
-    {
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "description": "[CISA] Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as \u201cNemesIIS,\u201d is a code-injection vulnerability that can...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33598",
-      "date": "2026-12-10T10:35:11Z"
-    },
-    {
-      "title": "Cybersecurity Has Become a Tax Compliance Issue. Are You Ready?",
-      "description": "[BLOOMBERG TAX NEWS] Cybersecurity is now a tax compliance issue, and simple precautions can help taxpayers and professionals prevent costly identity theft and fraud, write Caplin & Drysdale\u2019s Carolyn Schenck and Conor Desmond.",
-      "url": "https://news.bloombergtax.com/daily-tax-report/cybersecurity-has-become-a-tax-compliance-issue-are-you-ready",
-      "date": "2026-12-10T09:30:03Z"
-    },
-    {
-      "title": "This cybersecurity stock could deliver another 40% return after rallying 30% in just a week. Do you own?",
-      "description": "[THE ECONOMIC TIMES] Monarch Networth Capital sees Ivalue Infosolutions as a key beneficiary of the global shift towards post-quantum cryptography (PQC), as governments, banks and businesses upgrade cybersecurity infrastructure to tackle emerging threats from quantum...",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/this-cybersecurity-stock-could-deliver-another-40-return-after-rallying-30-in-just-a-week-do-you-own/articleshow/136617460.cms",
-      "date": "2026-12-10T09:25:56Z"
-    },
-    {
-      "title": "Changi Airport Group hit by cybersecurity incident; personal data of about 1.7 million passengers stolen",
-      "description": "[CNA] No critical airport systems have been affected, and no credit card or banking details were compromised.",
-      "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226",
-      "date": "2026-12-10T09:20:06Z"
-    },
-    {
-      "title": "FIT and Okta to team up on AI and cybersecurity skills provision",
-      "description": "[SILICONREPUBLIC.COM] Irish upskilling nonprofit Fastrack into Information Technology and AI identity tech company Okta will partner on an AI and cybersecurity skills initiative.",
-      "url": "https://www.siliconrepublic.com/careers/fit-and-okta-to-team-up-on-ai-and-cybersecurity-skills-provision",
-      "date": "2026-12-10T09:17:39Z"
-    },
-    {
-      "title": "Bunnings hacked amid alert over fake tech calls",
-      "description": "[THE CANBERRA TIMES] Another big-name business has revealed it's among the victims of a flurry of hacks, while the nation's cybersecurity...",
-      "url": "https://www.canberratimes.com.au/story/9406405/bunnings-hacked-amid-alert-over-fake-tech-calls/",
-      "date": "2026-12-10T08:23:56Z"
-    },
-    {
-      "title": "Hackers breach Bangladesh government's systems; CIRT issues critical alert",
-      "description": "[THE STAR] DHAKA: Cybersecurity investigators have confirmed intrusions at multiple government institutions in Bangladesh, with compromised servers used to reach internal networks and access databases, according to BGD e-GOV CIRT.",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/hackers-breach-bangladesh-government039s-systems-cirt-issues-critical-alert",
-      "date": "2026-12-10T08:20:00Z"
-    },
-    {
-      "title": "Government Website Hacking In Bangladesh",
-      "description": "[THE DAILY STAR] Government Website Hacking In Bangladesh: Cybersecurity investigators have confirmed intrusions at multiple government institutions in Bangladesh, with compromised servers used to reach internal networks and access databases, according to BGD e-GOV...",
-      "url": "https://www.thedailystar.net/news/technology/news/hackers-breach-government-systems-cirt-issues-critical-alert-4357501",
-      "date": "2026-12-10T07:55:03Z"
-    },
-    {
-      "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-      "description": "[NEWS24] Unemployment insurance websites in several US states were down on Wednesday, with one of the affected states saying the disruption was caused by a cybersecurity incident.",
-      "url": "https://www.news24.com/business/tech/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-20261210/",
-      "date": "2026-12-10T07:49:10Z"
-    },
-    {
-      "title": "Jensen Huang to David Calhoun: 7 CEOs who took pay cuts or gave up bonuses after company setbacks",
-      "description": "[HINDUSTAN TIMES] From cybersecurity failures to corporate scandals, company crises have affected the earnings of several top executives. | Trending",
-      "url": "https://www.hindustantimes.com/trending/jensen-huang-to-david-calhoun-7-ceos-who-took-pay-cuts-or-gave-up-bonuses-after-company-setbacks-101796884315440.html",
-      "date": "2026-12-10T07:06:37Z"
-    },
-    {
-      "title": "South Korea targets crypto theft and quantum threats in new cybersecurity strategy",
-      "description": "[CRYPTO NEWS] South Korea unveils its 2026 National Cybersecurity Strategy to combat cryptocurrency theft, protect critical infrastructure and advance quantum defenses.",
-      "url": "https://crypto.news/south-korea-crypto-theft-quantum-strategy/",
-      "date": "2026-12-10T07:01:32Z"
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "description": "[ISC] EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "date": "2026-12-09T18:20:17Z"
-    },
-    {
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "description": "[ISC] How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd; Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server...",
-      "url": "https://isc.sans.edu/diary/rss/33594",
-      "date": "2026-12-09T18:12:08Z"
-    },
-    {
-      "title": "AI\u2019s Cryptography Breakthroughs Present a Danger\u2014and an Opportunity",
-      "description": "[SCHNEIER] This essay originally appeared in The Guardian. It&#8217;s been a crazy week for cryptography and AI. For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email,...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "date": "2026-12-09T12:03:32Z"
-    },
-    {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-09T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33590",
-      "date": "2026-12-09T02:00:02Z"
-    },
-    {
-      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-      "description": "[ISC] Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend...",
-      "url": "https://isc.sans.edu/diary/rss/33588",
-      "date": "2026-12-08T22:19:54Z"
-    },
-    {
-      "title": "What Apple Knows About Its Users",
-      "description": "[SCHNEIER] Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "date": "2026-12-08T12:07:27Z"
-    },
-    {
-      "title": "Privacy Violations in LLMs",
-      "description": "[SCHNEIER] Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "2026-12-07T12:03:20Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "description": "[SCHNEIER] The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "2026-12-04T22:03:12Z"
-    },
-    {
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "description": "[SCHNEIER] S\u00d8PHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: &#8220;S\u00d8PHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "2026-12-04T12:02:30Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-03T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-11 04:05 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": null,
+            "title": "Unknown Computers and SMB Connections Before Purchase",
+            "description": "Unknown Computers and SMB Connections Before Purchase - posted in General Security: Unknown Computers and SMB Connections Before Purchase \u2013 Unexplained Forensic Findings\n\u00a0\n\u00a0\nHello everyone,\nI would appreciate an independent technical assessment of several his\u2026",
+            "url": "https://www.bleepingcomputer.com/forums/t/820413/unknown-computers-and-smb-connections-before-purchase/",
+            "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+            "publishedAt": "2026-12-10T04:03:51Z",
+            "content": "Unknown Computers and SMB Connections Before Purchase \u2013 Unexplained Forensic Findings\r\nHello everyone,\r\nI would appreciate an independent technical assessment of several historical forensic findings \u2026 [+2789 chars]"
+        },
+        {
+            "source": {
+                "id": "cbc-news",
+                "name": "CBC News"
+            },
+            "author": "Akshay Kulkarni",
+            "title": "No financial information accessed in B.C. post-secondary application portal data breach: officials",
+            "description": "EducationPlannerBC said it has no evidence to indicate users' information has been misused after the Nov. 3 data breach.",
+            "url": "https://www.cbc.ca/news/canada/british-columbia/educationplannerbc-data-breach-cybersecurity-9.7455307",
+            "urlToImage": "https://i.cbc.ca/ais/78e1031b-601b-49b0-a566-08ffbe44c566,1796868384549/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C1000%2C562%29%3B",
+            "publishedAt": "2026-12-10T03:53:22Z",
+            "content": "The application portal for post-secondary education in B.C. is sharing more details about a data breach that happened last month, which took the portal offline. \r\nEducationPlannerBC said in a Wednesd\u2026 [+1928 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "SiliconANGLE News"
+            },
+            "author": "Mike Wheatley",
+            "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+            "description": "Magic AI Inc., the artificial intelligence startup that was once focused on training specialized coding models to compete with the likes of Cursor and Anthropic PBC\u2019s Claude Code, has announced a major pivot after laying off around a third of its staff. Inste\u2026",
+            "url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-10-10-41-36.png",
+            "publishedAt": "2026-12-10T03:42:22Z",
+            "content": "Magic AI Inc., the artificial intelligence startup that was once focused on training specialized coding models to compete with the likes of Cursor and Anthropic PBCs Claude Code, has announced a majo\u2026 [+5192 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "DW (English)"
+            },
+            "author": "Richard Connor",
+            "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+            "description": "Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.",
+            "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyys-remarks-ungrateful-to-us/a-80186003",
+            "urlToImage": "https://static.dw.com/image/80186033_804.jpg",
+            "publishedAt": "2026-12-10T03:30:00Z",
+            "content": "US Secretary of State Marco Rubio on Wednesday called Ukrainian President Volodymyr Zelenskyy's remarks about US support \"ungrateful\" after Zelenskyy said the Trump administration did not want Ukrain\u2026 [+2599 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Economictimes.com"
+            },
+            "author": "Reuters",
+            "title": "Britain to boost offensive cyber capabilities with \u00a32.5 billion investment",
+            "description": "Britain said on Wednesday it would boost its offensive cyber capabilities to confront adversaries and raise the cost of attacks on the country, backed by \u00a32.5 billion ($3.25 billion) of investment over four years.",
+            "url": "https://m.economictimes.com/tech/artificial-intelligence/britain-to-boost-offensive-cyber-capabilities-with-2-5-billion-investment/articleshow/136609901.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1767282,resizemode-75,msid-136609901/tech/artificial-intelligence/britain-to-boost-offensive-cyber-capabilities-with-2-5-billion-investment.jpg",
+            "publishedAt": "2026-12-10T03:25:23Z",
+            "content": "Britain said on Wednesday it would boost its offensive cyber capabilities to confront adversaries and raise the cost of attacks on the country, backed by \u00a32.5 billion ($3.25 billion) of investment ov\u2026 [+930 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": null,
+            "title": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failing:\u2026",
+            "description": "The Federal Reserve is on \"alert\" for cybersecurity and quantum-computing risks and is taking steps to shore up its defenses, Chair Kevin Warsh said on Wednesday, December 9.",
+            "url": "https://biztoc.com/x/2ac178ef8a8021a2",
+            "urlToImage": "https://cdn.biztoc.com/2ac178ef8a8021a2_s.webp",
+            "publishedAt": "2026-12-10T03:20:00Z",
+            "content": "The Federal Reserve is on \"alert\" for cybersecurity and quantum-computing risks and is taking steps to shore up its defenses, Chair Kevin Warsh said on Wednesday, December 9.\r\nThis story appeared on \u2026 [+33 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news-au",
+                "name": "ABC News (AU)"
+            },
+            "author": "Nassim Khadem",
+            "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
+            "description": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
+            "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/0677389f3f44887ee189e80649175743?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=97&width=862&height=485",
+            "publishedAt": "2026-12-10T03:15:57Z",
+            "content": "Australia's biggest companies have been called to an emergency briefing with the Australian Signals Directorate and the banking and corporate regulators to address the latest wave of cyber attacks.\r\n\u2026 [+7172 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Business Standard"
+            },
+            "author": "Bloomberg",
+            "title": "Why Australia's corporate giants make highly attractive targets for hackers",
+            "description": "Two cyberattacks on the supermarket chain have disrupted online shopping for three days during the Christmas rush, highlighting vulnerabilities in Australia's concentrated corporate sectors",
+            "url": "https://www.business-standard.com/world-news/why-australia-s-corporate-giants-make-highly-attractive-targets-for-hackers-126121000099_1.html",
+            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/10/full/1796871112-4953.jpg",
+            "publishedAt": "2026-12-10T02:54:28Z",
+            "content": "Two cyberattacks on the supermarket chain have disrupted online shopping for three days during the Christmas rush, highlighting vulnerabilities in Australia's concentrated corporate sectors\r\nThe Wool\u2026 [+6497 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Thegatewaypundit.com"
+            },
+            "author": "Jack Davis",
+            "title": "NBC News Targeted by \u2018Sophisticated\u2019 Cyberattack as Critical System Suffers Major Outage",
+            "description": "NBC News is reeling from a cyberattack that has disrupted production since last week.\nThe post NBC News Targeted by \u2018Sophisticated\u2019 Cyberattack as Critical System Suffers Major Outage appeared first on The Gateway Pundit.",
+            "url": "https://www.thegatewaypundit.com/2026/12/nbc-news-targeted-sophisticated-cyberattack-critical-system-suffers/",
+            "urlToImage": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/nbcnews-truck-2-1200x630.jpg",
+            "publishedAt": "2026-12-10T02:40:06Z",
+            "content": "NBC News is reeling from a cyberattack that has disrupted production since last week.\r\nThe outage began last week and has not been fixed, according to Mediaite, which cited a report from Status that \u2026 [+2815 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Swati Bharadwaj",
+            "title": "Costco bulks up in Hyderabad",
+            "description": "Costco aims to reach a revenue milestone of $500 billion by 2033, leveraging cutting-edge technology. The establishment of a new capability centre in India is set to enhance both member experiences and operational efficiency. Teams in India are engaged in dev\u2026",
+            "url": "https://timesofindia.indiatimes.com/technology/times-techies/costco-bulks-up-in-hyderabad/articleshow/136609095.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136609117/136609117.jpg",
+            "publishedAt": "2026-12-10T02:22:49Z",
+            "content": "Costco is where Americans do a lot of their bulk shopping. It\u2019s one of America\u2019s largest companies, with annual revenue of about $300 billion, roughly 940 warehouses across 14 countries, and a member\u2026 [+4124 chars]"
+        }
+    ]
 }
