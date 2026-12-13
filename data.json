@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-12 21:16:12 UTC",
-  "news": [
-    {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "description": "[BLEEPINGCOMPUTER] Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "date": "2026-12-12T17:50:56Z"
-    },
-    {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "description": "[BLEEPINGCOMPUTER] AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "date": "2026-12-12T15:16:54Z"
-    },
-    {
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "description": "[BLEEPINGCOMPUTER] AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend...",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "date": "2026-12-12T14:10:19Z"
-    },
-    {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "description": "[FEEDS] A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than...",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "date": "2026-12-12T11:48:35Z"
-    },
-    {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "description": "[FEEDS] A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been...",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "date": "2026-12-12T10:53:27Z"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "description": "[FEEDS] Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about...",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "date": "2026-12-12T10:10:06Z"
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "description": "[FEEDS] Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the...",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "date": "2026-12-12T09:44:28Z"
-    },
-    {
-      "title": "Ryanair hit by data leak affecting 500,000 passengers",
-      "description": "[THE LOCAL SPAIN] Irish low-cost airline Ryanair on Friday said that a data breach of a third-party payment service provider had affected about 500,000 of its customers.",
-      "url": "https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers",
-      "date": "2026-12-12T09:12:15Z"
-    },
-    {
-      "title": "Jet2 data breach affects more than 75,000 passengers",
-      "description": "[LANCASHIRE TELEGRAPH] Jet2, along with Wizz Air, is the latest target of a data breach, which has exposed the personal information of more than 75,000 passengers.",
-      "url": "https://www.lancashiretelegraph.co.uk/news/26812590.jet2-data-breach-affects-75-000-passengers/",
-      "date": "2026-12-12T09:07:24Z"
-    },
-    {
-      "title": "Wizz Air and Jet2 among latest budget airlines hit by data breach after Ryanair alert",
-      "description": "[THE MIRROR] Over 570,000 Wizz Air, Jet2 and Ryanair passengers have had their personal details compromised following data breaches by cyber criminals",
-      "url": "https://www.mirror.co.uk/news/uk-news/wizz-air-jet2-among-latest-37970828",
-      "date": "2026-12-12T09:01:57Z"
-    },
-    {
-      "title": "Do I need a new passport? Government update after breach",
-      "description": "[LANCASHIRE TELEGRAPH] The UK Government has assured British travellers that they do not need new passports after an international data breach exposed immigration records.",
-      "url": "https://www.lancashiretelegraph.co.uk/news/national/uk-today/26812542.need-new-passport-government-update-breach/",
-      "date": "2026-12-12T08:30:00Z"
-    },
-    {
-      "title": "Rakuten Securities to pay 2.7 million clients over data breach",
-      "description": "[THE STRAITS TIMES] Rakuten Securities to pay 2.7 million clients after data breach and tighten cybersecurity measures. Read more at straitstimes.com.",
-      "url": "https://www.straitstimes.com/business/japanese-online-brokerage-rakuten-securities-to-pay-2-7-million-clients-us12-each-over-data-breach",
-      "date": "2026-12-12T08:15:00Z"
-    },
-    {
-      "title": "Tennis TV alerts users to data breach after cyberattack on technology provider Stream AMG",
-      "description": "[CNBC TV18] Tennis TV notifies subscribers of a data breach after a cyberattack on its technology provider Stream AMG exposed historical customer records.",
-      "url": "https://www.cnbctv18.com/technology/tennis-tv-alerts-users-to-data-breach-after-cyberattack-on-technology-provider-stream-amg-20053299.htm",
-      "date": "2026-12-12T08:12:37Z"
-    },
-    {
-      "title": "Ryanair confirms 500,000 customers affected by data breach",
-      "description": "[NORTHERN ECHO] Ryanair has confirmed that the names, contact details and booking reference numbers of 500,000 Ryanair passengers were subject to a data breach.",
-      "url": "https://www.thenorthernecho.co.uk/news/26812537.ryanair-confirms-500-000-customers-affected-data-breach/",
-      "date": "2026-12-12T08:00:49Z"
-    },
-    {
-      "title": "MeitY Contacts Nigerian Government To Trace Source Of PM Modi's Visa Data Breach",
-      "description": "[NDTV PROFIT] The government is also examining the dark web for clues about the breach and any circulation of the compromised information.",
-      "url": "https://www.ndtvprofit.com/india/meity-reaches-out-to-nigerian-government-other-sources-to-trace-breach-of-pms-data-12453689",
-      "date": "2026-12-12T08:00:43Z"
-    },
-    {
-      "title": "India Reaches Out To Nigerian Government To Trace PM Modi's Visa Data Breach",
-      "description": "[NDTV.COM] The investigation follows claims by US-based cybersecurity researcher Eaton Zveare that he accessed immigration databases in six countries - Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka.",
-      "url": "https://www.ndtv.com/india-news/india-reaches-out-to-nigerian-government-to-trace-pm-modis-visa-data-breach-12453615",
-      "date": "2026-12-12T07:35:09Z"
-    },
-    {
-      "title": "Netanyahu exits, AI risks and a week of warnings",
-      "description": "[LIVEMINT] Israel gets a new government, Trump scales pressure on Cuba, Microsoft warns of AI risks, and a passport data breach exposes global security gaps",
-      "url": "https://www.livemint.com/opinion/online-views/israel-govt-netanyahu-exit-trump-cuba-ai-models-pm-modi-data-breach-11797055049349.html",
-      "date": "2026-12-12T07:31:42Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "date": "2026-12-11T22:06:33Z"
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "description": "[BLEEPINGCOMPUTER] Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "date": "2026-12-11T20:16:48Z"
-    },
-    {
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "description": "[BLEEPINGCOMPUTER] Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "date": "2026-12-11T19:28:28Z"
-    },
-    {
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "description": "[ISC] We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We...",
-      "url": "https://isc.sans.edu/diary/rss/33616",
-      "date": "2026-12-11T18:57:58Z"
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "description": "[BLEEPINGCOMPUTER] The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "date": "2026-12-11T18:20:25Z"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "description": "[FEEDS] Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised...",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "date": "2026-12-11T16:41:37Z"
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "description": "[FEEDS] Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its...",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "date": "2026-12-11T13:37:18Z"
-    },
-    {
-      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-      "description": "[ISC] Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry...",
-      "url": "https://isc.sans.edu/diary/rss/33604",
-      "date": "2026-12-11T12:37:07Z"
-    },
-    {
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "description": "[SCHNEIER] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money. This scam is new to me. Imagine that...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "date": "2026-12-11T12:04:04Z"
-    },
-    {
-      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-      "description": "[ISC] As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and...",
-      "url": "https://isc.sans.edu/diary/rss/33608",
-      "date": "2026-12-11T12:00:14Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-11T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33606",
-      "date": "2026-12-11T02:00:03Z"
-    },
-    {
-      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-      "description": "[ISC] Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s earlier diary. &#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33602",
-      "date": "2026-12-11T00:04:25Z"
-    },
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "description": "[ISC] &#xd; UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch &#x2a;sounds&#x2a; more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new...",
-      "url": "https://isc.sans.edu/diary/rss/33600",
-      "date": "2026-12-10T20:25:34Z"
-    },
-    {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "description": "[SCHNEIER] The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we&#8217;ve seen data as a valuable asset in a...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "date": "2026-12-10T12:03:43Z"
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "description": "[CISA] Update December 11, 2026: CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "AI\u2019s Cryptography Breakthroughs Present a Danger\u2014and an Opportunity",
-      "description": "[SCHNEIER] This essay originally appeared in The Guardian. It&#8217;s been a crazy week for cryptography and AI. For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email,...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "date": "2026-12-09T12:03:32Z"
-    },
-    {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-09T12:00:00Z"
-    },
-    {
-      "title": "What Apple Knows About Its Users",
-      "description": "[SCHNEIER] Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "date": "2026-12-08T12:07:27Z"
-    },
-    {
-      "title": "Privacy Violations in LLMs",
-      "description": "[SCHNEIER] Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "2026-12-07T12:03:20Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-13 02:31 UTC",
+    "news": [
+        {
+            "source": {
+                "id": "breitbart-news",
+                "name": "Breitbart News"
+            },
+            "author": "Olivia Rondeau",
+            "title": "DOW on Reported Hacks on U.S. Cyber Command: We Experienced 'Planned Interruptions'",
+            "description": "Department of War (DOW) officials responded to reports of a hack on the U.S. Cyber Command, telling Breitbart News that the department experienced \"planned interruptions,\" and that they have \"not identified any impact to classified networks, critical mission \u2026",
+            "url": "https://www.breitbart.com/national-security/2026/12/11/dow-on-reported-hacks-on-u-s-cyber-command-we-experienced-planned-interruptions/",
+            "urlToImage": "https://media.breitbart.com/media/2026/12/Cyber-Attack-1-640x335.jpeg",
+            "publishedAt": "2026-12-12T02:31:30Z",
+            "content": "Department of War (DOW) officials responded to reports of a hack on the U.S. Cyber Command, telling Breitbart News that the department experienced \u201cplanned interruptions,\u201d and that they have \u201cnot ide\u2026 [+2072 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Al Jazeera Staff",
+            "title": "Ryanair confirms data breach affecting 500,000 customers",
+            "description": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
+            "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1c9bc88e87e-1797037000.jpg?resize=1920%2C1440",
+            "publishedAt": "2026-12-12T02:05:27Z",
+            "content": "Ryanair has said a data breach via third-party payment provider Apexx exposed the personal details of approximately 500,000 customers.\r\nIn a statement on Friday, the Irish budget airline confirmed th\u2026 [+1719 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": null,
+            "title": "Why Fortinet Stock Bumped Higher Today",
+            "description": "Cybersecurity stock Fortinet (NASDAQ:FTNT) booked a cautious gain on Friday. Much of this was due to a fairly generous price target raise from an analyst, though that pundit maintained his hold recommendation. It was the latest in a series of price target hik\u2026",
+            "url": "https://biztoc.com/x/59b79f3b0593d83e",
+            "urlToImage": "https://cdn.biztoc.com/59b79f3b0593d83e_s.webp",
+            "publishedAt": "2026-12-12T01:58:30Z",
+            "content": "Cybersecurity stock Fortinet (NASDAQ:FTNT) booked a cautious gain on Friday. Much of this was due to a fairly generous price target raise from an analyst, though that pundit maintained his hold recom\u2026 [+149 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Livemint"
+            },
+            "author": "Sanchari Ghosh",
+            "title": "Principal 401(k) outage: Why American Express, McCormick employees can't access retirement savings",
+            "description": "A prolonged outage at Principal Financial Group has blocked millions of retirement plan customers from accessing account information and services.&nbsp;",
+            "url": "https://www.livemint.com/companies/news/principal-401-k-outage-why-american-express-mccormick-employees-cant-access-retirement-savings-11797038540968.html",
+            "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/401_1797040149072_s12e_1797040176400_uTY2_e15eefe2-0ed2-4920-8f4f-2b714228aca5_KYgt.png",
+            "publishedAt": "2026-12-12T01:53:01Z",
+            "content": "Employees at major US companies, including American Express and McCormick, are facing disruptions to their retirement savings accounts following a multiday outage at Principal Financial Group, one of\u2026 [+5836 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": null,
+            "title": "Maryland Declares State Of Emergency Over AI Cyberattacks On Unemployment System",
+            "description": "Maryland Declares State Of Emergency Over AI Cyberattacks On Unemployment System\n \nMaryland Gov. Wes Moore declared a state of emergency on Friday over what his order calls \"an overwhelming wave of cybersecurity incidents powered by artificial intelligence,\" \u2026",
+            "url": "https://biztoc.com/x/aeb06da1ea13002f",
+            "urlToImage": "https://cdn.biztoc.com/aeb06da1ea13002f_s.webp",
+            "publishedAt": "2026-12-12T01:44:23Z",
+            "content": "Maryland Declares State Of Emergency Over AI Cyberattacks On Unemployment System\r\nMaryland Gov. Wes Moore declared a state of emergency on Friday over what his order calls \"an overwhelming wave of cy\u2026 [+141 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Harry, Meghan, Altman: What we know about the global passport data exposure - Al Jazeera",
+            "description": "<ol><li>Harry, Meghan, Altman: What we know about the global passport data exposure\u00a0\u00a0Al Jazeera\r\n</li><li>PM Modi\u2019s diplomatic visa details surface in global data breach; MeitY launches probe\u00a0\u00a0The New Indian Express\r\n</li><li>Border cybersecurity flaws expose\u2026",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitAFBVV95cUxNakx0Mk1VRS1SaVNqenFBRlI0NldrN0UyVUhxOV9JY3N6Qy0yUzVVRl9ldVFOS1BDaVFobXFzTW1IMGxXMWt5ZlZPZ01veW5qb29YU3ZxdF9QaEp3TU50SjhUa2RRRXNPRzhIN2QxY3c4N1ZXQTJoY09zQWxoMTVBUHVOZ3VjSDNYaUJVb1BfY05hZGEyMFZOQ1lxTzhIXzMwLS12azUxMWpkTy1oVHRvLThTaULSAboBQVVfeXFMTk56ZElXVFN6dEdXeXlldlRlUTVDRF9xTlhqOHFFVG5VLWlCVmlieDhpbWdTTDNiY3o1Z1dHTDU3QmtGemh5aFhsLVdCZkdBYVFnYThkY3l6LWQwVVdxNWRsbGxKUEpMY0s1aDR1WGQtQjZaUEZPSUIzdktWUFg2VTlnWm1SM1d0LTlYdlF6MTJkOGktcWhXeDlTbDRBWmhfNWRiX3N4eVVrMUhLV05USy04MDVzMW8zcEd3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCQJDCy5XP7USjqd-vb_6fZ0nWfBb9gDevjkvkS0VXMM_94r8Xu4N4AtxHrcmcj94WS3B1tXJZQPfKJuTX6kGZg01bcPe8A",
+            "urlToImage": null,
+            "publishedAt": "2026-12-12T01:44:20Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement\u2026 [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "The Associated Press",
+            "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+            "description": "Eaton Zveare says security flaws in six countries exposed millions of records, including those of Prince Harry and Modi.",
+            "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-16T181404Z_1794851854_RC26POALNJVS_RTRMADP_3_USA-TECH-SEMAFOR-1797018707.jpg?resize=1920%2C1440",
+            "publishedAt": "2026-12-12T01:41:48Z",
+            "content": "A cybersecurity researcher has published redacted images that appear to be passports of celebrities and world leaders, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after ac\u2026 [+7521 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Henry Chandonnet, Madeline Berg",
+            "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts",
+            "description": "Principal Financial Group shut down customers' 401(k) access after spotting 'suspicious activity.' 'I'm angry,' one customer said. 'I'm really angry.'",
+            "url": "https://www.businessinsider.com/principal-customers-furious-outage-locked-retirement-accounts-furious-2026-12",
+            "urlToImage": "https://i.insider.com/6b1c6e4eefeedefff8b7bde6?width=1200&format=jpeg",
+            "publishedAt": "2026-12-12T01:35:11Z",
+            "content": "The offers and details on this page may have updated or changed since the time of publication. See our article on Business Insider for current information.Cindy Gaither (right) said she has about has\u2026 [+6455 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Eraofai.org"
+            },
+            "author": "baursha",
+            "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+            "description": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
+            "url": "https://eraofai.org/",
+            "urlToImage": "https://eraofai.org/og.png",
+            "publishedAt": "2026-12-12T01:34:36Z",
+            "content": "<li>20 February 2020Researchers at MIT led by James Collins and Regina Barzilay train a network on 2,500 molecules to predict antibacterial activity, then screen thousands of existing compounds. It s\u2026 [+28832 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "SiliconANGLE News"
+            },
+            "author": "Maria Deutscher",
+            "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+            "description": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC\u2019s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work. \u2026",
+            "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/GPT-6.3-Astra.png",
+            "publishedAt": "2026-12-12T01:31:16Z",
+            "content": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model.\r\nThe company compared the LLM against Anthropic PBCs Fable 5.2 across nine benchmarks. The tests spann\u2026 [+4332 chars]"
+        }
+    ]
 }
