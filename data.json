@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-16 18:30:55 UTC",
-  "news": [
-    {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "description": "[BLEEPINGCOMPUTER] A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "date": "2026-12-16T18:15:05Z"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "description": "[FEEDS] Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The...",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "date": "2026-12-16T17:00:55Z"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "description": "[FEEDS] Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue...",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "date": "2026-12-16T16:56:17Z"
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "description": "[BLEEPINGCOMPUTER] A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "date": "2026-12-16T16:46:07Z"
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "description": "[ISC] I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading...",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "date": "2026-12-16T15:38:20Z"
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands....",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "date": "2026-12-16T15:28:51Z"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian...",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "date": "2026-12-16T15:16:11Z"
-    },
-    {
-      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
-      "description": "[BLEEPINGCOMPUTER] As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening...",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "date": "2026-12-16T15:00:10Z"
-    },
-    {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "description": "[BLEEPINGCOMPUTER] Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "date": "2026-12-16T13:01:09Z"
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "description": "[FEEDS] An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds...",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "date": "2026-12-16T12:54:08Z"
-    },
-    {
-      "title": "Hacking the Law",
-      "description": "[SCHNEIER] In 2021 I first wrote about AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries....",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "date": "2026-12-16T12:02:57Z"
-    },
-    {
-      "title": "Rebuild the planet",
-      "description": "[FEEDS] For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and company I\u2019ve talked to with...",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "date": "2026-12-16T11:46:04Z"
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "description": "[FEEDS] GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as...",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "date": "2026-12-16T11:24:34Z"
-    },
-    {
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "description": "[BLEEPINGCOMPUTER] Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "date": "2026-12-16T10:54:04Z"
-    },
-    {
-      "title": "Thousands of Gloucester lottery players hit by data breach",
-      "description": "[GLOUCESTERSHIRE LIVE] Names, addresses, dates of birth and lottery transactions have been compromised",
-      "url": "https://www.gloucestershirelive.co.uk/news/gloucester-news/thousands-gloucester-lottery-players-hit-11281250",
-      "date": "2026-12-16T06:00:00Z"
-    },
-    {
-      "title": "CFMEU-linked man charged with sharing intimate images",
-      "description": "[PERTHNOW] Police have arrested a Seaford man after he fled a morning train, charging him with distributing intimate images related to a data breach of a former member.",
-      "url": "https://www.perthnow.com.au/news/crime/cfmeu-linked-man-charged-with-sharing-intimate-images-c-23308168",
-      "date": "2026-12-16T05:58:10Z"
-    },
-    {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "description": "[THE HACKER NEWS] CISA flags actively exploited VMware vCenter and ONLYOFFICE Workspace flaws that can enable SSO takeover and remote code execution, respectively.",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "date": "2026-12-16T05:46:00Z"
-    },
-    {
-      "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
-      "description": "[CNA] Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
-      "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
-      "date": "2026-12-16T05:25:00Z"
-    },
-    {
-      "title": "Why cybersecurity spend could lift Indian IT, but budget limits could be a worry",
-      "description": "[THE FINANCIAL EXPRESS] HSBC sees cybersecurity spending creating new opportunities for Indian IT services firms, but budget constraints could limit growth.",
-      "url": "https://www.financialexpress.com/market/why-cybersecurity-spend-could-lift-indian-it-but-budget-limits-could-be-a-worry-4411364/",
-      "date": "2026-12-16T04:35:49Z"
-    },
-    {
-      "title": "Hong Kong regulator urges firms to tighten cybersecurity after data breaches rise",
-      "description": "[THE ECONOMIC TIMES] Hong Kong\u2019s SFC has urged financial firms to strengthen cybersecurity following rising data breaches, calling for immediate incident reporting, customer notifications and stronger safeguards. The regulator also warned that AI could amplify cyber...",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/hong-kong-regulator-urges-firms-to-tighten-cybersecurity-after-data-breaches-rise/articleshow/136777502.cms",
-      "date": "2026-12-16T04:25:44Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "date": "2026-12-16T04:25:11Z"
-    },
-    {
-      "title": "Swee Lee customer details exposed in data breach",
-      "description": "[THE STRAITS TIMES] Swee Lee says customer data was compromised in a data breach, but there is no indication payment details were affected. Read more at straitstimes.com.",
-      "url": "https://www.straitstimes.com/singapore/swee-lee-hit-by-data-breach-says-no-indication-customers-payment-details-were-compromised",
-      "date": "2026-12-16T04:05:37Z"
-    },
-    {
-      "title": "Bernstein upgrades Kotak Mahindra Bank to Outperform, raises target price to Rs 640. What\u2019s behind the optimism?",
-      "description": "[THE ECONOMIC TIMES] Bernstein upgraded Kotak Mahindra Bank to Outperform and raised its target price to Rs 640, implying 24% upside, citing potential lending-share gains and a valuation re-rating. Jefferies also increased its portfolio weight in the bank, while the...",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bernstein-upgrades-kotak-mahindra-bank-to-outperform-raises-target-price-to-rs-640-whats-behind-the-optimism/articleshow/136776941.cms",
-      "date": "2026-12-16T03:52:26Z"
-    },
-    {
-      "title": "Nomura sees TCS cybersecurity revenue rising as AI threats grow",
-      "description": "[NEWSBYTES] Tata Consultancy Services (TCS) is poised for growth in cybersecurity as AI-driven threats rise, with Nomura maintaining a 'Buy' rating and a target price of Rs 2,900.",
-      "url": "https://www.newsbytesapp.com/news/business/nomura-sees-tcs-cybersecurity-revenue-rising-as-ai-threats-grow/tldr",
-      "date": "2026-12-16T03:44:38Z"
-    },
-    {
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia\u2019s Woolworths grocery stores",
-      "description": "[ANCHORAGE DAILY NEWS] The company\u2019s effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars.",
-      "url": "https://www.adn.com/business-economy/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-      "date": "2026-12-16T03:42:43Z"
-    },
-    {
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "description": "[ISC] It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "date": "2026-12-16T00:11:40Z"
-    },
-    {
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "description": "[ISC] Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "date": "2026-12-15T13:33:19Z"
-    },
-    {
-      "title": "AI Recovers Typing from Audio",
-      "description": "[SCHNEIER] Here&#8217;s someone who asked GPT Astra 6.3 to recover typing from a video. This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "date": "2026-12-15T12:03:49Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-15T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "date": "2026-12-15T02:00:03Z"
-    },
-    {
-      "title": "Upcoming Speaking Engagements",
-      "description": "[SCHNEIER] This is a current list of where and when I am scheduled to speak: I\u2019m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "date": "2026-12-14T17:09:37Z"
-    },
-    {
-      "title": "AI Solves J.O. Mauborgone\u2019s 1915 Cipher",
-      "description": "[SCHNEIER] Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "date": "2026-12-14T12:04:40Z"
-    },
-    {
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-      "description": "[ISC] Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33622",
-      "date": "2026-12-14T06:30:32Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "date": "2026-12-11T22:06:33Z"
-    },
-    {
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "description": "[SCHNEIER] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money. This scam is new to me. Imagine that...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "date": "2026-12-11T12:04:04Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-11T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "description": "[CISA] Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026: CISA has updated this Alert to include...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-09T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-16 20:07 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "Offgridsurvival.com"
+            },
+            "author": null,
+            "title": "Microsoft President Warns AI Cyberattack Could Disrupt Power, Water or Food Supplies Within 60 Days",
+            "description": "Microsoft President Warns AI Cyberattack Could Disrupt Power, Water or Food Supplies Within 60 Days\nMicrosoft's president warns AI could trigger cyberattacks disrupting power, water or food supplies within 60 days. Here's what you need to know to prepare.\nThi\u2026",
+            "url": "https://offgridsurvival.com/microsoft-president-warns-ai-cyberattack-could-disrupt-power-water-or-food-supplies-within-60-days/",
+            "urlToImage": "https://offgridsurvival.com/wp-content/themes/church_10/images/2026/12/ai60days.jpg",
+            "publishedAt": "2026-12-15T20:06:22Z",
+            "content": "For months, we\u2019ve been warning our readers about the growing threat posed by artificial intelligence and the possibility of devastating cyberattacks against the infrastructure that keeps modern civil\u2026 [+8795 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": "Bill Toulas",
+            "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+            "description": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+            "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg",
+            "publishedAt": "2026-12-15T20:00:03Z",
+            "content": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealin\u2026 [+3793 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Digital Journal"
+            },
+            "author": "Jennifer Friesen",
+            "title": "U of T to study how AI agents can share data safely",
+            "description": "RBC and Bell Canada are contributing $10 million to a new AI security institute, and the University of Toronto is matching it.\nThe post U of T to study how AI agents can share data safely appeared first on Digital Journal.",
+            "url": "https://www.digitaljournal.com/article/u-of-t-to-study-how-ai-agents-can-share-data-safely/",
+            "urlToImage": "https://www.digitaljournal.com/wp-content/uploads/2026/12/Featured-Image-Photo-by-5.png",
+            "publishedAt": "2026-12-15T19:51:51Z",
+            "content": "A company might let its own AI agent read a file and think twice before letting it pass that file to another agent. A new University of Toronto (U of T) institute will study how to check whether the \u2026 [+2799 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "ZyCrypto"
+            },
+            "author": "Brenda Ngari",
+            "title": "\u201cBitcoin Is on Sale\u201d: Michael Saylor Sees Massive BTC Buying Opportunity as Price Trades 33% Below Key Historical Benchmark",
+            "description": "Michael Saylor says Bitcoin is on sale as BTC trades 33.3% below its 200-week moving average, while Strategy sits on $25.4 billion in unrealized losses.",
+            "url": "https://zycrypto.com/michael-saylor-bitcoin-on-sale-200-week-average/",
+            "urlToImage": "https://zycrypto.com/wp-content/uploads/2026/12/bitcoin-is-on-sale-michael-saylor-sees-massive-btc-rxuztb.webp",
+            "publishedAt": "2026-12-15T19:48:57Z",
+            "content": "Bitcoin BTC$45,439 may be enduring another painful market downturn, but Michael Saylor is seeing an opportunity where others see trouble. The Strategy executive chairman has reignited bullish sentime\u2026 [+2841 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Seclists.org"
+            },
+            "author": "Date",
+            "title": "APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4",
+            "description": "Posted by KC Chambers via Fulldisclosure on Dec 15\ufeff-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA256\n\nAPPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4\n\niOS 26.7.4 and iPadOS 26.7.4 addresses the following issues.\nInformation about the security content is also\u2026",
+            "url": "https://seclists.org/fulldisclosure/2026/Dec/21",
+            "urlToImage": "https://seclists.org/images/fulldisclosure-img.png",
+            "publishedAt": "2026-12-15T19:48:16Z",
+            "content": "From: KC Chambers via Fulldisclosure &lt;fulldisclosure () seclists org&gt;Date: Mon, 14 Dec 2026 19:09:12 -0500\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA256\r\nAPPLE-SA-12-14-2026-2 iOS 26.7.4 an\u2026 [+49925 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Theregister.com"
+            },
+            "author": "Jessica Lyons",
+            "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+            "description": "Crims put victim discovery on autopilot",
+            "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+            "urlToImage": "https://image.theregister.com/5316835.webp?width=1200",
+            "publishedAt": "2026-12-15T19:44:59Z",
+            "content": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according \u2026 [+3287 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "pymnts.com"
+            },
+            "author": "PYMNTS",
+            "title": "Irregular Raises $200 Million for AI Defenses",
+            "description": "Israel-based artificial intelligence security lab\u00a0Irregular\u00a0has raised $200 million in new funding. The company\u2019s Series B round,\u00a0announced\u00a0Tuesday (Dec. 15), values Irregular at $1.5 billion and will help it as it expands its compute, containment and control\u2026",
+            "url": "https://www.pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses/",
+            "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/Irregular-AI-funding.jpeg",
+            "publishedAt": "2026-12-15T19:44:26Z",
+            "content": "Israel-based artificial intelligence security lab\u00a0Irregular\u00a0has raised $200 million in new funding.The companys Series B round,\u00a0announced\u00a0Tuesday (Dec. 15), values Irregular at $1.5 billion and will \u2026 [+2294 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Observer"
+            },
+            "author": "Tim Keary",
+            "title": "In Marc Benioff\u2019s Salesforce Pilot, Clients Can Block Claude From Editing Deals",
+            "description": "Marc Benioff has credited A.I. with letting Salesforce pause some hiring. His own security team now has to keep an eye on the agents doing the work.",
+            "url": "https://observer.com/2026/12/marc-benioff-salesforce-claude-agent-access/",
+            "urlToImage": "https://observer.com/wp-content/uploads/sites/2/2026/12/GettyImages-2294931750.jpg?quality=80",
+            "publishedAt": "2026-12-15T19:26:11Z",
+            "content": "Salesforce CEO Marc Benioff delivers the Dreamforce keynote in San Francisco on Sept. 15. His partnership with Anthropic lets sales teams work on deals inside Claude. Photo by Benjamin Fanjoy/Getty I\u2026 [+3245 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "SiliconANGLE News"
+            },
+            "author": "Zeus Kerravala",
+            "title": "A real megawatt beats a hypothetical gigawatt: QumulusAI\u2019s case for \u2018pockets of power\u2019",
+            "description": "As the year is coming to an end, much of the artificial intelligence discussion has been in gigawatts. Every few weeks, another data center announcement came, each bigger than the last. Those projects matter for frontier AI, but they do nothing for a business\u2026",
+            "url": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Mike1.png",
+            "publishedAt": "2026-12-15T19:16:27Z",
+            "content": "As the year is coming to an end, much of the artificial intelligence discussion has been in gigawatts. Every few weeks, another data center announcement came, each bigger than the last. Those project\u2026 [+8244 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Microsoft.com"
+            },
+            "author": "Ran Rosin",
+            "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+            "description": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.\nThe post Microsoft named an Overall Leade\u2026",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+            "urlToImage": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/KuppingerCole-2.jpg",
+            "publishedAt": "2026-12-15T19:15:00Z",
+            "content": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes wi\u2026 [+7164 chars]"
+        }
+    ]
 }
