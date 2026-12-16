@@ -1,11 +1,155 @@
 {
-  "updated": "2026-12-16 06:51:01 UTC",
+  "updated": "2026-12-16 18:30:55 UTC",
   "news": [
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "description": "[BLEEPINGCOMPUTER] A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "date": "2026-12-16T18:15:05Z"
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "description": "[FEEDS] Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The...",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "date": "2026-12-16T17:00:55Z"
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "description": "[FEEDS] Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue...",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "date": "2026-12-16T16:56:17Z"
+    },
+    {
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "description": "[BLEEPINGCOMPUTER] A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "date": "2026-12-16T16:46:07Z"
+    },
+    {
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "description": "[ISC] I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading...",
+      "url": "https://isc.sans.edu/diary/rss/33632",
+      "date": "2026-12-16T15:38:20Z"
+    },
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "description": "[BLEEPINGCOMPUTER] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands....",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "date": "2026-12-16T15:28:51Z"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian...",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "date": "2026-12-16T15:16:11Z"
+    },
+    {
+      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+      "description": "[BLEEPINGCOMPUTER] As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening...",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "date": "2026-12-16T15:00:10Z"
+    },
+    {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "description": "[BLEEPINGCOMPUTER] Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "date": "2026-12-16T13:01:09Z"
+    },
+    {
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "description": "[FEEDS] An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds...",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "date": "2026-12-16T12:54:08Z"
+    },
+    {
+      "title": "Hacking the Law",
+      "description": "[SCHNEIER] In 2021 I first wrote about AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries....",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "date": "2026-12-16T12:02:57Z"
+    },
+    {
+      "title": "Rebuild the planet",
+      "description": "[FEEDS] For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and company I\u2019ve talked to with...",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "date": "2026-12-16T11:46:04Z"
+    },
+    {
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "description": "[FEEDS] GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as...",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "date": "2026-12-16T11:24:34Z"
+    },
+    {
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "description": "[BLEEPINGCOMPUTER] Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "date": "2026-12-16T10:54:04Z"
+    },
+    {
+      "title": "Thousands of Gloucester lottery players hit by data breach",
+      "description": "[GLOUCESTERSHIRE LIVE] Names, addresses, dates of birth and lottery transactions have been compromised",
+      "url": "https://www.gloucestershirelive.co.uk/news/gloucester-news/thousands-gloucester-lottery-players-hit-11281250",
+      "date": "2026-12-16T06:00:00Z"
+    },
+    {
+      "title": "CFMEU-linked man charged with sharing intimate images",
+      "description": "[PERTHNOW] Police have arrested a Seaford man after he fled a morning train, charging him with distributing intimate images related to a data breach of a former member.",
+      "url": "https://www.perthnow.com.au/news/crime/cfmeu-linked-man-charged-with-sharing-intimate-images-c-23308168",
+      "date": "2026-12-16T05:58:10Z"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "description": "[THE HACKER NEWS] CISA flags actively exploited VMware vCenter and ONLYOFFICE Workspace flaws that can enable SSO takeover and remote code execution, respectively.",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "date": "2026-12-16T05:46:00Z"
+    },
+    {
+      "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
+      "description": "[CNA] Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
+      "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
+      "date": "2026-12-16T05:25:00Z"
+    },
+    {
+      "title": "Why cybersecurity spend could lift Indian IT, but budget limits could be a worry",
+      "description": "[THE FINANCIAL EXPRESS] HSBC sees cybersecurity spending creating new opportunities for Indian IT services firms, but budget constraints could limit growth.",
+      "url": "https://www.financialexpress.com/market/why-cybersecurity-spend-could-lift-indian-it-but-budget-limits-could-be-a-worry-4411364/",
+      "date": "2026-12-16T04:35:49Z"
+    },
+    {
+      "title": "Hong Kong regulator urges firms to tighten cybersecurity after data breaches rise",
+      "description": "[THE ECONOMIC TIMES] Hong Kong\u2019s SFC has urged financial firms to strengthen cybersecurity following rising data breaches, calling for immediate incident reporting, customer notifications and stronger safeguards. The regulator also warned that AI could amplify cyber...",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/hong-kong-regulator-urges-firms-to-tighten-cybersecurity-after-data-breaches-rise/articleshow/136777502.cms",
+      "date": "2026-12-16T04:25:44Z"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
       "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "url": "https://isc.sans.edu/diary/rss/33630",
       "date": "2026-12-16T04:25:11Z"
+    },
+    {
+      "title": "Swee Lee customer details exposed in data breach",
+      "description": "[THE STRAITS TIMES] Swee Lee says customer data was compromised in a data breach, but there is no indication payment details were affected. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/singapore/swee-lee-hit-by-data-breach-says-no-indication-customers-payment-details-were-compromised",
+      "date": "2026-12-16T04:05:37Z"
+    },
+    {
+      "title": "Bernstein upgrades Kotak Mahindra Bank to Outperform, raises target price to Rs 640. What\u2019s behind the optimism?",
+      "description": "[THE ECONOMIC TIMES] Bernstein upgraded Kotak Mahindra Bank to Outperform and raised its target price to Rs 640, implying 24% upside, citing potential lending-share gains and a valuation re-rating. Jefferies also increased its portfolio weight in the bank, while the...",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bernstein-upgrades-kotak-mahindra-bank-to-outperform-raises-target-price-to-rs-640-whats-behind-the-optimism/articleshow/136776941.cms",
+      "date": "2026-12-16T03:52:26Z"
+    },
+    {
+      "title": "Nomura sees TCS cybersecurity revenue rising as AI threats grow",
+      "description": "[NEWSBYTES] Tata Consultancy Services (TCS) is poised for growth in cybersecurity as AI-driven threats rise, with Nomura maintaining a 'Buy' rating and a target price of Rs 2,900.",
+      "url": "https://www.newsbytesapp.com/news/business/nomura-sees-tcs-cybersecurity-revenue-rising-as-ai-threats-grow/tldr",
+      "date": "2026-12-16T03:44:38Z"
+    },
+    {
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia\u2019s Woolworths grocery stores",
+      "description": "[ANCHORAGE DAILY NEWS] The company\u2019s effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars.",
+      "url": "https://www.adn.com/business-economy/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "date": "2026-12-16T03:42:43Z"
     },
     {
       "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
@@ -14,130 +158,10 @@
       "date": "2026-12-16T00:11:40Z"
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "description": "[BLEEPINGCOMPUTER] Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "date": "2026-12-15T20:53:52Z"
-    },
-    {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "description": "[BLEEPINGCOMPUTER] Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "date": "2026-12-15T20:00:03Z"
-    },
-    {
-      "title": "MDOT says hackers gained some HR records in cybersecurity attack",
-      "description": "[JACKSON CLARION-LEDGER] Hackers gained access to some employee records during a cyberattack targeting the Mississippi Department of Transportation, agency official says.",
-      "url": "https://eu.clarionledger.com/story/news/2026/12/15/mdot-says-hackers-gained-some-hr-records-in-cybersecurity-attack/93243829007/",
-      "date": "2026-12-15T18:17:54Z"
-    },
-    {
-      "title": "Severity of Woolworths hack critical to recovery timelines, experts say",
-      "description": "[ABC (AUSTRALIAN BROADCASTING CORPORATION)] There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.",
-      "url": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700",
-      "date": "2026-12-15T18:00:00Z"
-    },
-    {
-      "title": "Hackers Breach 80 U.S. Government Agencies via Microsoft Software Flaw",
-      "description": "[NATURAL NEWS] Approximately 80 federal, state and local government agencies were compromised after hackers exploited a vulnerability in Microsoft\u2019s Internet Information Services (IIS) software, according to data reviewed by Reuters and research from three...",
-      "url": "https://www.naturalnews.com/2026-12-15-hackers-breach-govt-agencies-microsoft-software-flaw.html",
-      "date": "2026-12-15T17:52:35Z"
-    },
-    {
-      "title": "Kotak Mahindra Bank to raise cybersecurity spending to 20% of tech budget amid rising threats: CTO explains why",
-      "description": "[LIVEMINT] Kotak Mahindra Bank plans to double the share of technology spending devoted to cybersecurity, from 10% to 20%, over the next year. The investment will target cloud protection, data security, third-party vendors and AI systems as cyber threats grow...",
-      "url": "https://www.livemint.com/industry/banking/kotak-mahindra-bank-to-raise-cybersecurity-spending-to-20-of-tech-budget-amid-rising-threats-cto-explains-why-11797354161886.html",
-      "date": "2026-12-15T17:34:41Z"
-    },
-    {
-      "title": "2026 Was Cybersecurity's Turning Point. In 2027, Defenders Must Catch Up",
-      "description": "[NDTV.COM] For years, security experts warned that artificial intelligence would one day run cyberattacks by itself. In 2026, that began to happen.",
-      "url": "https://www.ndtv.com/india-news/2026-was-cybersecuritys-turning-point-in-2027-defenders-must-catch-up-12469328",
-      "date": "2026-12-15T17:27:44Z"
-    },
-    {
-      "title": "Trump\u2019s Cyber Chief Pick Held Anthropic Shares After Helping Pentagon Blacklist AI Firm",
-      "description": "[TIMES NOW] Kirsten Davies, nominated by President Trump to lead U.S. cybersecurity, owned shares in AI firm Anthropic after playing a key role in the Pentagon's decision to blacklist the company. , US News, Times Now",
-      "url": "https://www.timesnownews.com/world/us/us-news/trumps-cyber-chief-pick-held-anthropic-shares-after-helping-pentagon-blacklist-ai-firm-article-156679919",
-      "date": "2026-12-15T17:16:10Z"
-    },
-    {
-      "title": "Alexandria Student Information Exposed In Health Service Data Breach: ACPS",
-      "description": "[JOLIET, IL PATCH] A data breach involving a telehealth company has exposed student data across the region, school officials said.",
-      "url": "https://patch.com/virginia/oldtownalexandria/alexandria-students-information-exposed-health-service-data-breach-acps",
-      "date": "2026-12-15T16:59:54Z"
-    },
-    {
-      "title": "Arnotts and Brown Thomas customers targeted in data breach",
-      "description": "[IRISH MIRROR] The hack targeted an international marketing agency called Yotpo",
-      "url": "https://www.irishmirror.ie/news/irish-news/arnotts-brown-thomas-customers-targeted-37981235",
-      "date": "2026-12-15T16:41:59Z"
-    },
-    {
-      "title": "Police launch probe into NHS ambulance service 'hit by data breach\u2019",
-      "description": "[GB NEWS] Police launch 'cyber attack' probe after NHS ambulance service 'hit by data breach\u2019 days before Christmas . A major police investigation has been launched after an NHS ambulance service was hit by a data breach",
-      "url": "https://www.gbnews.com/tech/east-midlands-ambulance-service-data-breach-nhs",
-      "date": "2026-12-15T16:29:27Z"
-    },
-    {
-      "title": "Brown Thomas and Arnotts customer details potentially stolen in data breach",
-      "description": "[THE IRISH TIMES] Retail group says \u2018no payment card details, loyalty information or passwords were shared or accessed\u2019",
-      "url": "https://www.irishtimes.com/ireland/2026/12/15/brown-thomas-and-arnotts-customer-details-potentially-stolen-in-data-breach/",
-      "date": "2026-12-15T16:27:23Z"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "description": "[FEEDS] Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks...",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "date": "2026-12-15T16:22:43Z"
-    },
-    {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "description": "[BLEEPINGCOMPUTER] A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "date": "2026-12-15T16:18:25Z"
-    },
-    {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "description": "[FEEDS] Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key...",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "date": "2026-12-15T16:10:25Z"
-    },
-    {
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "description": "[BLEEPINGCOMPUTER] Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "date": "2026-12-15T16:00:30Z"
-    },
-    {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "description": "[BLEEPINGCOMPUTER] The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate,...",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "date": "2026-12-15T15:01:11Z"
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "description": "[FEEDS] Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features...",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "date": "2026-12-15T14:27:17Z"
-    },
-    {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "description": "[ISC] Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
       "url": "https://isc.sans.edu/diary/rss/33626",
       "date": "2026-12-15T13:33:19Z"
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "description": "[FEEDS] By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened...",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "date": "2026-12-15T12:40:00Z"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "description": "[FEEDS] An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an...",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "date": "2026-12-15T12:35:00Z"
     },
     {
       "title": "AI Recovers Typing from Audio",
@@ -150,18 +174,6 @@
       "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-15T12:00:00Z"
-    },
-    {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "description": "[BLEEPINGCOMPUTER] Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "date": "2026-12-15T11:14:19Z"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "description": "[FEEDS] TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in...",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "date": "2026-12-15T11:00:00Z"
     },
     {
       "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
@@ -188,12 +200,6 @@
       "date": "2026-12-14T06:30:32Z"
     },
     {
-      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33620",
-      "date": "2026-12-14T02:00:02Z"
-    },
-    {
       "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
       "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
@@ -210,12 +216,6 @@
       "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "date": "2026-12-11T12:00:00Z"
-    },
-    {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "description": "[SCHNEIER] The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we&#8217;ve seen data as a valuable asset in a...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "date": "2026-12-10T12:03:43Z"
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
