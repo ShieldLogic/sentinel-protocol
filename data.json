@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-15 13:33:42 UTC",
-  "news": [
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "description": "[FEEDS] By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened...",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "date": "2026-12-15T12:40:00Z"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "description": "[FEEDS] An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an...",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "date": "2026-12-15T12:35:00Z"
-    },
-    {
-      "title": "AI Recovers Typing from Audio",
-      "description": "[SCHNEIER] Here&#8217;s someone who asked GPT Astra 6.3 to recover typing from a video. This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "date": "2026-12-15T12:03:49Z"
-    },
-    {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "description": "[BLEEPINGCOMPUTER] Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "date": "2026-12-15T11:14:19Z"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "description": "[FEEDS] TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in...",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "date": "2026-12-15T11:00:00Z"
-    },
-    {
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "description": "[BLEEPINGCOMPUTER] Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "date": "2026-12-15T09:54:27Z"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also...",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "date": "2026-12-15T09:27:30Z"
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "description": "[BLEEPINGCOMPUTER] New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "date": "2026-12-15T08:55:30Z"
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "description": "[BLEEPINGCOMPUTER] Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "date": "2026-12-15T08:47:51Z"
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "description": "[FEEDS] Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as...",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "date": "2026-12-15T08:46:42Z"
-    },
-    {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "description": "[BLEEPINGCOMPUTER] US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "date": "2026-12-15T07:29:12Z"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "date": "2026-12-15T02:00:03Z"
-    },
-    {
-      "title": "Changi Airport Group data breach: Stolen data tied to flights completed before Aug 1, 2026",
-      "description": "[THE STRAITS TIMES] Changi Airport Group data breach affects personal data of 1.7 million passengers, with flights completed before Aug 1, 2026 affected. Read more at straitstimes.com.",
-      "url": "https://www.straitstimes.com/singapore/changi-airport-group-data-breach-stolen-data-tied-to-flights-completed-before-aug-1-2026",
-      "date": "2026-12-15T01:23:15Z"
-    },
-    {
-      "title": "US takes down Akira ransomware network after $3M USDT seizure",
-      "description": "[CRYPTO BREAKING NEWS] U.S. prosecutors say they have disrupted the Akira ransomware network in an international operation tied to an estimated $400 million in ransom payments.",
-      "url": "https://www.cryptobreaking.com/us-takes-down-akira-ransomware/",
-      "date": "2026-12-15T01:11:59Z"
-    },
-    {
-      "title": "Can this stock capitalise on India's cybersecurity boom?",
-      "description": "[LIVEMINT] Cyberattacks, data breaches and online fraud have made cybersecurity a growing area of corporate spending.",
-      "url": "https://www.livemint.com/market/stock-market-news/ivalue-infosolutions-share-price-cybersecurity-stocks-in-india-11797250261850.html",
-      "date": "2026-12-15T01:00:14Z"
-    },
-    {
-      "title": "Mass.\u2019 fiscal system taken down after \u2018cybersecurity incident\u2019",
-      "description": "[NBC10 BOSTON] Officials were hoping to restore access Monday to Massachusetts' financial and accounting system after a suspected \"cybersecurity incident\" prompted its...",
-      "url": "https://www.nbcboston.com/news/local/massachusetts-fiscal-system-cybersecurity-incident/4064180/",
-      "date": "2026-12-15T00:41:36Z"
-    },
-    {
-      "title": "Microsoft security flaw exploited to target dozens of government agencies across the US, cybersecurity firms say",
-      "description": "[HINDUSTAN TIMES] The cybersecurity firms said they identified the hacking activity by analysing detailed logs left behind by the attackers and inadvertently exposed online.",
-      "url": "https://www.hindustantimes.com/world-news/us-news/microsoft-security-flaw-exploited-to-target-dozens-of-government-agencies-across-the-us-cybersecurity-firms-say-101797291705533.html",
-      "date": "2026-12-15T00:25:48Z"
-    },
-    {
-      "title": "Hackers exploited Microsoft flaw to target government agencies",
-      "description": "[CHICAGO TRIBUNE] Several federal, state and local government agencies across the U.S. have been targeted in cyberattacks that exploited a recently disclosed vulnerability in Microsoft\u2019s software, according to cybersecurity firms.",
-      "url": "https://www.chicagotribune.com/2026/12/14/hackers-microsoft-flaw-cyberattacks/",
-      "date": "2026-12-15T00:22:15Z"
-    },
-    {
-      "title": "Massachusetts fiscal system taken down after \u2018cybersecurity incident\u2019",
-      "description": "[THE BOSTON GLOBE] Stories you may have missed from the world of business.",
-      "url": "https://www.bostonglobe.com/2026/12/14/business/massachusetts-fiscal-system-cybersecurity/",
-      "date": "2026-12-15T00:21:46Z"
-    },
-    {
-      "title": "Why Cyberattack Outages Like Principal's Are Stretching Longer",
-      "description": "[BUSINESS INSIDER] We should brace for more, and longer, outages because of the damage that AI-enabled hacking can do in a matter of seconds, cybersecurity experts say.",
-      "url": "https://www.businessinsider.com/why-cyberattack-disruptions-are-stretching-longer-principal-outage-2026-12",
-      "date": "2026-12-15T00:02:00Z"
-    },
-    {
-      "title": "Barnes & Noble, Paper Source customers potentially impacted by data breach",
-      "description": "[NBC 5 CHICAGO] Barnes & Noble said a third-party service provider that manages reviews and ratings for the bookstore chain has reported a data breach.",
-      "url": "https://www.nbcchicago.com/news/local/barnes-noble-alerts-customers-of-data-breach-involving-third-party-provider/4029365/",
-      "date": "2026-12-14T23:55:27Z"
-    },
-    {
-      "title": "AI, trust, and resilience set to define cybersecurity in Australia and New Zealand in 2027",
-      "description": "[ITWIRE] Attackers are moving faster, taking data rather than locking it, and increasingly logging in with legitimate credentials instead of breaking in. As organisations across...",
-      "url": "https://itwire.com/guest-articles/guest-opinion/ai-trust-and-resilience-set-to-define-cybersecurity-in-australia-and-new-zealand-in-2027",
-      "date": "2026-12-14T23:53:20Z"
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "description": "[BLEEPINGCOMPUTER] Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "date": "2026-12-14T21:56:54Z"
-    },
-    {
-      "title": "Upcoming Speaking Engagements",
-      "description": "[SCHNEIER] This is a current list of where and when I am scheduled to speak: I\u2019m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "date": "2026-12-14T17:09:37Z"
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "description": "[FEEDS] Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes....",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "date": "2026-12-14T17:01:55Z"
-    },
-    {
-      "title": "AI Solves J.O. Mauborgone\u2019s 1915 Cipher",
-      "description": "[SCHNEIER] Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "date": "2026-12-14T12:04:40Z"
-    },
-    {
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-      "description": "[ISC] Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33622",
-      "date": "2026-12-14T06:30:32Z"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33620",
-      "date": "2026-12-14T02:00:02Z"
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "description": "[ISC] ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt...",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "date": "2026-12-13T15:02:32Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "date": "2026-12-11T22:06:33Z"
-    },
-    {
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "description": "[ISC] We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We...",
-      "url": "https://isc.sans.edu/diary/rss/33616",
-      "date": "2026-12-11T18:57:58Z"
-    },
-    {
-      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-      "description": "[ISC] Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry...",
-      "url": "https://isc.sans.edu/diary/rss/33604",
-      "date": "2026-12-11T12:37:07Z"
-    },
-    {
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "description": "[SCHNEIER] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money. This scam is new to me. Imagine that...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "date": "2026-12-11T12:04:04Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-11T12:00:00Z"
-    },
-    {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "description": "[SCHNEIER] The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we&#8217;ve seen data as a valuable asset in a...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "date": "2026-12-10T12:03:43Z"
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "description": "[CISA] Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026: CISA has updated this Alert to include...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-09T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-16 04:55 UTC",
+    "news": [
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "TOI Tech Desk",
+            "title": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years from ...'",
+            "description": "Matthew Prince warned that AI could expose existing security flaws, disrupting the internet before protections improve. He said banks and less-prepared organizations risk compromise during a two-year security upgrade. Cloudflare accelerated defenses after an \u2026",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-ceo-matthew-prince-sees-very-bad-stories-coming-out-from-the-internet-over-the-next-few-years-from-/articleshow/136746319.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136746321/136746321.jpg",
+            "publishedAt": "2026-12-15T04:25:16Z",
+            "content": "The internet could face a wave of cyber disruptions over the next few years as artificial intelligence uncovers long-hidden weaknesses in widely used security systems, according to Matthew Prince, ch\u2026 [+3983 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Economictimes.com"
+            },
+            "author": "AP",
+            "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+            "description": "Hackers used Microsoft server flaw to target government websites and systems across US states. Infrawatch reported access to 80 government servers within 13 hours after Microsoft's vulnerability disclosure. SOCRadar found evidence of systems in 30 states, inc\u2026",
+            "url": "https://m.economictimes.com/news/international/world-news/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say-government-website-hacking-security-update-iis-vulnerability/articleshow/136745945.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-129508,resizemode-75,msid-136745945/news/international/world-news/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say-government-website-hacking-security-update-iis-vulnerability.jpg",
+            "publishedAt": "2026-12-15T04:16:27Z",
+            "content": "Washington: Several federal, state and local government agencies across the US have been targeted in cyberattacks that exploited a recently disclosed vulnerability in Microsoft's software, according \u2026 [+3018 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Economictimes.com"
+            },
+            "author": "Akash Podishetti",
+            "title": "iValue to TAC Infosec: 7 cybersecurity stocks to track in 2027 as AI threats fuel up to 58% rally",
+            "description": "Cybersecurity stocks rallied in December as investors reacted to AI-driven attacks and demand for quantum-resistant encryption. India\u2019s cybersecurity services industry is forecast to reach $26.65 billion in FY27, strengthening investor interest. Quick Heal su\u2026",
+            "url": "https://m.economictimes.com/markets/stocks/news/ivalue-to-tac-infosec-7-cybersecurity-stocks-to-track-in-2027-as-ai-threats-fuel-up-to-58-rally/super-surge/slideshow/136746288.cms",
+            "urlToImage": "https://img.etimg.com/thumb/msid-136746288,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+            "publishedAt": "2026-12-15T04:16:23Z",
+            "content": "The stock has declined nearly 10% this calendar year. The company provides managed cybersecurity services and threat monitoring solutions, with Kedia Securities holding around 8% as of September.\r\nDi\u2026 [+806 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Economictimes.com"
+            },
+            "author": "Siddhi Nayak",
+            "title": "Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify",
+            "description": "Kotak plans to double cybersecurity spending to 20% of its technology budget next year. It spends about 30 billion rupees on technology, including security, cloud and data protection. Machine attacks and online banking growth heighten concerns, prompting regu\u2026",
+            "url": "https://m.economictimes.com/industry/banking/finance/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify/articleshow/136745792.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-117708,resizemode-75,msid-136745792/industry/banking/finance/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify.jpg",
+            "publishedAt": "2026-12-15T03:59:40Z",
+            "content": "Kotak Mahindra Bank Ltd. plans to double the share of its technology budget for cybersecurity over the next year as increasingly sophisticated attacks powered by artificial intelligence prompt the In\u2026 [+3222 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Free Malaysia Today"
+            },
+            "author": "Bloomberg",
+            "title": "Nato cyber chief urges governments and citizens to go offline",
+            "description": "Cybercriminals are increasingly using AI to mount more effective attacks, said Tonis Saar, director of the Nato Cooperative Cyber Defence Centre of Excellence.",
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/nato-cyber-chief-urges-governments-and-citizens-to-go-offline",
+            "urlToImage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/11/7cbb867e-b8a1-4f57-99f1-39899fbea343-AFP__20261102__D66W7CQ__v3__HighRes__TopshotBelgiumRetailFoodCyberattack_cropped.webp",
+            "publishedAt": "2026-12-15T03:58:56Z",
+            "content": "Tonis Saar cited cyberattacks on France's refrigeration systems as an example of why devices that do not need internet connectivity should be taken offline. (AFP pic)\nBRUSSELS: Governments, businesse\u2026 [+3074 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New Zealand Herald"
+            },
+            "author": "RNZ",
+            "title": "Chris Hipkins\u2019 \u2018careless\u2019 cyber security comments could bring unwanted attention, Mark Mitchell says",
+            "description": "Labour has not asked for a cybersecurity briefing, Mark Mitchell says.",
+            "url": "https://www.nzherald.co.nz/nz/politics/chris-hipkins-careless-cyber-security-comments-could-bring-unwanted-attention-mark-mitchell-says/6GCOTU3XGRBM3I2XAILBVQJQIM/",
+            "urlToImage": "https://www.nzherald.co.nz/resizer/v2/55BSJT6JGRD5NJZ5TQLTVYTOFQ.jpg?auth=0f39fa550d38b58b947ee39528d3113efb0d40a9d99cf5a4ee369164adce6c92",
+            "publishedAt": "2026-12-15T03:56:39Z",
+            "content": "But acting Associate National Security and Intelligence Minister Mark Mitchell told RNZ that Hipkins could have a full briefing on what actions had been taken, he only has to ask, something he has fa\u2026 [+2003 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Trak.in"
+            },
+            "author": "Mohul Ghosh",
+            "title": "Kotak Mahindra Bank Restores UPI and Apps After Cloud Security Scare",
+            "description": "Kotak Mahindra Bank temporarily suspended UPI, net banking, and mobile apps on December 14 after detecting suspicious cloud activity, leaving users facing failed payments.\nThe post Kotak Mahindra Bank Restores UPI and Apps After Cloud Security Scare appeared \u2026",
+            "url": "https://trak.in/stories/kotak-mahindra-bank-restores-upi-digital-apps-cloud-security-scare/",
+            "urlToImage": "https://trak.in/stories/wp-content/uploads/2026/12/kotak-mahindra-bank-restores-upi-and-apps-after-cloud-security-scare.webp",
+            "publishedAt": "2026-12-15T03:51:26Z",
+            "content": "Kotak Mahindra Bank restored all disrupted digital banking services on December 14, 2026, hours after taking them offline as a precaution against suspicious activity in parts of its cloud infrastruct\u2026 [+4431 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNA"
+            },
+            "author": null,
+            "title": "Australian regulators urge financial firms to bolster cyber defences as attacks mount",
+            "description": "SYDNEY, Dec 15 : Australia's main financial regulators urged banks and other institutions on Tuesday to strengthen their cyber defences following a spate of attacks targeting companies across the retail, healthcare and services sectors.In a quarterly statemen\u2026",
+            "url": "https://www.channelnewsasia.com/business/australian-regulators-urge-financial-firms-bolster-cyber-defences-attacks-mount-6716671",
+            "urlToImage": "https://dam.mediacorp.sg/image/upload/s--SGj8NV0n--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-15T034554Z_2_LYNXNPEMBE09C_RTROPTP_3_CYBERSECURITY-JAVA.JPG?itok=CZM6WJIc",
+            "publishedAt": "2026-12-15T03:45:54Z",
+            "content": "SYDNEY, Dec 15 : Australia's main financial regulators urged banks and other institutions on Tuesday to strengthen their cyber defences following a spate of attacks targeting companies across the ret\u2026 [+2209 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BusinessLine"
+            },
+            "author": "AP- PTI",
+            "title": "US government agencies targeted in AI-driven cyberattacks exploiting Microsoft vulnerability",
+            "description": "Cybersecurity firms report AI-driven attacks exploiting a Microsoft vulnerability, with hackers accessing over 80 US government servers across more than 30 states.",
+            "url": "https://www.thehindubusinessline.com/info-tech/us-government-agencies-targeted-in-ai-driven-cyberattacks-exploiting-microsoft-vulnerability/article71816361.ece",
+            "urlToImage": "https://bl-i.thgim.com/public/incoming/1sduq5/article71816497.ece/alternates/LANDSCAPE_1200/2026-11-13T173218Z_1980271444_RC25NOAXMJZH_RTRMADP_3_MICROSOFT-OUTAGES.JPG",
+            "publishedAt": "2026-12-15T03:45:36Z",
+            "content": "Several federal, state and local government agencies across the US have been targeted in cyberattacks that exploited a recently disclosed vulnerability in Microsofts software, according to research f\u2026 [+2963 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Dailymail.com"
+            },
+            "author": "Taylor Rice",
+            "title": "Aussie unleashes on Woolworths signs that made her ashamed to use cash",
+            "description": "An Aussie shopper said the signs repositioned cash as 'something for those who need it, rather than something consumers are entitled to choose'.",
+            "url": "https://www.dailymail.com/news/article-16369837/Aussie-unleashes-signs-Woolworths-ashamed-use-cash.html",
+            "urlToImage": "https://i.dailymail.com/1s/2026/12/15/03/113091989-0-image-m-9_1797305479266.jpg",
+            "publishedAt": "2026-12-15T03:36:25Z",
+            "content": "An Aussie woman has raised concerns about the future of cash after spotting two notices at Woolworths discouraging shoppers from using the payment method.\r\nShopper Nicki Ritchie said one sign told cu\u2026 [+2102 chars]"
+        }
+    ]
 }
