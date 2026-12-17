@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-17 14:44:57 UTC",
-  "news": [
-    {
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "description": "[BLEEPINGCOMPUTER] Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "date": "2026-12-17T14:27:54Z"
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "description": "[BLEEPINGCOMPUTER] The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "date": "2026-12-17T13:24:48Z"
-    },
-    {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and...",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "date": "2026-12-17T12:57:41Z"
-    },
-    {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "description": "[FEEDS] AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents...",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "date": "2026-12-17T12:40:00Z"
-    },
-    {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "description": "[BLEEPINGCOMPUTER] Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "date": "2026-12-17T12:21:42Z"
-    },
-    {
-      "title": "New Cryptanalytic Results Against ECC",
-      "description": "[SCHNEIER] Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek&#8217;s comments: If this...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "date": "2026-12-17T12:06:30Z"
-    },
-    {
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-      "description": "[ISC] &#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "date": "2026-12-17T11:41:08Z"
-    },
-    {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "description": "[FEEDS] Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount...",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "date": "2026-12-17T11:30:39Z"
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "date": "2026-12-17T11:19:46Z"
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "description": "[BLEEPINGCOMPUTER] A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "date": "2026-12-17T10:00:00Z"
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "description": "[FEEDS] The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These...",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "date": "2026-12-17T08:47:35Z"
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "description": "[FEEDS] Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email....",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "date": "2026-12-17T08:36:28Z"
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies,...",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "date": "2026-12-17T08:30:11Z"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "date": "2026-12-17T02:55:12Z"
-    },
-    {
-      "title": "HCLTech, Wipro, LTIMindtree: JPMorgan Says Every $1 Spent On Cybersecurity May Generate $2-3 In Services. But There's A Catch",
-      "description": "[NDTV PROFIT] Quantum computing presents another potential threat. The prospect of quantum computers breaking existing encryption methods is bringing post-quantum cryptography into focus. The technology is designed to protect data against such attacks.",
-      "url": "https://www.ndtvprofit.com/markets/hcltech-wipro-ltimindtree-jpmorgan-says-every-1-spent-on-cybersecurity-may-generate-2-3-in-services-but-theres-a-catch-it-stocks-sensex-today-12475654",
-      "date": "2026-12-17T01:55:49Z"
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "description": "[BLEEPINGCOMPUTER] The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "date": "2026-12-17T01:34:34Z"
-    },
-    {
-      "title": "As cyber incidents climb, collaboration is Australian organisations\u2019 strongest defence",
-      "description": "[ITWIRE] Australia has entered a new era of accelerated cybersecurity threats, according to the Australian Signals Directorate ASD. On 11 December, ASD Director-General Abigail Bradshaw...",
-      "url": "https://itwire.com/guest-articles/guest-opinion/as-cyber-incidents-climb-collaboration-is-australian-organisations-strongest-defence",
-      "date": "2026-12-17T01:00:19Z"
-    },
-    {
-      "title": "We are as vulnerable as everyone else to cyber threats: TCS CTO",
-      "description": "[THE FINANCIAL EXPRESS] As AI speeds up vulnerability detection, Tata Consultancy Services highlights cybersecurity as a lasting business opportunity amid rising system outages, urgent post-quantum cryptography needs, and talent shortages.",
-      "url": "https://www.financialexpress.com/business/industry-we-are-as-vulnerable-as-everyone-else-to-cyber-threats-tcs-cto-4412707/",
-      "date": "2026-12-17T00:50:53Z"
-    },
-    {
-      "title": "Qualtrics appoints Lou Yeck as Chief Information Security Officer",
-      "description": "[ITWIRE] Prominent cybersecurity leader to guide security strategy at Qualtrics",
-      "url": "https://itwire.com/it-people-news/people-moves/qualtrics-appoints-lou-yeck-as-chief-information-security-officer",
-      "date": "2026-12-17T00:22:25Z"
-    },
-    {
-      "title": "Pet names and executors among information exposed in Willful data breach",
-      "description": "[CBC.CA] A Canadian company that helps people plan their wills has become the latest to report that some of its clients\u2019 personal data \u2014 from pet names to the first names of those listed in a will \u2014 may have been exposed due to a cyberattack.",
-      "url": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
-      "date": "2026-12-17T00:10:01Z"
-    },
-    {
-      "title": "CSAI Foundation Announces New Executive Steering Committee for AI Resilience Centre of Excellence",
-      "description": "[ITWIRE] Industry leaders will guide Centre\u2019s efforts to advance cybersecurity preparedness and address emerging risks posed by AI",
-      "url": "https://itwire.com/guest-articles/company-news/csai-foundation-announces-new-executive-steering-committee-for-ai-resilience-centre-of-excellence",
-      "date": "2026-12-17T00:05:15Z"
-    },
-    {
-      "title": "Not cybersecurity, not AI: What sent this smallcap up nearly 90% in just over a month?",
-      "description": "[THE FINANCIAL EXPRESS] This stock surged nearly 90% in just over a month, driven by a proposed merger with Infra.Market and strong trading volumes. The deal is set to redefine the century-old paint maker's financial landscape.",
-      "url": "https://www.financialexpress.com/market/stock-insights/not-cybersecurity-not-ai-what-sent-this-smallcap-up-nearly-90-in-just-over-a-month/4412207/",
-      "date": "2026-12-16T23:50:00Z"
-    },
-    {
-      "title": "Vijay Kedia just put Rs 38.5 cr into a pharma stock. Q2 profit nearly matched its FY26 total",
-      "description": "[THE FINANCIAL EXPRESS] In two trading sessions, Vijay Kedia sold about 6% of a cybersecurity smallcap he backed a decade ago. On the second day, he put Rs 38.5 cr into a drug ingredient maker trading barely above its 2021 level. One trade cashes out a famous winner. The...",
-      "url": "https://www.financialexpress.com/market/stock-insights/vijay-kedia-just-put-rs-38-5-cr-into-a-pharma-stock-q2-profit-nearly-matched-its-fy26-total/4412247/",
-      "date": "2026-12-16T23:45:00Z"
-    },
-    {
-      "title": "Some residents\u2019 personal information stolen in Alberta cybersecurity breach",
-      "description": "[THE GLOBE AND MAIL] Province is investigating the incident, immediate focus was \u2018mitigating vulnerabilities,\u2019 Technology Minister says",
-      "url": "https://www.theglobeandmail.com/canada/alberta/article-some-residents-personal-information-stolen-in-alberta-cybersecurity/",
-      "date": "2026-12-16T23:25:57Z"
-    },
-    {
-      "title": "Iran, Russia post threat, Carney says",
-      "description": "[BNN BLOOMBERG] ussia, Iran and North Korea represent the biggest threats to Canada\u2019s cybersecurity because Ottawa has no dialogue or leverage with them, Prime Minister Mark Carney said Wednesday.",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/16/china-poses-less-of-a-cyber-threat-to-canada-than-russia-iran-north-korea-pm-carney/",
-      "date": "2026-12-16T22:44:14Z"
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "description": "[ISC] I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading...",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "date": "2026-12-16T15:38:20Z"
-    },
-    {
-      "title": "Hacking the Law",
-      "description": "[SCHNEIER] In 2021 I first wrote about AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries....",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "date": "2026-12-16T12:02:57Z"
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-16T12:00:00Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "date": "2026-12-16T04:25:11Z"
-    },
-    {
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "description": "[ISC] It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "date": "2026-12-16T00:11:40Z"
-    },
-    {
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "description": "[ISC] Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "date": "2026-12-15T13:33:19Z"
-    },
-    {
-      "title": "AI Recovers Typing from Audio",
-      "description": "[SCHNEIER] Here&#8217;s someone who asked GPT Astra 6.3 to recover typing from a video. This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "date": "2026-12-15T12:03:49Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-15T12:00:00Z"
-    },
-    {
-      "title": "Upcoming Speaking Engagements",
-      "description": "[SCHNEIER] This is a current list of where and when I am scheduled to speak: I\u2019m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "date": "2026-12-14T17:09:37Z"
-    },
-    {
-      "title": "AI Solves J.O. Mauborgone\u2019s 1915 Cipher",
-      "description": "[SCHNEIER] Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "date": "2026-12-14T12:04:40Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "date": "2026-12-11T22:06:33Z"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "description": "[CISA] CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-11T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "description": "[CISA] Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026: CISA has updated this Alert to include...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "date": "2026-12-10T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-09T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-17 17:02 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "SiliconANGLE News"
+            },
+            "author": "Kyt Dotson",
+            "title": "Flox takes on the growing software maintenance problem in the age of AI",
+            "description": "Software supply chain automation startup FloxDev Inc. today announced the general availability of Flox Enterprise, a platform that automates software maintenance from the open-source libraries applications depend on to the environments where they run. The sof\u2026",
+            "url": "https://siliconangle.com/2026/12/16/flox-takes-on-the-growing-software-maintenance-problem-in-the-age-of-ai/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2025/04/shadowy-AI-agents-hovering-around-a-human-employee-working-at-a-keyboard-and-a-computer-screen-abstr.jpeg",
+            "publishedAt": "2026-12-16T17:00:55Z",
+            "content": "Software supply chain automation startup FloxDev Inc. today announced the general availability of Flox Enterprise, a platform that automates software maintenance from the open-source libraries applic\u2026 [+7621 chars]"
+        },
+        {
+            "source": {
+                "id": "fortune",
+                "name": "Fortune"
+            },
+            "author": "Emily Forlini",
+            "title": "States sue major U.S. and Chinese AI companies, seeking to pause development of high-risk models",
+            "description": "The labs are endangering the public by creating technology they do not fully understand, and may not be able to fully control, four state attorney generals contend.",
+            "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2187706237-e1797438448791.jpg",
+            "publishedAt": "2026-12-16T16:58:14Z",
+            "content": "Four states filed a lawsuit against several major AI companies in the U.S. and China seeking a court order to prevent them from training more advanced AI models.The companies are recklessly developin\u2026 [+3453 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Reuters",
+            "title": "Google to let schools opt out of AI search engine tools, will pay $1B in historic FTC settlement",
+            "description": "Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine.",
+            "url": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/google-ftc-schools-settlement.jpg?quality=75&strip=all&1797419435&w=1200",
+            "publishedAt": "2026-12-16T16:56:15Z",
+            "content": "Alphabet\u2019s Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the Federal Trade Commission, an FTC official told Reuters.\u2026 [+2536 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pypi.org"
+            },
+            "author": null,
+            "title": "domaintools-python-sdk added to PyPI",
+            "description": "DomainTools Official Python SDK",
+            "url": "https://pypi.org/project/domaintools-python-sdk/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-16T16:51:41Z",
+            "content": "DomainTools Official Python SDK\r\nThe DomainTools Python SDK provides an interface to work with our cybersecurity and related data tools provided by our Iris Investigate, Iris Enrich, and Iris Detect \u2026 [+20836 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "TOI Tech Desk",
+            "title": "Google launches Gemini Titanium, CEO Sundar Pichai calls it \u2018cybersecurity model built for the hardest security tasks\u2019",
+            "description": "Google has introduced Gemini Titanium, a cybersecurity AI model designed to help organizations counter increasingly automated attacks. In 48 hours, five researchers used it to identify and report more than 100 previously unknown vulnerabilities. Google says r\u2026",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-gemini-titanium-ceo-sundar-pichai-calls-it-cybersecurity-model-built-for-the-hardest-security-tasks/articleshow/136798131.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136798168/136798168.jpg",
+            "publishedAt": "2026-12-16T16:48:22Z",
+            "content": "Google has unveiled Gemini Titanium, a specialised frontier artificial intelligence (AI) model from Google DeepMind designed for cyber defense, one that CEO Sundar Pichai describes as a \u201ccybersecurit\u2026 [+3227 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": "Lawrence Abrams",
+            "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+            "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+            "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/16/malicious-checkdsk.jpg",
+            "publishedAt": "2026-12-16T16:46:07Z",
+            "content": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a leg\u2026 [+3030 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "HackRead"
+            },
+            "author": "Deeba Ahmed",
+            "title": "19 Firefox Extensions Pose as Support Tools to Steal Banking Passwords",
+            "description": "Socket found 19 Firefox add-ons targeting Banco do Brasil corporate customers to steal banking passwords, session cookies and one-time security codes.",
+            "url": "https://hackread.com/19-firefox-extensions-support-tools-steal-bank-passwords/",
+            "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/19-malicious-firefox-extensions-target-bank-business-customers-4.jpg",
+            "publishedAt": "2026-12-16T16:45:38Z",
+            "content": "Cybersecurity firm Socket has flagged nineteen malicious Firefox extensions targeting business customers of Banco do Brasil, one of Brazils largest banks. These extensions appeared on the bank\u2019s busi\u2026 [+4266 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Futurism"
+            },
+            "author": "Victor Tangermann",
+            "title": "World Leaders Say AI Catastrophe Is Coming Within Months If Not Weeks",
+            "description": "\"Potentially months, possibly weeks.\"\nThe post World Leaders Say AI Catastrophe Is Coming Within Months If Not Weeks appeared first on Futurism.",
+            "url": "https://futurism.com/artificial-intelligence/world-leaders-catastrophe-months-weeks",
+            "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/world-leaders-catastrophe-months-weeks.jpg?w=1200",
+            "publishedAt": "2026-12-16T16:40:32Z",
+            "content": "Sign up to see the future, today\r\nCan\u2019t-miss innovations from the bleeding edge of science and tech\r\nIn light of major advances in frontier AI models and AI-facilitated cyberattacks, tech executives \u2026 [+2866 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BBC News"
+            },
+            "author": "Lynette Horsburgh North West",
+            "title": "Liverpool FC issues warning to fans after data breach",
+            "description": "Liverpool FC fans and Wimbledon tennis customers are warned to be vigilant after data breaches.",
+            "url": "https://www.bbc.com/news/articles/cmde188x87kko",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/7d6eeed90ad986e5ef42839d4326eb7d9cc838424ce0a2cd69529b70a7055b68/lightyear_networkapi/resizefill_w975_h549%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fd7cd9791ed2de1185cffe9650847cb99.jpg_up.jpg",
+            "publishedAt": "2026-12-16T16:40:23Z",
+            "content": "Liverpool Football Club (LFC) has said some of its supporters' personal details have been accessed in a data breach involving a third-party e-commerce platform.\r\nIn an email sent to fans, LFC said Yo\u2026 [+2670 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Help Net Security"
+            },
+            "author": "Zeljka Zorz",
+            "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+            "description": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The company detected the\u2026",
+            "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+            "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/01/21163939/fortinet-computer-1500.webp",
+            "publishedAt": "2026-12-16T16:36:21Z",
+            "content": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity \u2026 [+4472 chars]"
+        }
+    ]
 }
