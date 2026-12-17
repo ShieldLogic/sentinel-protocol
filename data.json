@@ -1,17 +1,83 @@
 {
-  "updated": "2026-12-17 07:54:56 UTC",
+  "updated": "2026-12-17 14:44:57 UTC",
   "news": [
     {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "description": "[FEEDS] Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it...",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "date": "2026-12-17T07:14:15Z"
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "description": "[BLEEPINGCOMPUTER] Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "date": "2026-12-17T14:27:54Z"
     },
     {
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "description": "[FEEDS] A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that...",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "date": "2026-12-17T05:16:22Z"
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "description": "[BLEEPINGCOMPUTER] The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "date": "2026-12-17T13:24:48Z"
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and...",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "date": "2026-12-17T12:57:41Z"
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "description": "[FEEDS] AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents...",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "date": "2026-12-17T12:40:00Z"
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "description": "[BLEEPINGCOMPUTER] Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "date": "2026-12-17T12:21:42Z"
+    },
+    {
+      "title": "New Cryptanalytic Results Against ECC",
+      "description": "[SCHNEIER] Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek&#8217;s comments: If this...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "date": "2026-12-17T12:06:30Z"
+    },
+    {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "description": "[ISC] &#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "date": "2026-12-17T11:41:08Z"
+    },
+    {
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "description": "[FEEDS] Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount...",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "date": "2026-12-17T11:30:39Z"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "description": "[BLEEPINGCOMPUTER] Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "date": "2026-12-17T11:19:46Z"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "description": "[BLEEPINGCOMPUTER] A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "date": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "description": "[FEEDS] The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These...",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "date": "2026-12-17T08:47:35Z"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "description": "[FEEDS] Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email....",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "date": "2026-12-17T08:36:28Z"
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies,...",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "date": "2026-12-17T08:30:11Z"
     },
     {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
@@ -20,124 +86,70 @@
       "date": "2026-12-17T02:55:12Z"
     },
     {
+      "title": "HCLTech, Wipro, LTIMindtree: JPMorgan Says Every $1 Spent On Cybersecurity May Generate $2-3 In Services. But There's A Catch",
+      "description": "[NDTV PROFIT] Quantum computing presents another potential threat. The prospect of quantum computers breaking existing encryption methods is bringing post-quantum cryptography into focus. The technology is designed to protect data against such attacks.",
+      "url": "https://www.ndtvprofit.com/markets/hcltech-wipro-ltimindtree-jpmorgan-says-every-1-spent-on-cybersecurity-may-generate-2-3-in-services-but-theres-a-catch-it-stocks-sensex-today-12475654",
+      "date": "2026-12-17T01:55:49Z"
+    },
+    {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "description": "[BLEEPINGCOMPUTER] The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "date": "2026-12-17T01:34:34Z"
     },
     {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "description": "[BLEEPINGCOMPUTER] Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "date": "2026-12-16T22:32:21Z"
+      "title": "As cyber incidents climb, collaboration is Australian organisations\u2019 strongest defence",
+      "description": "[ITWIRE] Australia has entered a new era of accelerated cybersecurity threats, according to the Australian Signals Directorate ASD. On 11 December, ASD Director-General Abigail Bradshaw...",
+      "url": "https://itwire.com/guest-articles/guest-opinion/as-cyber-incidents-climb-collaboration-is-australian-organisations-strongest-defence",
+      "date": "2026-12-17T01:00:19Z"
     },
     {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "description": "[BLEEPINGCOMPUTER] Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "date": "2026-12-16T21:37:40Z"
+      "title": "We are as vulnerable as everyone else to cyber threats: TCS CTO",
+      "description": "[THE FINANCIAL EXPRESS] As AI speeds up vulnerability detection, Tata Consultancy Services highlights cybersecurity as a lasting business opportunity amid rising system outages, urgent post-quantum cryptography needs, and talent shortages.",
+      "url": "https://www.financialexpress.com/business/industry-we-are-as-vulnerable-as-everyone-else-to-cyber-threats-tcs-cto-4412707/",
+      "date": "2026-12-17T00:50:53Z"
     },
     {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "description": "[BLEEPINGCOMPUTER] Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "date": "2026-12-16T20:46:03Z"
+      "title": "Qualtrics appoints Lou Yeck as Chief Information Security Officer",
+      "description": "[ITWIRE] Prominent cybersecurity leader to guide security strategy at Qualtrics",
+      "url": "https://itwire.com/it-people-news/people-moves/qualtrics-appoints-lou-yeck-as-chief-information-security-officer",
+      "date": "2026-12-17T00:22:25Z"
     },
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "description": "[BLEEPINGCOMPUTER] Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "date": "2026-12-16T20:42:34Z"
+      "title": "Pet names and executors among information exposed in Willful data breach",
+      "description": "[CBC.CA] A Canadian company that helps people plan their wills has become the latest to report that some of its clients\u2019 personal data \u2014 from pet names to the first names of those listed in a will \u2014 may have been exposed due to a cyberattack.",
+      "url": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
+      "date": "2026-12-17T00:10:01Z"
     },
     {
-      "title": "Researchers: Hacker Expose 742,000 Frontier Airlines Booking Records Dating Back To 2018",
-      "description": "[SIMPLE FLYING] Cybersecurity researchers have uncovered hundreds of thousands of Frontier Airlines booking records, including passengers' sensitive payment card info",
-      "url": "https://simpleflying.com/hacker-exposes-742000-frontier-airlines-booking-records-2018-researchers/",
-      "date": "2026-12-16T19:32:06Z"
+      "title": "CSAI Foundation Announces New Executive Steering Committee for AI Resilience Centre of Excellence",
+      "description": "[ITWIRE] Industry leaders will guide Centre\u2019s efforts to advance cybersecurity preparedness and address emerging risks posed by AI",
+      "url": "https://itwire.com/guest-articles/company-news/csai-foundation-announces-new-executive-steering-committee-for-ai-resilience-centre-of-excellence",
+      "date": "2026-12-17T00:05:15Z"
     },
     {
-      "title": "Southeast Nebraska hospital reports data breach",
-      "description": "[LINCOLN JOURNAL STAR] Community Medical Center in Falls City said an \"unauthorized actor\" accessed its computer network.",
-      "url": "https://journalstar.com/news/state-regional/nebraska/article_c1d1bc8b-520f-4b97-a4fc-07874875a806.html",
-      "date": "2026-12-16T19:30:00Z"
+      "title": "Not cybersecurity, not AI: What sent this smallcap up nearly 90% in just over a month?",
+      "description": "[THE FINANCIAL EXPRESS] This stock surged nearly 90% in just over a month, driven by a proposed merger with Infra.Market and strong trading volumes. The deal is set to redefine the century-old paint maker's financial landscape.",
+      "url": "https://www.financialexpress.com/market/stock-insights/not-cybersecurity-not-ai-what-sent-this-smallcap-up-nearly-90-in-just-over-a-month/4412207/",
+      "date": "2026-12-16T23:50:00Z"
     },
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "description": "[FEEDS] A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The...",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "date": "2026-12-16T19:26:51Z"
+      "title": "Vijay Kedia just put Rs 38.5 cr into a pharma stock. Q2 profit nearly matched its FY26 total",
+      "description": "[THE FINANCIAL EXPRESS] In two trading sessions, Vijay Kedia sold about 6% of a cybersecurity smallcap he backed a decade ago. On the second day, he put Rs 38.5 cr into a drug ingredient maker trading barely above its 2021 level. One trade cashes out a famous winner. The...",
+      "url": "https://www.financialexpress.com/market/stock-insights/vijay-kedia-just-put-rs-38-5-cr-into-a-pharma-stock-q2-profit-nearly-matched-its-fy26-total/4412247/",
+      "date": "2026-12-16T23:45:00Z"
     },
     {
-      "title": "iPhone users at risk \" Euro Weekly News",
-      "description": "[EURO WEEKLY NEWS] Spain\u2019s cybersecurity agency warns that malicious adverts can and are exploiting outdated Apple software.",
-      "url": "https://euroweeklynews.com/2026/12/16/instagram-warning-iphone-users-could-be-infected-without-clicking-adverts/",
-      "date": "2026-12-16T19:25:27Z"
+      "title": "Some residents\u2019 personal information stolen in Alberta cybersecurity breach",
+      "description": "[THE GLOBE AND MAIL] Province is investigating the incident, immediate focus was \u2018mitigating vulnerabilities,\u2019 Technology Minister says",
+      "url": "https://www.theglobeandmail.com/canada/alberta/article-some-residents-personal-information-stolen-in-alberta-cybersecurity/",
+      "date": "2026-12-16T23:25:57Z"
     },
     {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "description": "[TECHCRUNCH] Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "date": "2026-12-16T19:13:34Z"
-    },
-    {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "date": "2026-12-16T19:04:36Z"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "description": "[FEEDS] A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or...",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "date": "2026-12-16T18:49:03Z"
-    },
-    {
-      "title": "AI-Powered Cybercrime: How AI Is Reshaping the Global Cybersecurity Landscape",
-      "description": "[SBS AUSTRALIA] Cyberattacks have become a global phenomenon, as Prime Minister Anthony Albanese highlighted when speaking to the media shortly before departing for the United States. At the same time, the rapid advancement of artificial intelligence (AI) is...",
-      "url": "https://www.sbs.com.au/language/indonesian/en/podcast-episode/ai-powered-cybercrime-how-ai-is-reshaping-the-global-cybersecurity-landscape/f9itwwn0r",
-      "date": "2026-12-16T18:49:00Z"
-    },
-    {
-      "title": "India-European Union Deal Deepens Strategic Ties Amid Growing Security Challenges",
-      "description": "[NDTV.COM] In an exclusive interview with NDTV, Kallas described the India-EU security and defence partnership as a relationship already delivering results, identifying maritime security, cybersecurity and counterterrorism as three key areas of cooperation.",
-      "url": "https://www.ndtv.com/world-news/india-european-union-deal-deepens-strategic-ties-amid-growing-security-challenges-12474963",
-      "date": "2026-12-16T18:33:08Z"
-    },
-    {
-      "title": "Prime Minister Mark Carney to hold year",
-      "description": "[EUROPE SAYS] Carney faces year-end questions after G20 meeting, warnings about cybersecurity",
-      "url": "https://www.europesays.com/3447686/",
-      "date": "2026-12-16T18:28:09Z"
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "description": "[TECHCRUNCH] The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "date": "2026-12-16T18:00:00Z"
-    },
-    {
-      "title": "CLICK conclave focuses on building a cyber-resilient Keralam",
-      "description": "[THE HINDU] CLICK conclave in Kozhikode promotes cyber resilience through public vigilance, digital literacy, and community-driven cybersecurity across campuses, homes, and villages.",
-      "url": "https://www.thehindu.com/news/national/kerala/click-conclave-focuses-on-building-a-cyber-resilient-keralam/article71822297.ece",
-      "date": "2026-12-16T17:46:38Z"
-    },
-    {
-      "title": "Loblaw faces proposed class action lawsuits over massive data breach",
-      "description": "[GLOBAL NEWS] Canada\u2019s largest grocery company Loblaw is facing two proposed national class action lawsuits over a massive data breach involving two million customers.",
-      "url": "https://globalnews.ca/news/12194843/loblaw-class-action-data-breach/",
-      "date": "2026-12-16T17:35:06Z"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "description": "[FEEDS] Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The...",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "date": "2026-12-16T17:00:55Z"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "description": "[FEEDS] Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue...",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "date": "2026-12-16T16:56:17Z"
+      "title": "Iran, Russia post threat, Carney says",
+      "description": "[BNN BLOOMBERG] ussia, Iran and North Korea represent the biggest threats to Canada\u2019s cybersecurity because Ottawa has no dialogue or leverage with them, Prime Minister Mark Carney said Wednesday.",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/16/china-poses-less-of-a-cyber-threat-to-canada-than-russia-iran-north-korea-pm-carney/",
+      "date": "2026-12-16T22:44:14Z"
     },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
@@ -188,12 +200,6 @@
       "date": "2026-12-15T12:00:00Z"
     },
     {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "date": "2026-12-15T02:00:03Z"
-    },
-    {
       "title": "Upcoming Speaking Engagements",
       "description": "[SCHNEIER] This is a current list of where and when I am scheduled to speak: I\u2019m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page.",
       "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
@@ -210,12 +216,6 @@
       "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
       "date": "2026-12-11T22:06:33Z"
-    },
-    {
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "description": "[SCHNEIER] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money. This scam is new to me. Imagine that...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "date": "2026-12-11T12:04:04Z"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
