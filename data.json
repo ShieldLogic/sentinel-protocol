@@ -1,35 +1,71 @@
 {
-  "updated": "2026-12-18 07:31:01 UTC",
+  "updated": "2026-12-18 14:30:25 UTC",
   "news": [
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "description": "[FEEDS] Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security...",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "date": "2026-12-18T12:02:23Z"
+    },
+    {
+      "title": "AI Used to Recover Shredded Documents",
+      "description": "[SCHNEIER] This technology isn&#8217;t new, but now it&#8217;s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "date": "2026-12-18T12:01:55Z"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "description": "[FEEDS] A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows,...",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "date": "2026-12-18T11:37:38Z"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "description": "[FEEDS] Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same...",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "date": "2026-12-18T11:25:19Z"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "description": "[BLEEPINGCOMPUTER] Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "date": "2026-12-18T11:24:48Z"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "description": "[FEEDS] The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the...",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "date": "2026-12-18T11:13:35Z"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "description": "[BLEEPINGCOMPUTER] Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "date": "2026-12-18T10:20:40Z"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "description": "[BLEEPINGCOMPUTER] SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "date": "2026-12-18T09:16:32Z"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "description": "[FEEDS] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing...",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "date": "2026-12-18T08:56:08Z"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "description": "[BLEEPINGCOMPUTER] 1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "date": "2026-12-18T08:13:51Z"
+    },
     {
       "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
       "description": "[FEEDS] An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published...",
       "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "date": "2026-12-18T06:04:58Z"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "description": "[FEEDS] Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an...",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "date": "2026-12-18T06:00:54Z"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "description": "[FEEDS] ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the...",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "date": "2026-12-18T05:21:43Z"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "description": "[FEEDS] SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has...",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "date": "2026-12-18T05:21:26Z"
-    },
-    {
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "description": "[FEEDS] Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The...",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "date": "2026-12-18T05:18:19Z"
     },
     {
       "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -38,10 +74,70 @@
       "date": "2026-12-18T03:05:10Z"
     },
     {
+      "title": "Data breach at Singapore's Robinsons loyalty vendor Yotpo hits customer details, no payment data affected",
+      "description": "[THE STAR] SINGAPORE: Customers of Robinsons may have had their personal data exposed following a data breach at one of the retailer's third-party service providers.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/data-breach-at-singapore039s-robinsons-loyalty-vendor-yotpo-hits-customer-details-no-payment-data-affected",
+      "date": "2026-12-18T02:04:00Z"
+    },
+    {
+      "title": "MOBIRIX Suffers Personal Data Breach Involving Employee Names and Emails",
+      "description": "[INVENGLOBAL] MOBIRIX has announced that personal information was leaked due to unauthorized access by an outside party.",
+      "url": "https://www.invenglobal.com/articles/30184/mobirix-suffers-personal-data-breach-involving-employee-names-and-emails",
+      "date": "2026-12-18T01:44:56Z"
+    },
+    {
       "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
       "description": "[ISC] If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels...",
       "url": "https://isc.sans.edu/diary/rss/33636",
       "date": "2026-12-18T01:04:20Z"
+    },
+    {
+      "title": "A cybersecurity incident took down the comptroller\u2019s payment system. State agencies may still be at risk",
+      "description": "[SHAW LOCAL ENEWSPAPERS] From Capitol News Illinois: Since 2022, state auditors repeatedly warned the comptroller\u2019s office that it wasn\u2019t meeting basic cybersecurity standards, including failing to review security audits of outside vendors",
+      "url": "https://www.shawlocal.com/news/2026/12/18/a-cybersecurity-incident-took-down-the-comptrollers-payment-system-state-agencies-may-still-be-at-risk/",
+      "date": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Ottawa\u2019s AI preparedness checklist",
+      "description": "[CP24 TORONTO] Ottawa\u2019s warnings to be prepared and on guard for AI-driven cyberattacks have alarmed some Canadians but should be viewed as a prompt for prudent preparation, not panic, say cybersecurity experts.",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/prudent-preparation-not-panic-what-cybersecurity-experts-say-about-ai-threat-warnings/",
+      "date": "2026-12-17T23:49:09Z"
+    },
+    {
+      "title": "Esso and Mobil gift cards impacted by cybersecurity incident",
+      "description": "[BNN BLOOMBERG] If you have an Esso or Mobil gift cards, you won\u2019t be able to use it, as Imperial Oil has suspended gift card services temporarily following a cybersecurity incident.",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/do-you-have-an-esso-or-mobil-gift-card-heres-why-you-cant-use-it-at-this-time/",
+      "date": "2026-12-17T23:38:08Z"
+    },
+    {
+      "title": "Esso and Mobil gift cards impacted by cybersecurity incident",
+      "description": "[CP24 TORONTO] If you have an Esso or Mobil gift cards, you won\u2019t be able to use it, as Imperial Oil has suspended gift card services temporarily following a cybersecurity incident.",
+      "url": "https://www.cp24.com/local/toronto/2026/12/17/do-you-have-an-esso-or-mobil-gift-card-heres-why-you-cant-use-it-at-this-time/",
+      "date": "2026-12-17T23:38:08Z"
+    },
+    {
+      "title": "How to position your portfolio to be hack-resistant with ASX ETFs",
+      "description": "[THE MOTLEY FOOL AUSTRALIA] The BetaShares Global Cybersecurity ETF (ASX: HACK) and the Global X Cybersecurity ETF (BUGG) are a way to invest into cyber companies.",
+      "url": "https://www.fool.com.au/2026/12/18/how-to-position-your-portfolio-to-be-hack-resistant-with-asx-etfs/",
+      "date": "2026-12-17T22:04:59Z"
+    },
+    {
+      "title": "Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors",
+      "description": "[THE EXPOSITOR] Laviolette brings experience scaling cybersecurity SaaS and digital commerce businesses, with a focus on technology-enabled growth, organizational",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/lightspeed-commerce-appoints-seasoned-technology-and-business-executive-katya-laviolette-to-board-of-directors/",
+      "date": "2026-12-17T22:03:50Z"
+    },
+    {
+      "title": "Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors",
+      "description": "[THE NORTH BAY NUGGET] Laviolette brings experience scaling cybersecurity SaaS and digital commerce businesses, with a focus on technology-enabled growth, organizational",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/lightspeed-commerce-appoints-seasoned-technology-and-business-executive-katya-laviolette-to-board-of-directors/",
+      "date": "2026-12-17T22:03:22Z"
+    },
+    {
+      "title": "Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors",
+      "description": "[THE LONDON FREE PRESS] Laviolette brings experience scaling cybersecurity SaaS and digital commerce businesses, with a focus on technology-enabled growth, organizational",
+      "url": "https://lfpress.com/press-releases/pr-newswire/lightspeed-commerce-appoints-seasoned-technology-and-business-executive-katya-laviolette-to-board-of-directors/",
+      "date": "2026-12-17T22:02:56Z"
     },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -50,100 +146,10 @@
       "date": "2026-12-17T20:19:23Z"
     },
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "description": "[FEEDS] A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further...",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "date": "2026-12-17T19:48:21Z"
-    },
-    {
-      "title": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident",
-      "description": "[CBC.CA] Imperial says a cybersecurity incident with its third-party gift card provider compromised some activated gift cards. Redemptions, new card activations and online balance inquiries are all unavailable right now as a precaution.",
-      "url": "https://www.cbc.ca/news/business/imperial-esso-mobil-giftcards-cybersecurity-incident-9.7465996",
-      "date": "2026-12-17T19:26:22Z"
-    },
-    {
       "title": "Redis suffers security breach exposing customer database backups",
       "description": "[BLEEPINGCOMPUTER] Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "date": "2026-12-17T19:24:00Z"
-    },
-    {
-      "title": "Cyber attacks: Mocka and HealthPost latest companies caught up in Yotpo data breach",
-      "description": "[THE NEW ZEALAND HERALD] A New Zealand health supplement store has been caught up in a cyber attack. Its chief executive warns the data obtained by hackers could point to information...",
-      "url": "https://www.nzherald.co.nz/nz/cyber-attacks-mocka-and-healthpost-latest-companies-caught-up-in-yotpo-data-breach/ZGQAEHDUQBHB3L34K6AW72XMKY/",
-      "date": "2026-12-17T19:07:51Z"
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "description": "[THE HACKER NEWS] Explore more cybersecurity threats, emerging attack techniques, critical vulnerabilities, malware campaigns, AI-driven hacking and research.",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "date": "2026-12-17T18:55:00Z"
-    },
-    {
-      "title": "Alberta cybersecurity breach details to be shared",
-      "description": "[BNN BLOOMBERG] The province says it will provide media with details Thursday on a cybersecurity breach and the release of Albertans' personal information online.",
-      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/17/alberta-to-provide-details-on-cybersecurity-breach/",
-      "date": "2026-12-17T18:42:32Z"
-    },
-    {
-      "title": "Opinion: Woolworths data breach puts our food supply in focus",
-      "description": "[THE CANBERRA TIMES] After receiving a Woolworths data breach apology, columnist Jenna Price asks how Australia's food supply would cope with several disruptions at once.",
-      "url": "https://www.canberratimes.com.au/story/9411023/opinion-woolworths-data-breach-puts-our-food-supply-in-focus/",
-      "date": "2026-12-17T18:30:00Z"
-    },
-    {
-      "title": "US State Department Probing \u2018Security Incident\u2019 Amid Wave of Major AI Hacks",
-      "description": "[NEWSWEEK] The U.S. State Department has taken several computer systems offline following a potential cybersecurity incident.",
-      "url": "https://www.newsweek.com/us-state-department-probing-security-incident-amid-wave-of-major-ai-hacks-12836874",
-      "date": "2026-12-17T18:21:38Z"
-    },
-    {
-      "title": "Oxnard Union has yet to say if cyberattack exposed personal data\u200b\u200c",
-      "description": "[VENTURA COUNTY STAR] Roughly two weeks after a cybersecurity incident, Oxnard Union High School District has still not stated whether any personal data was compromised.",
-      "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/17/oxnard-union-cyberattack-personal-data/93182780007/",
-      "date": "2026-12-17T17:42:39Z"
-    },
-    {
-      "title": "Indian firms must budget for post-quantum security now: IBM's Sandip Patel",
-      "description": "[BUSINESS STANDARD] IBM India head Sandip Patel says Indian firms must increase technology spending to prepare for quantum-era cyber threats, as data breach costs hit a record \u20b925.5 crore.",
-      "url": "https://www.business-standard.com/technology/tech-news/indian-firms-must-budget-for-post-quantum-security-now-ibm-s-sandip-patel-126121701514_1.html",
-      "date": "2026-12-17T17:41:44Z"
-    },
-    {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "description": "[BLEEPINGCOMPUTER] Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "date": "2026-12-17T17:32:37Z"
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "description": "[BLEEPINGCOMPUTER] The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "date": "2026-12-17T16:38:25Z"
-    },
-    {
-      "title": "U.S. bank stocks endure worst rout in decades as AI, cybersecurity concerns mount",
-      "description": "[THE GLOBE AND MAIL] Shares of the biggest U.S. banks, including JPMorgan Chase and Bank of America, have fallen at least 20 per cent from recent highs",
-      "url": "https://www.theglobeandmail.com/business/article-us-bank-stocks-ai-cybersecurity-economic-growth/",
-      "date": "2026-12-17T16:38:19Z"
-    },
-    {
-      "title": "How to protect your bank and retirement accounts",
-      "description": "[CNBC] Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand.",
-      "url": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "date": "2026-12-17T16:26:22Z"
-    },
-    {
-      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-      "description": "[BLEEPINGCOMPUTER] The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "date": "2026-12-17T15:29:51Z"
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "description": "[BLEEPINGCOMPUTER] NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and...",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "date": "2026-12-17T15:01:11Z"
     },
     {
       "title": "New Cryptanalytic Results Against ECC",
@@ -216,12 +222,6 @@
       "description": "[SCHNEIER] Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort...",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
       "date": "2026-12-14T12:04:40Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "description": "[SCHNEIER] Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "date": "2026-12-11T22:06:33Z"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
