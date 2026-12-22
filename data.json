@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-22 02:56:52 UTC",
+  "updated": "2026-12-22 10:54:54 UTC",
   "news": [
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "description": "[BLEEPINGCOMPUTER] Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "date": "2026-12-22T10:05:05Z"
+    },
+    {
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "description": "[BLEEPINGCOMPUTER] The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "date": "2026-12-22T09:01:11Z"
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "description": "[FEEDS] OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside...",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "date": "2026-12-22T08:51:20Z"
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "description": "[FEEDS] The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El...",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "date": "2026-12-22T07:33:08Z"
+    },
+    {
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "description": "[ISC] Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid...",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "date": "2026-12-22T06:48:16Z"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "description": "[FEEDS] Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow...",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22T02:39:40Z"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "description": "[FEEDS] Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being...",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T02:28:11Z"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "description": "[FEEDS] Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our...",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28Z"
+    },
     {
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
       "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
@@ -14,10 +62,64 @@
       "date": "2026-12-21T23:00:16Z"
     },
     {
+      "title": "Microsoft CEO warns AI cyberattacks risk imposing a \u2018permanent tax on the world\u2019 as costs mount",
+      "description": "[FORTUNE] Nadella said AI companies should give cybersecurity experts first access to their most advanced models.",
+      "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
+      "date": "2026-12-21T22:39:49Z"
+    },
+    {
+      "title": "OpenAI launches GPT-6.2 Cyber for finding software security vulnerabilities",
+      "description": "[NEWSBYTES] OpenAI is relaxing restrictions on its models, allowing cybersecurity professionals to use them more effectively, particularly through the Daybreak Red and Blue programs.",
+      "url": "https://www.newsbytesapp.com/news/science/openai-launches-gpt-62-cyber-for-finding-software-security-vulnerabilities/tldr",
+      "date": "2026-12-21T22:24:28Z"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises -then cashing in on it",
+      "description": "[TECHCRUNCH] In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "date": "2026-12-21T21:55:48Z"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "description": "[TECHCRUNCH] Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40Z"
+    },
+    {
+      "title": "Anthony Albanese to chair National Cabinet meeting with State and Territory leaders to discuss cyber attacks",
+      "description": "[PERTHNOW] Anthony Albanese will virtually meet with State and Territory leaders to discuss the ongoing cybersecurity breaches.",
+      "url": "https://www.perthnow.com.au/news/politics/federal-politics/anthony-albanese-to-chair-national-cabinet-meeting-with-state-and-territory-leaders-to-discuss-cyber-attacks-c-23329377",
+      "date": "2026-12-21T21:10:50Z"
+    },
+    {
+      "title": "Tech Stocks Rebound For the Fourth Straight Session. Markets Rose Again.",
+      "description": "[INTERNATIONAL BUSINESS TIMES] U.S. stocks extended their late-December rebound, with the S&P 500 outperforming as Bank of America identified an oversold signal, while AI and cybersecurity risks continued to concern investors.",
+      "url": "https://www.ibtimes.com/stocks-rise-bank-america-oversold-signal-ai-risks-3811156",
+      "date": "2026-12-21T21:05:01Z"
+    },
+    {
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "description": "[BLEEPINGCOMPUTER] OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "date": "2026-12-21T21:02:55Z"
+    },
+    {
+      "title": "Casa breach exposes Bitcoin holders\u2019 emails and plan tiers",
+      "description": "[CRYPTO NEWS] Casa has disclosed a Dec. 13 data breach exposing Bitcoin holders\u2019 emails and subscription tiers, while private keys and wallet balances remain secure.",
+      "url": "https://crypto.news/casa-bitcoin-customer-data-breach/",
+      "date": "2026-12-21T20:37:09Z"
+    },
+    {
+      "title": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense",
+      "description": "[FOX BUSINESS] Microsoft CEO Satya Nadella warns AI could impose a \"permanent tax\" on cybersecurity, saying AI models find vulnerabilities faster than defenders can fix them.",
+      "url": "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense",
+      "date": "2026-12-21T20:11:09Z"
+    },
+    {
+      "title": "up call: Plug the gaps in banking security",
+      "description": "[THE TRIBUNE] The Rs 92.54-crore cyber fraud involving Bank of Maharashtra is a warning that India\u2019s rapidly expanding digital banking infrastructure may be more vulnerable than its security mechanisms suggest. The alleged manipulation of the bank\u2019s one-time...",
+      "url": "https://www.tribuneindia.com/news/editorials/wake-up-call-plug-the-gaps-in-banking-security/",
+      "date": "2026-12-21T19:44:53Z"
     },
     {
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -32,106 +134,16 @@
       "date": "2026-12-21T18:53:31Z"
     },
     {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "description": "[FEEDS] A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first...",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "date": "2026-12-21T18:33:29Z"
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "description": "[FEEDS] A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug...",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "date": "2026-12-21T18:09:44Z"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "description": "[FEEDS] A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October...",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "date": "2026-12-21T17:56:57Z"
+      "title": "AT&T data breach settlement gives NC $2 million",
+      "description": "[GREENSBORO NEWS & RECORD] More than 1.7 million N.C. customers of AT&T were affected by the data breach that became public in April 2024.",
+      "url": "https://greensboro.com/news/local/business/article_5d319bff-0947-5114-9e2e-ea9e878ee1fa.html",
+      "date": "2026-12-21T18:45:00Z"
     },
     {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "description": "[BLEEPINGCOMPUTER] LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
       "date": "2026-12-21T16:01:21Z"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "description": "[BLEEPINGCOMPUTER] Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "date": "2026-12-21T15:26:55Z"
-    },
-    {
-      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "description": "[FEEDS] Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end...",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "date": "2026-12-21T15:10:41Z"
-    },
-    {
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "description": "[BLEEPINGCOMPUTER] Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords...",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "date": "2026-12-21T15:01:11Z"
-    },
-    {
-      "title": "US military acquired Chinese-made software with serious security flaw, researchers say",
-      "description": "[CABLE NEWS NETWORK] A vulnerability in Chinese-made software has been discovered buried in the IT supply chain of a US military service branch, according to a cybersecurity contractor who reviewed the software and spoke exclusively to CNN.",
-      "url": "https://edition.cnn.com/2026/12/21/politics/us-military-chinese-made-software-security-flaw",
-      "date": "2026-12-21T14:53:29Z"
-    },
-    {
-      "title": "US military acquired Chinese-made software with serious security flaw, researchers say",
-      "description": "[ABC17NEWS.COM] By Sean Lyngaas, CNN (CNN) \u2014 A vulnerability in Chinese-made software has been discovered buried in the IT supply chain of a US military service branch, according to a cybersecurity contractor who reviewed the software and spoke exclusively to CNN....",
-      "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/21/us-military-acquired-chinese-made-software-with-serious-security-flaw-researchers-say/",
-      "date": "2026-12-21T14:53:29Z"
-    },
-    {
-      "title": "Microsoft CEO criticizes AI labs\u2019 cyber defense pricing",
-      "description": "[CHICAGO TRIBUNE] Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price...",
-      "url": "https://www.chicagotribune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cyber-defense/",
-      "date": "2026-12-21T14:49:33Z"
-    },
-    {
-      "title": "Indian-founded startup says it took over AI Cloud Daytona",
-      "description": "[THEPRINT] Cybersecurity startup says single paid account gave it access to eight servers at Daytona, a $1-billion AI infrastructure firm.",
-      "url": "https://theprint.in/tech/one-account-1-billion-at-stake-indian-founded-startup-says-it-took-over-ai-cloud-daytona/3132840/",
-      "date": "2026-12-21T14:34:52Z"
-    },
-    {
-      "title": "Shree Renuka Sugars ransomware attack: Company reports cybersecurity incident",
-      "description": "[THE HINDU BUSINESS LINE] Shree Renuka Sugars reports a ransomware attack and is assessing the situation and implementing measures.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/shree-renuka-sugars-faces-ransomware-attack-assesses-situation/article71841232.ece",
-      "date": "2026-12-21T14:24:12Z"
-    },
-    {
-      "title": "How to fight AI cyberattacks? Satya Nadella has an idea",
-      "description": "[NEWSBYTES] Satya Nadella, Microsoft's CEO, emphasizes the need for cybersecurity experts to receive early and affordable access to advanced AI models to combat rising cyberattacks.",
-      "url": "https://www.newsbytesapp.com/news/science/satya-nadella-wants-cybersecurity-experts-to-have-cheap-ai-access/story",
-      "date": "2026-12-21T14:21:10Z"
-    },
-    {
-      "title": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
-      "description": "[LIVEMINT] Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks and a cybersecurity...",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
-      "date": "2026-12-21T13:04:44Z"
-    },
-    {
-      "title": "Shree Reuka Sugars faces ransomware attack",
-      "description": "[NEWS18] Shree Reuka Sugars faces ransomware attack",
-      "url": "https://www.news18.com/agency-feeds/shree-reuka-sugars-faces-ransomware-attack-10477250.html",
-      "date": "2026-12-21T12:45:04Z"
-    },
-    {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "description": "[FEEDS] Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it...",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "date": "2026-12-21T12:29:54Z"
-    },
-    {
-      "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
-      "description": "[PV MAGAZINE] The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law.",
-      "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
-      "date": "2026-12-21T12:15:00Z"
     },
     {
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
@@ -144,12 +156,6 @@
       "description": "[SCHNEIER] Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;interests&#8220;: We are introducing Interests, an optional new connector that enables...",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "date": "2026-12-21T12:02:10Z"
-    },
-    {
-      "title": "Poland tells state firms to boost cybersecurity spending amid growing threats",
-      "description": "[DEVDISCOURSE] Read more about Poland tells state firms to boost cybersecurity spending amid growing threats on Devdiscourse",
-      "url": "https://www.devdiscourse.com/article/international/4024032-poland-tells-state-firms-to-boost-cybersecurity-spending-amid-growing-threats",
-      "date": "2026-12-21T11:59:15Z"
     },
     {
       "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
@@ -198,12 +204,6 @@
       "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-17T12:00:00Z"
-    },
-    {
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-      "description": "[ISC] &#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "date": "2026-12-17T11:41:08Z"
     },
     {
       "title": "Hacking the Law",
