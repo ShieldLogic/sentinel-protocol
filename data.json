@@ -1,6 +1,144 @@
 {
-  "updated": "2026-12-23 08:01:38 UTC",
+  "updated": "2026-12-23 16:56:50 UTC",
   "news": [
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of...",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "date": "2026-12-23T16:50:51Z"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "description": "[FEEDS] A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as...",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "date": "2026-12-23T16:09:00Z"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "description": "[FEEDS] Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw...",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "date": "2026-12-23T15:43:25Z"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate...",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "date": "2026-12-23T15:29:06Z"
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "description": "[BLEEPINGCOMPUTER] Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "date": "2026-12-23T15:00:10Z"
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "description": "[BLEEPINGCOMPUTER] Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "date": "2026-12-23T13:54:39Z"
+    },
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "description": "[FEEDS] A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain...",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "date": "2026-12-23T12:56:04Z"
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "description": "[FEEDS] The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on...",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "date": "2026-12-23T12:16:48Z"
+    },
+    {
+      "title": "Anthropic\u2019s Offer to Fund Biology Research",
+      "description": "[SCHNEIER] This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "date": "2026-12-23T12:01:00Z"
+    },
+    {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "description": "[BLEEPINGCOMPUTER] American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "date": "2026-12-23T10:40:05Z"
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "description": "[BLEEPINGCOMPUTER] ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "date": "2026-12-23T09:34:17Z"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "description": "[BLEEPINGCOMPUTER] A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "date": "2026-12-23T08:30:49Z"
+    },
+    {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "description": "[ISC] Wireshark has a new feature: process metadata capture.&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "date": "2026-12-23T08:24:03Z"
+    },
+    {
+      "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+      "description": "[THE STRAITS TIMES] Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/singapore/capitastar-rewards-app-back-up-after-data-breach-some-unauthorised-voucher-redemptions-made",
+      "date": "2026-12-23T04:52:00Z"
+    },
+    {
+      "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
+      "description": "[7NEWS AUSTRALIA] The pet supplies giant is the latest retailer hit by Australia\u2019s data breach crisis, with customers\u2019 billing details and credit card details potentially compromised.",
+      "url": "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441",
+      "date": "2026-12-23T04:51:31Z"
+    },
+    {
+      "title": "Punjab & Sind Bank shares fall nearly 1% after lender detects cybersecurity incident",
+      "description": "[MONEYCONTROL] The lender, however, said its preliminary assessment had not identified any financial loss to the bank or its customers and that the incident",
+      "url": "https://www.moneycontrol.com/news/business/stocks/punjab-sind-bank-shares-fall-nearly-1-after-lender-detects-cybersecurity-incident-14109881.html",
+      "date": "2026-12-23T04:41:06Z"
+    },
+    {
+      "title": "Governments Take Services Offline Over Christmas Cyber Fears",
+      "description": "[COINTELEGRAPH] Government agencies in Australia, Switzerland and Japan are taking online services offline over Christmas amid heightened cybersecurity and AI hacking fears.",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+      "date": "2026-12-23T04:07:23Z"
+    },
+    {
+      "title": "ASIC, government agencies to go offline to avoid cyber attack over holiday period",
+      "description": "[ABC (AUSTRALIAN BROADCASTING CORPORATION)] Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.",
+      "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+      "date": "2026-12-23T04:01:44Z"
+    },
+    {
+      "title": "France, Spain, Poland and Italy: Cyberattack wave sweeps Europe, disrupting critical services",
+      "description": "[EUROPE SAYS] A fresh wave of cyberattacks targeting businesses, institutions and critical infrastructure has heightened cybersecurity concerns across Europe and beyond.",
+      "url": "https://www.europesays.com/3462170/",
+      "date": "2026-12-23T03:42:10Z"
+    },
+    {
+      "title": "Would I sell Woolworths shares and buy the BetaShares Cybersecurity ETF?",
+      "description": "[THE MOTLEY FOOL AUSTRALIA] Woolworths Group Ltd (ASX: WOW) shares are not having a merry Christmas this year. Is it time to sell and buy a cybersecurity ETF instead?",
+      "url": "https://www.fool.com.au/2026/12/23/would-i-sell-woolworths-shares-and-buy-the-betashares-cybersecurity-etf/",
+      "date": "2026-12-23T03:34:01Z"
+    },
+    {
+      "title": "ASIC to suspend online services until Jan 4",
+      "description": "[THE STRAITS TIMES] ASIC to suspend online services until Jan 4 after cybersecurity advice, affecting company registrations and lodgements. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4",
+      "date": "2026-12-23T03:30:00Z"
+    },
+    {
+      "title": "Cyber attack alert! Punjab & Sind Bank shares in focus after becoming latest lender to report cyber security incident",
+      "description": "[THE ECONOMIC TIMES] Punjab & Sind Bank shares will be in focus after the lender disclosed an attempted cybersecurity breach, saying its preliminary assessment found no financial loss or material operational impact. The incident comes days after Bank of Maharashtra...",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cyber-attack-alert-punjab-sind-bank-shares-in-focus-after-becoming-latest-lender-to-report-cyber-security-incident/articleshow/136968070.cms",
+      "date": "2026-12-23T03:27:38Z"
+    },
+    {
+      "title": "AI advances raise hacking, cyberattack risks",
+      "description": "[THE ECONOMIC TIMES] After a year marked by massive cyberattacks and increasingly powerful artificial intelligence models capable of carrying them out, authorities and cybersecurity firms are warning of major threats to businesses, governments and internet users. \"In...",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-advances-raise-hacking-cyberattack-risks/articleshow/136968114.cms",
+      "date": "2026-12-23T03:24:55Z"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
@@ -14,136 +152,10 @@
       "date": "2026-12-22T22:32:06Z"
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "description": "[BLEEPINGCOMPUTER] Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "date": "2026-12-22T21:25:12Z"
-    },
-    {
-      "title": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
-      "description": "[THE GLOBE AND MAIL] Organization is urging donors to keep their appointments as clinics remain open",
-      "url": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
-      "date": "2026-12-22T19:46:29Z"
-    },
-    {
-      "title": "Cybersecurity breach at Canadian Blood Services",
-      "description": "[CP24 TORONTO] Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
-      "date": "2026-12-22T19:42:54Z"
-    },
-    {
-      "title": "What Erie Insurance customers should know about cyberattacks",
-      "description": "[ERIE TIMES-NEWS] Erie Insurance, which shut computer systems as a precaution in June 2025, says it became aware last week of another cybersecurity incident.",
-      "url": "https://www.goerie.com/story/news/local/2026/12/22/erie-insurance-cyberattack-data-access-online-services/93338718007/",
-      "date": "2026-12-22T19:39:54Z"
-    },
-    {
-      "title": "Canadian Blood Services hit by cybersecurity breach",
-      "description": "[GLOBAL NEWS] Canadian Blood Services says it is continuing to investigate the breach and has \"no evidence that any information has been misused.\"",
-      "url": "https://globalnews.ca/news/12203172/canadian-blood-services-cybersecurity-breach/",
-      "date": "2026-12-22T19:28:20Z"
-    },
-    {
-      "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
-      "description": "[BAYTODAY] TORONTO \u2014 Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "url": "https://www.baytoday.ca/national-news/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open-13162072",
-      "date": "2026-12-22T19:20:24Z"
-    },
-    {
-      "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
-      "description": "[SOOTODAY] TORONTO \u2014 Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open.",
-      "url": "https://www.sootoday.com/national-news/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open-13162072",
-      "date": "2026-12-22T19:20:24Z"
-    },
-    {
-      "title": "HMRC denies concealing 8.5 million taxpayer data breach",
-      "description": "[THE STRAITS TIMES] HMRC denies concealing data breach affecting 8.5 million taxpayers after ICO reprimand over the 2023 cyberattack. Read more at straitstimes.com.",
-      "url": "https://www.straitstimes.com/world/europe/uk-tax-authorities-deny-concealing-data-breach-affecting-8-5-million-taxpayers",
-      "date": "2026-12-22T19:03:11Z"
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "description": "[BLEEPINGCOMPUTER] German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "date": "2026-12-22T18:50:58Z"
-    },
-    {
-      "title": "Punjab and Sind Bank flags attempted cyber attack, no losses",
-      "description": "[NEWSBYTES] Punjab & Sind Bank reported an attempted cybersecurity incident, stating that preliminary assessments revealed no financial loss to the bank or its customers.",
-      "url": "https://www.newsbytesapp.com/news/business/punjab-and-sind-bank-flags-attempted-cyber-attack-no-losses/tldr",
-      "date": "2026-12-22T18:39:38Z"
-    },
-    {
-      "title": "Punjab and Sind Bank detects attempted cybersecurity incident, says no financial loss",
-      "description": "[CNBC TV18] The public sector lender said the incident is not expected to have a material impact on its operations or business continuity. A detailed assessment is currently underway, and the bank is implementing appropriate remedial measures as required, it...",
-      "url": "https://www.cnbctv18.com/market/stocks/punjab-sind-bank-share-price-detects-attempted-cybersecurity-incident-says-no-financial-loss-20059191.htm",
-      "date": "2026-12-22T18:24:23Z"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "description": "[FEEDS] The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said...",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "date": "2026-12-22T17:42:41Z"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled....",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "date": "2026-12-22T17:31:20Z"
-    },
-    {
-      "title": "Banks step up cybersecurity checks after Rs 92",
-      "description": "[THE ECONOMIC TIMES] Banks are strengthening cybersecurity and internal controls after alleged fraud involving more than \u20b992 crore at Bank of Maharashtra. Officials say banks are reviewing technology systems, vendor connections, response plans and continuity...",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banks-tighten-cybersecurity-checks-after-92-crore-bank-of-maharashtra-fraud/articleshow/136958798.cms",
-      "date": "2026-12-22T17:21:26Z"
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "description": "[BLEEPINGCOMPUTER] Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "date": "2026-12-22T16:32:08Z"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "description": "[BLEEPINGCOMPUTER] The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "date": "2026-12-22T15:36:47Z"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep,...",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "date": "2026-12-22T14:53:38Z"
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "description": "[BLEEPINGCOMPUTER] The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "date": "2026-12-22T12:17:34Z"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "description": "[FEEDS] Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6,...",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "date": "2026-12-22T12:01:04Z"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "description": "[FEEDS] Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its MopMonk AI research unit for...",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "date": "2026-12-22T12:00:00Z"
-    },
-    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-22T12:00:00Z"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "description": "[FEEDS] OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside...",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "date": "2026-12-22T08:51:20Z"
     },
     {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
@@ -194,12 +206,6 @@
       "date": "2026-12-18T12:00:00Z"
     },
     {
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33640",
-      "date": "2026-12-18T03:05:10Z"
-    },
-    {
       "title": "New Cryptanalytic Results Against ECC",
       "description": "[SCHNEIER] Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek&#8217;s comments: If this...",
       "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
@@ -222,12 +228,6 @@
       "description": "[CISA] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-16T12:00:00Z"
-    },
-    {
-      "title": "AI Recovers Typing from Audio",
-      "description": "[SCHNEIER] Here&#8217;s someone who asked GPT Astra 6.3 to recover typing from a video. This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "date": "2026-12-15T12:03:49Z"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
