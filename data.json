@@ -1,11 +1,113 @@
 {
-  "updated": "2026-12-24 04:08:47 UTC",
+  "updated": "2026-12-24 12:57:28 UTC",
   "news": [
+    {
+      "title": "Anthropic\u2019s 222 Cryptography Research Results",
+      "description": "[SCHNEIER] Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren&#8217;t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "date": "2026-12-24T12:07:46Z"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "description": "[BLEEPINGCOMPUTER] Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "2026-12-24T10:50:25Z"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "description": "[BLEEPINGCOMPUTER] MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "date": "2026-12-24T09:49:51Z"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more...",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24T09:24:19Z"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "description": "[FEEDS] Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An...",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24T09:24:16Z"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "description": "[FEEDS] Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC...",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-24T06:32:03Z"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "description": "[FEEDS] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active...",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-24T05:48:28Z"
+    },
+    {
+      "title": "Most organisations in Australia do not expect AI to cut headcount, survey finds",
+      "description": "[HRM ASIA] Productivity gains are widely expected, but costs, skills shortages and cybersecurity risks are among the barriers to adoption, according to Ai Group.",
+      "url": "https://hrmasia.com/most-organisations-in-australia-do-not-expect-ai-to-cut-headcount-survey-finds/",
+      "date": "2026-12-24T00:30:23Z"
+    },
+    {
+      "title": "Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open",
+      "description": "[CBC.CA] Canadian Blood Services is alerting the public of a recent cybersecurity incident affecting the organization. In a release on Tuesday, it says it's responding to the incident and has taken immediate steps to contain it while working to restore...",
+      "url": "https://www.cbc.ca/news/canada/ottawa/canadian-blood-services-cybersecurity-incident-9.7473953",
+      "date": "2026-12-24T00:20:39Z"
+    },
+    {
+      "title": "Three cybersecurity predictions for 2027: Why defenders need to rethink their priorities",
+      "description": "[ITWIRE] If 2026 was the year AI fundamentally changed the economics of cybercrime, 2027 will be the year organisations are forced to rethink how they manage cyber risk.",
+      "url": "https://itwire.com/it-people-news/enterprise-staff/three-cybersecurity-predictions-for-2027-why-defenders-need-to-rethink-their-priorities",
+      "date": "2026-12-23T23:59:05Z"
+    },
+    {
+      "title": "Why Cybersecurity Is Becoming Critical for Banking Stocks?",
+      "description": "[THE FINANCIAL EXPRESS] Beyond asset quality and financial performance, cybersecurity is emerging as a key factor for banks amid rising digital transactions and cyber threats. Here's why it deserves attention.",
+      "url": "https://www.financialexpress.com/market/stock-insights/why-cybersecurity-is-becoming-critical-for-banking-stocks/4417804/",
+      "date": "2026-12-23T23:55:00Z"
+    },
+    {
+      "title": "Retailer warns personal info exposed",
+      "description": "[CP24 TORONTO] Ikea Canada is notifying customers about a data breach involving a third-party service provider, warning that some shoppers\u2019 personal information may have been exposed.",
+      "url": "https://www.cp24.com/news/canada/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
+      "date": "2026-12-23T22:23:49Z"
+    },
+    {
+      "title": "Retailer warns personal info exposed",
+      "description": "[BNN BLOOMBERG] Ikea Canada is notifying customers about a data breach involving a third-party service provider, warning that some shoppers\u2019 personal information may have been exposed.",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
+      "date": "2026-12-23T22:23:49Z"
+    },
+    {
+      "title": "Yotpo Data Breach: What to Know If You Got an Email Alert",
+      "description": "[KIPLINGER] The e-commerce platform disclosed a \"security incident\" that impacted the customers of many stores that use it.",
+      "url": "https://www.kiplinger.com/personal-finance/online-shopping/yotpo-data-breach-what-to-know-if-you-got-an-email-alert",
+      "date": "2026-12-23T22:14:12Z"
+    },
+    {
+      "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
+      "description": "[CNA] Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
+      "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
+      "date": "2026-12-23T22:00:00Z"
+    },
+    {
+      "title": "Hackers are adding codes to websites so they can steal your credit card - with Lowe\u2019s and Spectrum just hit",
+      "description": "[THE INDEPENDENT] A cybersecurity firm found seven methods hackers used to steal payment information or secretly connect shoppers\u2019 browsers to criminal-controlled computers",
+      "url": "https://www.independent.co.uk/us/money/hackers-credit-card-info-lowes-spectrum-b3107844.html",
+      "date": "2026-12-23T21:15:42Z"
+    },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "description": "[BLEEPINGCOMPUTER] Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "date": "2026-12-23T20:56:29Z"
+    },
+    {
+      "title": "French journalists data breach suspect arrested",
+      "description": "[THE STRAITS TIMES] French police arrest suspect over cyberattack that exposed personal data of nearly 157,000 journalists and others. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/world/europe/suspect-arrested-over-cyberattack-that-exposed-journalists-data-among-others",
+      "date": "2026-12-23T20:32:12Z"
     },
     {
       "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -36,102 +138,6 @@
       "description": "[FEEDS] Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of...",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "date": "2026-12-23T16:50:51Z"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "description": "[FEEDS] A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as...",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "date": "2026-12-23T16:09:00Z"
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "description": "[FEEDS] Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw...",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "date": "2026-12-23T15:43:25Z"
-    },
-    {
-      "title": "Newstalk and Today FM issue warning after Cash Machine data breach",
-      "description": "[EXTRA.IE] The Cash Machine competition at Newstalk, Today FM and other radio stations has been hacked, leaking the personal details of many customers.",
-      "url": "https://extra.ie/2026/12/23/news/newstalk-today-fm-cash-machine-hacked",
-      "date": "2026-12-23T15:41:02Z"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate...",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "date": "2026-12-23T15:29:06Z"
-    },
-    {
-      "title": "AI predictions for 2027: From superhuman AI to emergence of superintelligence, what experts fear is coming next",
-      "description": "[THE ECONOMIC TIMES] Experts see 2027 as a possible turning point for AI, with superhuman systems, cyberattacks, and workplace robots advancing together. Anthropic CEO Dario Amodei says such systems could arrive soon, and AI-led research may speed their creation....",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/ai-predictions-for-2027-from-superhuman-ai-to-emergence-of-superintelligence-what-experts-fear-is-coming-next/articleshow/136988701.cms",
-      "date": "2026-12-23T15:26:21Z"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "description": "[BLEEPINGCOMPUTER] Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "date": "2026-12-23T15:00:10Z"
-    },
-    {
-      "title": "Hackers Steal 18GB Data From Cybersecurity Company: What We Know",
-      "description": "[NDTV.COM] We won't be backing down. Intimidating us won't work, said CloudSEK CEO Rahul Sasi after the cyberattack.",
-      "url": "https://www.ndtv.com/business-news/cybersecurity-company-targeted-by-hackers-what-we-know-12505185",
-      "date": "2026-12-23T14:51:26Z"
-    },
-    {
-      "title": "The Unexpected Main Characters of AI in 2026",
-      "description": "[TIME] From Alice Huang to Alex Bores, these were the heroes and villains of cybersecurity, math, data centers and more this year.",
-      "url": "https://time.com/article/2026/12/23/ai-main-characters-2026/",
-      "date": "2026-12-23T14:51:18Z"
-    },
-    {
-      "title": "Microsoft: The Market Is Mispricing Copilot",
-      "description": "[SEEKING ALPHA] Microsoft's model-agnostic infrastructure enables Azure to monetize competing AI models, while cybersecurity revenues could reach $33 billion.",
-      "url": "https://seekingalpha.com/article/4979941-microsoft-the-market-is-mispricing-copilot",
-      "date": "2026-12-23T14:45:00Z"
-    },
-    {
-      "title": "N Chandrasekaran flags manufacturing, AI as Tata\u2019s 2027 priorities",
-      "description": "[THE FINANCIAL EXPRESS] The Tata Group plans increased investments in manufacturing, AI, and global expansion in 2027, aiming to create 500,000 jobs while addressing technological and cybersecurity challenges amid global uncertainty.",
-      "url": "https://www.financialexpress.com/business/news/n-chandrasekaran-flags-manufacturing-ai-as-tatas-2027-priorities/4417951/",
-      "date": "2026-12-23T14:36:56Z"
-    },
-    {
-      "title": "SouthGobi Resources Ltd.: SouthGobi Announces Cybersecurity Incident",
-      "description": "[FINANZNACHRICHTEN] HONG KONG / ACCESS Newswire / December 23, 2026 / SouthGobi Resources Ltd. (TSX-V:SGQ)(HK:1878) (\"SouthGobi\" or the \"Company\") announces that the Company detected a cybersecurity incident involving ransomware",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459682-southgobi-resources-ltd-southgobi-announces-cybersecurity-incident-200.htm",
-      "date": "2026-12-23T14:26:00Z"
-    },
-    {
-      "title": "RBI steps up bank cybersecurity checks after Bank of Maharashtra breach, flags 22 exploited vulnerabilities: Report",
-      "description": "[FIRSTPOST] Following the Bank of Maharashtra breach, the RBI has called for tighter security controls across banking IT infrastructure, internet-facing applications and third-party technology providers.",
-      "url": "https://www.firstpost.com/tech/rbi-steps-up-bank-cybersecurity-checks-after-bank-of-maharashtra-breach-flags-22-exploited-vulnerabilities-report-14068651.html",
-      "date": "2026-12-23T14:18:39Z"
-    },
-    {
-      "title": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness",
-      "description": "[BUSINESS STANDARD] Legacy technology infrastructure, rigid recruitment practices, talent shortages and lengthy procurement processes compound cybersecurity challenges for public sector banks",
-      "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html",
-      "date": "2026-12-23T14:05:52Z"
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "description": "[BLEEPINGCOMPUTER] Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "date": "2026-12-23T13:54:39Z"
-    },
-    {
-      "title": "Tata Sons Chairman Chandrasekaran asks employees to brace for prolonged volatility",
-      "description": "[THE INDIAN EXPRESS] Tata Sons chairman warns that the rapid expansion of AI was creating new cybersecurity vulnerabilities.",
-      "url": "https://indianexpress.com/article/business/tata-sons-n-chandrasekaran-new-year-ai-revenue-volatility-manufacturing-jobs-11018512/",
-      "date": "2026-12-23T13:47:04Z"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "description": "[FEEDS] A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain...",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "date": "2026-12-23T12:56:04Z"
     },
     {
       "title": "Anthropic\u2019s Offer to Fund Biology Research",
@@ -222,12 +228,6 @@
       "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-17T12:00:00Z"
-    },
-    {
-      "title": "Hacking the Law",
-      "description": "[SCHNEIER] In 2021 I first wrote about AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries....",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "date": "2026-12-16T12:02:57Z"
     },
     {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
