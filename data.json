@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-24 12:57:28 UTC",
-  "news": [
-    {
-      "title": "Anthropic\u2019s 222 Cryptography Research Results",
-      "description": "[SCHNEIER] Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren&#8217;t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-      "date": "2026-12-24T12:07:46Z"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "description": "[BLEEPINGCOMPUTER] Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "date": "2026-12-24T10:50:25Z"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "description": "[BLEEPINGCOMPUTER] MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "date": "2026-12-24T09:49:51Z"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more...",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "date": "2026-12-24T09:24:19Z"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "description": "[FEEDS] Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An...",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "date": "2026-12-24T09:24:16Z"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "description": "[FEEDS] Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC...",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "date": "2026-12-24T06:32:03Z"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "description": "[FEEDS] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active...",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "date": "2026-12-24T05:48:28Z"
-    },
-    {
-      "title": "Most organisations in Australia do not expect AI to cut headcount, survey finds",
-      "description": "[HRM ASIA] Productivity gains are widely expected, but costs, skills shortages and cybersecurity risks are among the barriers to adoption, according to Ai Group.",
-      "url": "https://hrmasia.com/most-organisations-in-australia-do-not-expect-ai-to-cut-headcount-survey-finds/",
-      "date": "2026-12-24T00:30:23Z"
-    },
-    {
-      "title": "Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open",
-      "description": "[CBC.CA] Canadian Blood Services is alerting the public of a recent cybersecurity incident affecting the organization. In a release on Tuesday, it says it's responding to the incident and has taken immediate steps to contain it while working to restore...",
-      "url": "https://www.cbc.ca/news/canada/ottawa/canadian-blood-services-cybersecurity-incident-9.7473953",
-      "date": "2026-12-24T00:20:39Z"
-    },
-    {
-      "title": "Three cybersecurity predictions for 2027: Why defenders need to rethink their priorities",
-      "description": "[ITWIRE] If 2026 was the year AI fundamentally changed the economics of cybercrime, 2027 will be the year organisations are forced to rethink how they manage cyber risk.",
-      "url": "https://itwire.com/it-people-news/enterprise-staff/three-cybersecurity-predictions-for-2027-why-defenders-need-to-rethink-their-priorities",
-      "date": "2026-12-23T23:59:05Z"
-    },
-    {
-      "title": "Why Cybersecurity Is Becoming Critical for Banking Stocks?",
-      "description": "[THE FINANCIAL EXPRESS] Beyond asset quality and financial performance, cybersecurity is emerging as a key factor for banks amid rising digital transactions and cyber threats. Here's why it deserves attention.",
-      "url": "https://www.financialexpress.com/market/stock-insights/why-cybersecurity-is-becoming-critical-for-banking-stocks/4417804/",
-      "date": "2026-12-23T23:55:00Z"
-    },
-    {
-      "title": "Retailer warns personal info exposed",
-      "description": "[CP24 TORONTO] Ikea Canada is notifying customers about a data breach involving a third-party service provider, warning that some shoppers\u2019 personal information may have been exposed.",
-      "url": "https://www.cp24.com/news/canada/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
-      "date": "2026-12-23T22:23:49Z"
-    },
-    {
-      "title": "Retailer warns personal info exposed",
-      "description": "[BNN BLOOMBERG] Ikea Canada is notifying customers about a data breach involving a third-party service provider, warning that some shoppers\u2019 personal information may have been exposed.",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
-      "date": "2026-12-23T22:23:49Z"
-    },
-    {
-      "title": "Yotpo Data Breach: What to Know If You Got an Email Alert",
-      "description": "[KIPLINGER] The e-commerce platform disclosed a \"security incident\" that impacted the customers of many stores that use it.",
-      "url": "https://www.kiplinger.com/personal-finance/online-shopping/yotpo-data-breach-what-to-know-if-you-got-an-email-alert",
-      "date": "2026-12-23T22:14:12Z"
-    },
-    {
-      "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
-      "description": "[CNA] Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
-      "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
-      "date": "2026-12-23T22:00:00Z"
-    },
-    {
-      "title": "Hackers are adding codes to websites so they can steal your credit card - with Lowe\u2019s and Spectrum just hit",
-      "description": "[THE INDEPENDENT] A cybersecurity firm found seven methods hackers used to steal payment information or secretly connect shoppers\u2019 browsers to criminal-controlled computers",
-      "url": "https://www.independent.co.uk/us/money/hackers-credit-card-info-lowes-spectrum-b3107844.html",
-      "date": "2026-12-23T21:15:42Z"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "description": "[BLEEPINGCOMPUTER] Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "date": "2026-12-23T20:56:29Z"
-    },
-    {
-      "title": "French journalists data breach suspect arrested",
-      "description": "[THE STRAITS TIMES] French police arrest suspect over cyberattack that exposed personal data of nearly 157,000 journalists and others. Read more at straitstimes.com.",
-      "url": "https://www.straitstimes.com/world/europe/suspect-arrested-over-cyberattack-that-exposed-journalists-data-among-others",
-      "date": "2026-12-23T20:32:12Z"
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "description": "[BLEEPINGCOMPUTER] Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "date": "2026-12-23T20:19:22Z"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "description": "[FEEDS] Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is...",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "date": "2026-12-23T19:36:16Z"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "description": "[BLEEPINGCOMPUTER] The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "date": "2026-12-23T18:33:14Z"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "description": "[BLEEPINGCOMPUTER] Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "date": "2026-12-23T17:40:49Z"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of...",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "date": "2026-12-23T16:50:51Z"
-    },
-    {
-      "title": "Anthropic\u2019s Offer to Fund Biology Research",
-      "description": "[SCHNEIER] This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "date": "2026-12-23T12:01:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-23T12:00:00Z"
-    },
-    {
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "description": "[ISC] Wireshark has a new feature: process metadata capture.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33650",
-      "date": "2026-12-23T08:24:03Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33652",
-      "date": "2026-12-23T02:00:02Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-22T12:00:00Z"
-    },
-    {
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
-      "description": "[ISC] Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid...",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "date": "2026-12-22T06:48:16Z"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33646",
-      "date": "2026-12-22T02:00:02Z"
-    },
-    {
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
-      "description": "[ISC] &#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "date": "2026-12-21T12:07:47Z"
-    },
-    {
-      "title": "Meta Spies on Muse Conversations",
-      "description": "[SCHNEIER] Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;interests&#8220;: We are introducing Interests, an optional new connector that enables...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "date": "2026-12-21T12:02:10Z"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "date": "2026-12-21T02:05:17Z"
-    },
-    {
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "description": "[SCHNEIER] The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you&#8217;re doing. One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221; As usual, you can also use...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "date": "2026-12-18T22:03:46Z"
-    },
-    {
-      "title": "AI Used to Recover Shredded Documents",
-      "description": "[SCHNEIER] This technology isn&#8217;t new, but now it&#8217;s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "date": "2026-12-18T12:01:55Z"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-18T12:00:00Z"
-    },
-    {
-      "title": "New Cryptanalytic Results Against ECC",
-      "description": "[SCHNEIER] Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek&#8217;s comments: If this...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "date": "2026-12-17T12:06:30Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-17T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-16T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-15T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-24 17:30 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "SiliconANGLE News"
+            },
+            "author": "Kyt Dotson",
+            "title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+            "description": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised \u20ac6.7 million, around $7.2 million, in a Series A round to expand into robotics and develop its next generation of prosthetics. Bac\u2026",
+            "url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/05_AH02_Tablet.jpg",
+            "publishedAt": "2026-12-23T17:15:04Z",
+            "content": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised 6.7 million, around $7.2 million, in a Series A round to expand into r\u2026 [+3490 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Daily Caller"
+            },
+            "author": "Libby Bandelin",
+            "title": "Insurance Companies Are Putting Members\u2019 Searches Up For Sale, Lawsuits Allege",
+            "description": "Health insurance companies may be sharing their sensitive data and medical search history with advertisers, sparking legal action against them.",
+            "url": "https://dailycaller.com/2026/12/23/class-action-privacy-lawsuit-schlichter-bogard-humana-cigna-blue-cross-blue-shield-elevance-health-kff/",
+            "urlToImage": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-172857022%2520(1).jpg",
+            "publishedAt": "2026-12-23T17:13:35Z",
+            "content": "Health insurance companies may be sharing their members sensitive data and medical search history with advertisers, sparking legal action against them.\r\nA set of class-action lawsuits has hit the fed\u2026 [+3039 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Ibtimes.com.au"
+            },
+            "author": "Tony Jackson",
+            "title": "Microsoft Stock Dips as Tech Giant Races Clock to Avoid First Losing Year Since 2022 Despite Top-Pick Calls",
+            "description": "Microsoft shares slipped 0.27% as the company sought to avoid its first annual loss since 2022, with investors watching year-end trading and upcoming Azure and AI spending results.",
+            "url": "https://www.ibtimes.com.au/microsoft-shares-race-erase-2026-loss-1881670",
+            "urlToImage": "https://d.ibtimes.com.au/en/full/1845820/microsoft-ai-chip.jpg?w=1600&h=900&q=88&f=112e367067de65961e606231ee3bfcf5",
+            "publishedAt": "2026-12-23T17:09:30Z",
+            "content": "Shares of Microsoft Corp. edged lower on Wednesday as the software giant tried to erase its 2026 loss in the final trading days of the year.\r\nThe stock was down 0.27% at $457.68 as of 11:40 a.m. ET.\r\u2026 [+2054 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Business Standard"
+            },
+            "author": "Ajay Tyagi, Rachana Baid",
+            "title": "India needs enforceable cybersecurity law for critical infrastructure",
+            "description": "India needs a binding cybersecurity law with clear accountability, mandatory incident reporting and stronger penalties to protect critical digital infrastructure from growing threats.",
+            "url": "https://www.business-standard.com/opinion/columns/india-needs-enforceable-cybersecurity-law-for-critical-infrastructure-126122301454_1.html",
+            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/23/full/1798045318-7298.jpg",
+            "publishedAt": "2026-12-23T17:03:55Z",
+            "content": "The increasing instances of cyberattacks and outages in public services paint a scary picture. The recent news of researchers at Anthropic reportedly discovering mathematical breakthroughs that could\u2026 [+6093 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "pymnts.com"
+            },
+            "author": "PYMNTS",
+            "title": "Small Business Credit Cards Have Room to Rethink Rewards",
+            "description": "The rewards small business owners earn by charging commercial expenses to personal credit cards give them a financial incentive to continue using these accounts, even when they qualify for business-specific credit products. For entrepreneurs who accumulate ai\u2026",
+            "url": "https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/",
+            "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/small-business-credit-cards.jpeg",
+            "publishedAt": "2026-12-23T17:00:24Z",
+            "content": "The rewards small business owners earn by charging commercial expenses to personal credit cards give them a financial incentive to continue using these accounts, even when they qualify for business-s\u2026 [+4469 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Janefriedman.com"
+            },
+            "author": null,
+            "title": "Barnes & Noble self-publishing portal remains down",
+            "description": "Publishers Lunch reported that the problem relates to a data breach at a third-party provider. It\u2019s unclear when the service will return.",
+            "url": "https://janefriedman.com/barnes-noble-self-publishing-portal-remains-down/",
+            "urlToImage": "https://janefriedman.com/wp-content/uploads/2025/02/Premium-Content-image.png",
+            "publishedAt": "2026-12-23T17:00:00Z",
+            "content": "Premium article\r\nThis article is part of Janes paid newsletter, which provides market intelligence to thousands of authors and publishing professionals. Subscribers get:\r\n<ul><li>\r\nWeekly news and an\u2026 [+665 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BusinessLine"
+            },
+            "author": "BL Bengaluru Bureau",
+            "title": "SEBI chief calls for evidence-led regulation, stronger AI safeguards in financial markets",
+            "description": "Addressing the India Finance Conference, Pandey highlighted regulatory reforms, expanding investor participation and emerging priorities for India\u2019s financial markets",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-chief-calls-for-evidence-led-regulation-stronger-ai-safeguards-in-financial-markets/article71849708.ece",
+            "urlToImage": "https://bl-i.thgim.com/public/incoming/ew97gb/article71850194.ece/alternates/LANDSCAPE_1200/Tuhin%20Kanta%20Pandey.jpg.jpeg",
+            "publishedAt": "2026-12-23T16:55:37Z",
+            "content": "Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Wednesday said regulation and economic growth should not be viewed as competing objectives, stressing that well-calibrated\u2026 [+2090 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Insurance Journal"
+            },
+            "author": null,
+            "title": "People Moves: Acrisure Re Int\u2019l Names Ross as MD; Starr Taps AIG\u2019s Freitag to Lead Casualty, Germany; Mapfre Announces Key Leadership Appointments, New Structure",
+            "description": "This edition of International People Moves details appointments at Acrisure Re, Starr and Mapfre. A summary of these new hires follows here. Acrisure Re Int\u2019l Names Ross as MD Acrisure Re, the reinsurance and capital solutions platform of global fintech \u2026",
+            "url": "https://www.insurancejournal.com/news/international/2026/12/23/897003.htm",
+            "urlToImage": "https://www.insurancejournal.com/app/uploads/2019/03/global-growth.jpg",
+            "publishedAt": "2026-12-23T16:50:17Z",
+            "content": "This edition of International People Moves details appointments at Acrisure Re, Starr and Mapfre.\r\nA summary of these new hires follows here.\r\nAcrisure Re Int\u2019l Names Ross as MD\r\nAcrisure Re, the rei\u2026 [+5152 chars]"
+        },
+        {
+            "source": {
+                "id": "techcrunch",
+                "name": "TechCrunch"
+            },
+            "author": "Sarah Perez",
+            "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | TechCrunch",
+            "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+            "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+            "urlToImage": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+            "publishedAt": "2026-12-23T16:43:29Z",
+            "content": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out th\u2026 [+2678 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Aclu.org"
+            },
+            "author": "jstanley",
+            "title": "The NSA Wants to Regulate Mathematical Research That Could Reveal Encryption Weaknesses",
+            "description": "Efforts to control research information are harmful and futile",
+            "url": "https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai",
+            "urlToImage": "https://assets.aclu.org/live/uploads/2026/12/Eerie-computer-terminal-Erica-Fischer-6709562449_d8d7b130f0_b.jpg",
+            "publishedAt": "2026-12-23T16:38:03Z",
+            "content": "Subscribe to the Free Future NewsletterOr get immediate notifications of new posts via SubstackFree Future home\r\nIn vague statements on December 2, the National Security Agency (joined by top tech co\u2026 [+16258 chars]"
+        }
+    ]
 }
