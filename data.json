@@ -1,11 +1,107 @@
 {
-  "updated": "2026-12-25 03:53:16 UTC",
+  "updated": "2026-12-25 11:14:43 UTC",
   "news": [
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "description": "[ISC] Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "date": "2026-12-25T10:15:10Z"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "description": "[FEEDS] Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set...",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "date": "2026-12-25T10:01:01Z"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "description": "[FEEDS] An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher...",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "2026-12-25T09:15:38Z"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "description": "[FEEDS] A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked...",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "date": "2026-12-25T06:53:34Z"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "description": "[FEEDS] A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered...",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "date": "2026-12-25T06:09:38Z"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions...",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "date": "2026-12-25T05:46:28Z"
+    },
+    {
+      "title": "NCCIA holds cybersecurity awareness walk in Lahore",
+      "description": "[THE NATION] LAHORE - The National Cyber Crime Investigation Agency (NCCIA), Lahore Zone, organised a cybersecurity awareness walk and a special ceremony to mark World Cyber",
+      "url": "https://www.nation.com.pk/25-Dec-2026/nccia-holds-cybersecurity-awareness-walk-lahore",
+      "date": "2026-12-24T20:49:00Z"
+    },
+    {
+      "title": "CrowdStrike Stock: Priced For Perfection And Positioned For It",
+      "description": "[SEEKING ALPHA] CrowdStrike's structural cybersecurity demand supports growth, but 15x sales requires 34% combined annual growth and market share to double.",
+      "url": "https://seekingalpha.com/article/4980254-crowdstrike-stock-priced-for-perfection-and-positioned-for-it",
+      "date": "2026-12-24T20:47:42Z"
+    },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "description": "[BLEEPINGCOMPUTER] Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "date": "2026-12-24T20:35:45Z"
+    },
+    {
+      "title": "Erie Insurance faces lawsuits after second data breach",
+      "description": "[ERIE TIMES-NEWS] Erie Insurance faces lawsuits after a second cybersecurity breach in 18 months exposed customers' personal data.",
+      "url": "https://www.goerie.com/story/news/local/2026/12/24/erie-insurance-faces-lawsuits-after-second-data-breach/93371099007/",
+      "date": "2026-12-24T19:38:14Z"
+    },
+    {
+      "title": "City won't negotiate with ransomware 'threat actors'",
+      "description": "[SOOTODAY] Unauthorized access was gained to about 3,000 user accounts on the city's virtual city hall online property tax service",
+      "url": "https://www.sootoday.com/local-news/city-wont-negotiate-with-ransomware-threat-actors-13169408",
+      "date": "2026-12-24T19:30:00Z"
+    },
+    {
+      "title": "Rajasthan shuts down official websites after early ransomware signs",
+      "description": "[NEWSBYTES] Rajasthan's government websites were taken offline after a suspected ransomware attack was detected, with cybersecurity teams preventing data loss by shutting down systems early.",
+      "url": "https://www.newsbytesapp.com/news/india/rajasthan-shuts-down-official-websites-after-early-ransomware-signs/tldr",
+      "date": "2026-12-24T18:58:51Z"
+    },
+    {
+      "title": "State portals offline after ransomware attack alert",
+      "description": "[DECCAN HERALD] Cyber attack threat: Official portals in Jaipur taken offline for security checks following a global wave targeting Microsoft-based platforms.",
+      "url": "https://www.deccanherald.com/india/rajasthan/rajasthan-pulls-the-plug-on-govt-websites-amid-ransomware-scare-4266880",
+      "date": "2026-12-24T18:47:07Z"
+    },
+    {
+      "title": "Fusion Cyber Nears Completion of 12th Consecutive Calendar Year Without a Successful Breach Among Fully Protected Clients",
+      "description": "[THE MANILA TIMES] The Montr\u00e9al cybersecurity firm reflects on how evolving cyber threats have transformed the protection of Canadian businesses since 2015",
+      "url": "https://www.manilatimes.net/2026/12/25/tmt-newswire/globenewswire/fusion-cyber-nears-completion-of-12th-consecutive-calendar-year-without-a-successful-breach-among-fully-protected-clients/2497427",
+      "date": "2026-12-24T18:37:52Z"
+    },
+    {
+      "title": "Fusion Cyber Nears Completion of 12th Consecutive Calendar Year Without a Successful Breach Among Fully Protected Clients",
+      "description": "[THE EXPOSITOR] The Montr\u00e9al cybersecurity firm reflects on how evolving cyber threats have transformed the protection of Canadian businesses since 2015MONTR\u00c9AL, Dec. 24,",
+      "url": "https://www.brantfordexpositor.ca/press-releases/globe-newswire/fusion-cyber-nears-completion-of-12th-consecutive-calendar-year-without-a-successful-breach-among-fully-protected-clients/",
+      "date": "2026-12-24T18:36:34Z"
+    },
+    {
+      "title": "Fusion Cyber Nears Completion of 12th Consecutive Calendar Year Without a Successful Breach Among Fully Protected Clients",
+      "description": "[THE NORTH BAY NUGGET] The Montr\u00e9al cybersecurity firm reflects on how evolving cyber threats have transformed the protection of Canadian businesses since 2015MONTR\u00c9AL, Dec. 24,",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/fusion-cyber-nears-completion-of-12th-consecutive-calendar-year-without-a-successful-breach-among-fully-protected-clients/",
+      "date": "2026-12-24T18:36:24Z"
+    },
+    {
+      "title": "Fusion Cyber Nears Completion of 12th Consecutive Calendar Year Without a Successful Breach Among Fully Protected Clients",
+      "description": "[THE LONDON FREE PRESS] The Montr\u00e9al cybersecurity firm reflects on how evolving cyber threats have transformed the protection of Canadian businesses since 2015MONTR\u00c9AL, Dec. 24,",
+      "url": "https://lfpress.com/press-releases/globe-newswire/fusion-cyber-nears-completion-of-12th-consecutive-calendar-year-without-a-successful-breach-among-fully-protected-clients/",
+      "date": "2026-12-24T18:36:14Z"
     },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -14,88 +110,16 @@
       "date": "2026-12-24T16:02:30Z"
     },
     {
-      "title": "AI reshapes IT\u2019s growth prospects for 2027",
-      "description": "[THE FINANCIAL EXPRESS] The Indian IT services industry faces a complex 2027 with modest growth amid rapid AI adoption, revenue deflation, and rising cybersecurity demand shaping new business opportunities.",
-      "url": "https://www.financialexpress.com/business/news/ai-reshapes-its-growth-prospects-for-2027/4418876/",
-      "date": "2026-12-24T15:40:34Z"
-    },
-    {
-      "title": "Bank of India detects cyber incident, suspends online fund transfers and beneficiary additions",
-      "description": "[THE ECONOMIC TIMES] Bank of India detected a cybersecurity incident involving credentials belonging to a few customers during transaction processing. The incident affected the transaction flow of its Universal Application, prompting suspension of banking services as a...",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms",
-      "date": "2026-12-24T15:03:37Z"
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella Warns AI Tilts Cybersecurity Battle in Criminals' Favor",
-      "description": "[BREITBART NEWS NETWORK] Microsoft CEO Satya Nadella used a lengthy social media post to warn that AI is making cyberattacks cheaper to launch and far more expensive to defend against, cautioning that the imbalance could impose a lasting financial burden on businesses...",
-      "url": "https://www.breitbart.com/tech/2026/12/24/microsoft-ceo-satya-nadella-warns-ai-tilts-cybersecurity-battle-in-criminals-favor/",
-      "date": "2026-12-24T15:02:42Z"
-    },
-    {
-      "title": "Nasscom urges U.S. to consider wider benefits of global technology operations",
-      "description": "[THE HINDU] Nasscom urges the U.S. to value global tech operations\u2019 broader economic benefits, warning restrictions could hinder AI leadership and cybersecurity goals.",
-      "url": "https://www.thehindu.com/business/Industry/nasscom-urges-us-to-consider-wider-benefits-of-global-technology-operations/article71852917.ece",
-      "date": "2026-12-24T14:44:43Z"
-    },
-    {
-      "title": "Nasscom on US offshoring review: Indian tech firms support US jobs, AI and cybersecurity",
-      "description": "[THE HINDU BUSINESS LINE] Nasscom argues US offshoring boosts innovation, jobs, and growth, urging Trump to factor global tech operations into policy decisions.",
-      "url": "https://www.thehindubusinessline.com/info-tech/nasscom-urges-trump-administration-to-consider-economic-benefits-of-us-tech-offshoring/article71852991.ece",
-      "date": "2026-12-24T14:33:58Z"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "description": "[FEEDS] The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs,...",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "date": "2026-12-24T14:09:37Z"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "description": "[FEEDS] A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks,...",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "date": "2026-12-24T14:06:20Z"
-    },
-    {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
       "description": "[BLEEPINGCOMPUTER] KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "date": "2026-12-24T14:00:43Z"
     },
     {
-      "title": "fidelity data breach cyberattack: Fidelity data breach cyberattack: 1.2 million customers' data exposed in major breach \u2013 Are US customers affected and how can they check their accounts?",
-      "description": "[THE ECONOMIC TIMES] Fidelity International data theft: Fidelity International's cyberattack has reportedly exposed the personal information of up to 1.2 million customers in the UK. The breach has raised concerns among US account holders about whether their details are...",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/fidelity-data-breach-cyberattack-1-2-million-customers-data-exposed-in-major-breach-are-us-customers-affected-and-how-can-they-check-their-accounts/articleshow/137017764.cms",
-      "date": "2026-12-24T13:58:49Z"
-    },
-    {
-      "title": "CSB Bank flags unauthorised transactions after suspected cyber incident; digital services restored",
-      "description": "[THE FINANCIAL EXPRESS] CSB Bank detects unauthorized transactions following a suspected cyber incident, highlighting growing cybersecurity risks for Indian banks amid rapid digital banking expansion and AI adoption concerns.",
-      "url": "https://www.financialexpress.com/business/banking-finance/csb-bank-flags-unauthorised-transactions-after-suspected-cyber-incident-digital-services-restored/4418818/",
-      "date": "2026-12-24T13:58:35Z"
-    },
-    {
-      "title": "IKEA confirms some customer details exposed following data breach at third-party provider",
-      "description": "[TECHRADAR] We can add IKEA to the growing list of Yotpo victims",
-      "url": "https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider",
-      "date": "2026-12-24T13:05:00Z"
-    },
-    {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "description": "[BLEEPINGCOMPUTER] Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "date": "2026-12-24T13:02:50Z"
-    },
-    {
-      "title": "driven hackers breach 4 major institutions, expose patients' medical records and retirees' personal data",
-      "description": "[THE ECONOMIC TIMES] AI-driven attacks hit four New York City entities, disrupting operations and exposing data. Queens Public Library reported outages, while NYC Health and Hospitals disclosed patient information exposure. Atticus Administration exposed data on up to...",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/just-a-preview-new-york-issues-dire-warning-as-ai-driven-hackers-breach-4-major-institutions-expose-patients-medical-records-and-retirees-personal-data/articleshow/137016134.cms",
-      "date": "2026-12-24T12:59:34Z"
-    },
-    {
-      "title": "Ikea Thailand customers affected by Yotpo data breach",
-      "description": "[BANGKOK POST] Ikea Thailand has reported a customer data breach involving Yotpo, a third-party product review and ratings service.",
-      "url": "https://www.bangkokpost.com/business/general/3378258/ikea-thailand-customers-affected-by-yotpo-data-breach",
-      "date": "2026-12-24T12:58:00Z"
     },
     {
       "title": "Anthropic\u2019s 222 Cryptography Research Results",
@@ -114,24 +138,6 @@
       "description": "[BLEEPINGCOMPUTER] MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "date": "2026-12-24T09:49:51Z"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more...",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "date": "2026-12-24T09:24:19Z"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "description": "[FEEDS] Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An...",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "date": "2026-12-24T09:24:16Z"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "description": "[FEEDS] Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC...",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "date": "2026-12-24T06:32:03Z"
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -192,12 +198,6 @@
       "description": "[SCHNEIER] Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;interests&#8220;: We are introducing Interests, an optional new connector that enables...",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "date": "2026-12-21T12:02:10Z"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "date": "2026-12-21T02:05:17Z"
     },
     {
       "title": "Friday Squid Blogging: Two Hours of Squid",
