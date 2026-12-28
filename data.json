@@ -1,6 +1,144 @@
 {
-  "updated": "2026-12-28 09:01:30 UTC",
+  "updated": "2026-12-28 20:27:45 UTC",
   "news": [
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "description": "[BLEEPINGCOMPUTER] Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "date": "2026-12-28T19:59:35Z"
+    },
+    {
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "description": "[FEEDS] Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a...",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "date": "2026-12-28T17:00:39Z"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud...",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "date": "2026-12-28T16:27:40Z"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "description": "[FEEDS] Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026,...",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "date": "2026-12-28T16:09:24Z"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "description": "[FEEDS] Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is...",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "date": "2026-12-28T16:04:50Z"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "description": "[FEEDS] Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To...",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "date": "2026-12-28T15:47:05Z"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "description": "[BLEEPINGCOMPUTER] Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "date": "2026-12-28T15:45:22Z"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "description": "[BLEEPINGCOMPUTER] Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "date": "2026-12-28T15:23:54Z"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "description": "[BLEEPINGCOMPUTER] Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "date": "2026-12-28T14:39:18Z"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "description": "[BLEEPINGCOMPUTER] Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "date": "2026-12-28T13:28:56Z"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "description": "[BLEEPINGCOMPUTER] Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "date": "2026-12-28T12:23:41Z"
+    },
+    {
+      "title": "Backdoor in Debian Linux",
+      "description": "[SCHNEIER] Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256...",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "date": "2026-12-28T12:03:41Z"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "description": "[CISA] CISA has added three new vulnerabilities to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-28T12:00:00Z"
+    },
+    {
+      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity",
+      "description": "[THE TRIBUNE] Customer protection, swift recovery of fraudulent transactions and uninterrupted banking services must remain the foremost priorities in the wake of cyber-related incidents reported by nine Indian banks since December 14, industry body ASSOCHAM said...",
+      "url": "https://www.tribuneindia.com/news/business/assocham-urges-rbi-govt-banks-to-unite-on-banking-cybersecurity/",
+      "date": "2026-12-28T08:22:37Z"
+    },
+    {
+      "title": "ASSOCHAM urges RBI, government, and banks to unite on banking cybersecurity",
+      "description": "[LOKMAT TIMES] ASSOCHAM urges RBI, government, and banks to unite on banking cybersecurity - New Delhi, December 28: Customer protection, swift recovery of fraudulent transactions, and uninterrupted banking services must remain the foremost ... Get Latest News on...",
+      "url": "https://www.lokmattimes.com/business/assocham-urges-rbi-government-and-banks-to-unite-on-banking-cybersecurity-a001-w01/",
+      "date": "2026-12-28T08:19:36Z"
+    },
+    {
+      "title": "Axis Bank Reports Cybersecurity Incident; Banking Services Unaffected",
+      "description": "[OUTLOOK MONEY] Axis Bank reported a cybersecurity incident in a December 27, 2026 regulatory filing. The lender said operations, digital banking and payment services remain unaffected as a detailed assessment continues.",
+      "url": "https://www.outlookmoney.com/banking/axis-bank-reports-cybersecurity-incident-says-banking-services-unaffected-joins-list-of-affected-lenders",
+      "date": "2026-12-28T08:15:41Z"
+    },
+    {
+      "title": "Assocham Calls for Joint Action to Bolster Cybersecurity in Banking",
+      "description": "[LOKMAT TIMES] Assocham Calls for Joint Action to Bolster Cybersecurity in Banking - New Delhi, Dec 28: In the wake of cyber-related incidents reported by nine Indian banks since December 14 this ... Get Latest News on Technology only on lokmattimes.com",
+      "url": "https://www.lokmattimes.com/technology/assocham-calls-for-joint-action-to-bolster-cybersecurity-in-banking-a001-w02/",
+      "date": "2026-12-28T08:08:34Z"
+    },
+    {
+      "title": "Artificial intelligence in Switzerland: four challenges for 2027",
+      "description": "[SWISSINFO (EN)] From the Geneva AI Summit to unemployment, cybersecurity and regulation: four artificial intelligence challenges facing Switzerland in 2027.",
+      "url": "https://www.swissinfo.ch/eng/ai-governance/artificial-intelligence-in-switzerland-four-challenges-for-2027/92566299",
+      "date": "2026-12-28T08:00:00Z"
+    },
+    {
+      "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+      "description": "[DEVDISCOURSE] Read more about Belgium's French speaking region's government hit by major cybersecurity incident on Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4026059-belgiums-french-speaking-regions-government-hit-by-major-cybersecurity-incident",
+      "date": "2026-12-28T07:34:13Z"
+    },
+    {
+      "title": "16% industry credit growth in FY28, plans to outperform",
+      "description": "[CNBC TV18] IndusInd Bank plans to grow faster than the industry in FY28, with a focus on vehicle finance, SME and retail lending. MD and CEO Rajiv Anand also outlines the bank's capital-raising plans, higher cybersecurity spending and concerns over rural...",
+      "url": "https://www.cnbctv18.com/business/companies/indusind-bank-outlook-industry-credit-growth-fy28-outperform-target-alpha-article-20061402.htm",
+      "date": "2026-12-28T07:31:51Z"
+    },
+    {
+      "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks",
+      "description": "[FIRSTPOST] A series of cyber incidents involving Indian banks has exposed vulnerabilities across the country's digital banking ecosystem. In an exclusive conversation with Firstpost, cybersecurity experts Mandar Patil and Hakimuddin Wadlawala explain why...",
+      "url": "https://www.firstpost.com/tech/rs-92-crore-fraud-dark-web-data-leak-why-indian-banks-are-facing-cyberattacks-14069469.html",
+      "date": "2026-12-28T07:29:28Z"
+    },
+    {
+      "title": "University of Arizona activates crisis response team after cybersecurity incident",
+      "description": "[HINDUSTAN TIMES] The University of Arizona has activated its Critical Incident Response Team after a December 24 cybersecurity incident.",
+      "url": "https://www.hindustantimes.com/world-news/us-news/university-of-arizona-activates-crisis-response-team-after-cybersecurity-incident-101798437367848.html",
+      "date": "2026-12-28T07:20:32Z"
+    },
+    {
+      "title": "US offshoring probe could offer buying opportunity in Indian IT stocks: Sandip Agarwal",
+      "description": "[CNBC TV18] India's GCC industry faces fresh uncertainty after the US announced a review of white-collar job offshoring. But industry leaders see limited long-term risks, while market experts believe AI adoption and cybersecurity could strengthen the growth...",
+      "url": "https://www.cnbctv18.com/market/indian-it-stocks-buying-opportunity-trump-offshoring-probe-dips-sovilos-sandip-agarwal-alpha-article-20061370.htm",
+      "date": "2026-12-28T07:16:10Z"
+    },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "description": "[FEEDS] A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested...",
@@ -8,124 +146,10 @@
       "date": "2026-12-28T05:46:55Z"
     },
     {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "description": "[FEEDS] An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding...",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "date": "2026-12-28T04:34:56Z"
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "description": "[FEEDS] A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out...",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "date": "2026-12-28T04:16:20Z"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "description": "[FEEDS] Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code....",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "date": "2026-12-28T03:49:24Z"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "description": "[FEEDS] Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits...",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "date": "2026-12-28T03:04:29Z"
-    },
-    {
-      "title": "Vodafone UK says a breach may have exposed some customers\u2019 bank details",
-      "description": "[TNW] Some emails about the Vodafone data breach listed bank account numbers and sort codes. The company says it found the intruder on 22 December.",
-      "url": "https://thenextweb.com/news/vodafone-uk-data-breach-bank-details-customers",
-      "date": "2026-12-27T20:10:15Z"
-    },
-    {
-      "title": "Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges",
-      "description": "[TIMES OF INDIA] Axis Bank, India's third-largest private lender, has disclosed in an exchange filing that it has detected a cybersecurity incident.",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/axis-bank-discloses-cybersecurity-incident-read-the-banks-disclosure-statement-to-stock-exchanges/articleshow/137090807.cms",
-      "date": "2026-12-27T19:38:00Z"
-    },
-    {
-      "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
-      "description": "[MONEYCONTROL] Upon detecting the incident, the bank 'promptly initiated necessary precautionary and remedial measures', according to the filing.",
-      "url": "https://www.moneycontrol.com/banking/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations-article-14112064.html",
-      "date": "2026-12-27T18:45:30Z"
-    },
-    {
-      "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027",
-      "description": "[THE ECONOMIC TIMES] India faces an evolving cybersecurity challenge as financial frauds, AI-powered attacks, deepfakes, ransomware and phishing threaten individuals and institutions. With cybercrime cases doubling between 2020 and 2024, the government is strengthening...",
-      "url": "https://economictimes.indiatimes.com/news/india/cybercrime-cases-double-in-india-ai-attacks-deepfakes-and-ransomware-pose-fresh-challenges-in-2027/articleshow/137089287.cms",
-      "date": "2026-12-27T18:22:14Z"
-    },
-    {
-      "title": "Blood lab data breach may have exposed private test results data of more than 2M patients",
-      "description": "[FOX 4 NEWS] A blood testing giant says a data breach in October may have exposed private data for millions of patients, including private test results and Social Security numbers.",
-      "url": "https://www.fox4news.com/news/quest-diagnostics-data-breach-2-million-patients",
-      "date": "2026-12-27T18:00:19Z"
-    },
-    {
-      "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
-      "description": "[BAYTODAY] Cybersecurity experts say Canadian companies need to adopt stronger security measures faster, following an incident that affected Rogers.",
-      "url": "https://www.baytoday.ca/national-news/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts-13173464",
-      "date": "2026-12-27T17:27:20Z"
-    },
-    {
-      "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
-      "description": "[SOOTODAY] Cybersecurity experts say Canadian companies need to adopt stronger security measures faster, following an incident that affected Rogers.",
-      "url": "https://www.sootoday.com/national-news/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts-13173464",
-      "date": "2026-12-27T17:27:20Z"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "description": "[BLEEPINGCOMPUTER] Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "date": "2026-12-27T16:40:59Z"
-    },
-    {
-      "title": "Army, federal partners release Defense Critical Infrastructure (DCI) Community Coordination Guide",
-      "description": "[EUROPE SAYS] On December 1, the U.S. Army, the Cybersecurity Infrastructure and Security Agency (CISA) and other federal partners released the Defense Critical",
-      "url": "https://www.europesays.com/3472000/",
-      "date": "2026-12-27T16:35:30Z"
-    },
-    {
-      "title": "Vodafone data breach: Mobile phone giant says some customer information accessed in cyber attack",
-      "description": "[EVENING STANDARD] Affected users at the telecoms giant were warned of the cyber attack on Sunday",
-      "url": "https://www.standard.co.uk/news/uk/vodafone-data-breach-cyber-attack-hack-b1310335.html",
-      "date": "2026-12-27T16:06:14Z"
-    },
-    {
-      "title": "Vodafone UK Hit By Cyber Attack, Confirms Customer Data Breach",
-      "description": "[NDTV PROFIT] Vodafone emphasised that the breach has been contained and that day-to-day services remain unaffected.",
-      "url": "https://www.ndtvprofit.com/technology/vodafone-uk-hit-by-cyber-attack-confirms-customer-data-breach-12518715",
-      "date": "2026-12-27T15:48:50Z"
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "description": "[BLEEPINGCOMPUTER] Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "date": "2026-12-27T15:37:46Z"
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "description": "[BLEEPINGCOMPUTER] Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "date": "2026-12-26T16:49:38Z"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "description": "[BLEEPINGCOMPUTER] Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "date": "2026-12-26T15:32:34Z"
-    },
-    {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "description": "[BLEEPINGCOMPUTER] Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "date": "2026-12-26T14:31:40Z"
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "description": "[FEEDS] Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10,...",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "date": "2026-12-26T08:47:44Z"
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "description": "[ISC] Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "date": "2026-12-27T09:37:43Z"
     },
     {
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
@@ -134,10 +158,10 @@
       "date": "2026-12-25T22:01:41Z"
     },
     {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "description": "[BLEEPINGCOMPUTER] Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "date": "2026-12-25T15:21:32Z"
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "description": "[ISC] Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "date": "2026-12-25T10:15:10Z"
     },
     {
       "title": "Anthropic\u2019s 222 Cryptography Research Results",
@@ -158,10 +182,34 @@
       "date": "2026-12-23T12:00:00Z"
     },
     {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "description": "[ISC] Wireshark has a new feature: process metadata capture.&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "date": "2026-12-23T08:24:03Z"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "date": "2026-12-23T02:00:02Z"
+    },
+    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-22T12:00:00Z"
+    },
+    {
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "description": "[ISC] Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid...",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "date": "2026-12-22T06:48:16Z"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "date": "2026-12-22T02:00:02Z"
     },
     {
       "title": "Meta Spies on Muse Conversations",
@@ -174,12 +222,6 @@
       "description": "[SCHNEIER] The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you&#8217;re doing. One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221; As usual, you can also use...",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "date": "2026-12-18T22:03:46Z"
-    },
-    {
-      "title": "AI Used to Recover Shredded Documents",
-      "description": "[SCHNEIER] This technology isn&#8217;t new, but now it&#8217;s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "date": "2026-12-18T12:01:55Z"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -198,12 +240,6 @@
       "description": "[CISA] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "date": "2026-12-16T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-15T12:00:00Z"
     }
   ]
 }
