@@ -1,245 +1,137 @@
 {
-  "updated": "2026-12-29 14:14:13 UTC",
-  "news": [
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "description": "[FEEDS] A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and...",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "date": "2026-12-29T12:46:39Z"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "description": "[FEEDS] Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub...",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "date": "2026-12-29T12:31:15Z"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "description": "[BLEEPINGCOMPUTER] Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "date": "2026-12-29T12:28:42Z"
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "description": "[FEEDS] The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and...",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "date": "2026-12-29T12:15:11Z"
-    },
-    {
-      "title": "On the AI Cryptography \u201cCrisis\u201d",
-      "description": "[SCHNEIER] I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "date": "2026-12-29T12:04:28Z"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-      "description": "[FEEDS] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to...",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "date": "2026-12-29T12:03:05Z"
-    },
-    {
-      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "description": "[ISC] &#x5b;This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33658",
-      "date": "2026-12-29T11:22:43Z"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "description": "[BLEEPINGCOMPUTER] Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "date": "2026-12-29T10:56:50Z"
-    },
-    {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "description": "[BLEEPINGCOMPUTER] The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "date": "2026-12-29T09:16:32Z"
-    },
-    {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "description": "[BLEEPINGCOMPUTER] Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "date": "2026-12-29T08:14:58Z"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "description": "[FEEDS] A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing...",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "date": "2026-12-29T07:50:25Z"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "description": "[FEEDS] Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now...",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "date": "2026-12-29T04:18:04Z"
-    },
-    {
-      "title": "Bandhan Bank Reports Cyber Incident, Takes Number Of Affected Indian Lenders To Nine; Jeevansathi, Zwayam Flag Data Breach",
-      "description": "[NDTV PROFIT] Bandhan Bank says banking services remain unaffected, while Info Edge reports unauthorised access to systems at Jeevansathi and Zwayam",
-      "url": "https://www.ndtvprofit.com/business/bandhan-bank-reports-cyber-incident-takes-number-of-affected-indian-lenders-to-nine-info-edges-jeevansathi-zwayam-report-data-breach-12524064",
-      "date": "2026-12-29T01:20:08Z"
-    },
-    {
-      "title": "Bandhan Bank detects cyber security incident, says banking services unaffected",
-      "description": "[THE ECONOMIC TIMES] Bandhan Bank detected a cybersecurity incident Monday, while banking and payment services remained unaffected overall. The bank said it took immediate steps and confirmed normal operations across its banking services. Preliminary assessment found no...",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bandhan-bank-detects-cyber-security-incident-says-banking-services-unaffected/articleshow/137125123.cms",
-      "date": "2026-12-29T01:15:45Z"
-    },
-    {
-      "title": "Japan\u2019s AI trade shifts toward small-cap software, cyber firms",
-      "description": "[THE JAPAN TIMES ] Investors are betting that growing adoption of the technology will boost earnings at cybersecurity and software firms.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/japan-ai-stock-small-cap/",
-      "date": "2026-12-29T01:09:22Z"
-    },
-    {
-      "title": "Social Security Numbers And Phone Numbers: What A Former CIBC Employee Allegedly Leaked Online",
-      "description": "[ZEROHEDGE] An Illinois man has filed a proposed class-action lawsuit against Chicago-based CIBC Bank USA over a data breach...",
-      "url": "https://www.zerohedge.com/personal-finance/social-security-numbers-and-phone-numbers-what-former-cibc-employee-allegedly",
-      "date": "2026-12-29T01:05:00Z"
-    },
-    {
-      "title": "Japan\u2019s AI trade shifts toward small",
-      "description": "[CNBC TV18] Japanese stock investors are targeting small-cap tech and cybersecurity firms like Amiya and Hennge to find new AI winners as large-cap valuations stretch.",
-      "url": "https://www.cnbctv18.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-20061791.htm",
-      "date": "2026-12-29T01:03:21Z"
-    },
-    {
-      "title": "Axis Bank reports cybersecurity incident, says no impact on operations",
-      "description": "[THE ECONOMIC TIMES] Axis Bank disclosed a cybersecurity incident, but said its review found no impact on operations or customer services. The reports come amid a wider wave: at least nine banks and an insurer flagged incidents or concerns over the past two weeks....",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-reports-cybersecurity-incident-says-no-impact-on-operations/articleshow/137125020.cms",
-      "date": "2026-12-29T01:01:55Z"
-    },
-    {
-      "title": "India police arrest couple after banks face rash of cyberattacks",
-      "description": "[THE STAR] Indian police have made arrests in connection with a cyberattack on the state-run Bank of Maharashtra, one of several recent cybersecurity incidents at the nation's lenders that underscore the challenges of securing India's increasingly digital...",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/india-police-arrest-couple-after-banks-face-rash-of-cyberattacks",
-      "date": "2026-12-29T01:00:00Z"
-    },
-    {
-      "title": "Fresh ransomware gangs fuel record attacks on Indian businesses",
-      "description": "[NEWSBYTES] In 2026, emerging hacker groups like CRAFTY FALCON targeted Indian multinationals, exploiting advanced AI toolkits and causing significant financial damage across various sectors.",
-      "url": "https://www.newsbytesapp.com/news/science/fresh-ransomware-gangs-fuel-record-attacks-on-indian-businesses/tldr",
-      "date": "2026-12-29T00:45:55Z"
-    },
-    {
-      "title": "Recruiters feel the heat as AI eats into hiring mandates",
-      "description": "[LIVEMINT] AI is reshaping recruitment: routine hiring is declining, mandates are down 20\u201330%, and firms are competing for fewer openings. Contract jobs are expanding faster than permanent roles, but specialized AI, cloud and cybersecurity positions remain in...",
-      "url": "https://www.livemint.com/industry/recruitment-firms-ai-hiring-mandates-11798451884438.html",
-      "date": "2026-12-29T00:30:14Z"
-    },
-    {
-      "title": "Stocks in news: Tata Motors, Ola Electric, IRCTC, Bharat Forge, CreditAccess Grameen, Indian Bank and Canara Bank",
-      "description": "[THE ECONOMIC TIMES] Indian equity benchmarks rose on Monday, with technology shares supporting gains as the Nifty closed at 25,391. NSE plans to introduce futures and options contracts on seven securities from January 27, 2027, subject to eligibility rules. Canara Bank...",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-motors-ola-electric-irctc-bharat-forge-creditaccess-grameen-indian-bank-and-canara-bank/articleshow/137120633.cms",
-      "date": "2026-12-29T00:30:00Z"
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "description": "[BLEEPINGCOMPUTER] Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "date": "2026-12-28T22:51:08Z"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "description": "[BLEEPINGCOMPUTER] Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "date": "2026-12-28T21:37:41Z"
-    },
-    {
-      "title": "Backdoor in Debian Linux",
-      "description": "[SCHNEIER] Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "date": "2026-12-28T12:03:41Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-28T12:00:00Z"
-    },
-    {
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "description": "[ISC] Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "date": "2026-12-27T09:37:43Z"
-    },
-    {
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "description": "[SCHNEIER] Scientists are warning that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-      "date": "2026-12-25T22:01:41Z"
-    },
-    {
-      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-      "description": "[ISC] Wireshark has a new, nifty feature: distribution statistics.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33654",
-      "date": "2026-12-25T10:15:10Z"
-    },
-    {
-      "title": "Anthropic\u2019s 222 Cryptography Research Results",
-      "description": "[SCHNEIER] Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren&#8217;t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-      "date": "2026-12-24T12:07:46Z"
-    },
-    {
-      "title": "Anthropic\u2019s Offer to Fund Biology Research",
-      "description": "[SCHNEIER] This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "date": "2026-12-23T12:01:00Z"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-23T12:00:00Z"
-    },
-    {
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "description": "[ISC] Wireshark has a new feature: process metadata capture.&#xd;",
-      "url": "https://isc.sans.edu/diary/rss/33650",
-      "date": "2026-12-23T08:24:03Z"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "description": "[ISC] (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33652",
-      "date": "2026-12-23T02:00:02Z"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-22T12:00:00Z"
-    },
-    {
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
-      "description": "[ISC] Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid...",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "date": "2026-12-22T06:48:16Z"
-    },
-    {
-      "title": "Meta Spies on Muse Conversations",
-      "description": "[SCHNEIER] Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;interests&#8220;: We are introducing Interests, an optional new connector that enables...",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "date": "2026-12-21T12:02:10Z"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-18T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-17T12:00:00Z"
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "description": "[CISA] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-16T12:00:00Z"
-    }
-  ]
+    "title": "Sentinel Protocol",
+    "tagline": "Perimeter Intelligence Sync",
+    "updated": "2026-12-29 18:29 UTC",
+    "news": [
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Marcus Mendes",
+            "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+            "description": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details.\n\n\n\n more\u2026",
+            "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-28T18:29:12Z",
+            "content": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details.\r\nNearly three years ago\u2026 [+2007 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": null,
+            "title": "Unknown ransomware ? .xmrlck extension ? Exchange Server encrypted",
+            "description": "Unknown ransomware \u0096 .xmrlck extension \u0096 Exchange Server encrypted - posted in Ransomware Help & Tech Support: Unknown ransomware \u2013 .xmrlck extension \u2013 Exchange Server encrypted\nOn December 27, 2026, our Microsoft Exchange 2019 server was affected by ransomwa\u2026",
+            "url": "https://www.bleepingcomputer.com/forums/t/820800/unknown-ransomware-xmrlck-extension-exchange-server-encrypted/",
+            "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+            "publishedAt": "2026-12-28T18:28:46Z",
+            "content": "owa_text_blue.png.zip \u00a0\u00a07.95KB\r\n\u00a0\u00a00 downloads\r\n\u00a0README_RESTORE.txt \u00a0\u00a02.18KB\r\n\u00a0\u00a02 downloads\r\n\u00a0README_RESTORE.txt \u00a0\u00a02.18KB\r\n\u00a0\u00a02 downloads\r\nOn December 27, 2026, our Microsoft Exchange 2019 server was a\u2026 [+1923 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": "ekontoswdb",
+            "title": "ransomware ? .xmrlck extension ? README_RESTORE.txt",
+            "description": "ransomware \u0096 .xmrlck extension \u0096 README_RESTORE.txt - posted in Ransomware Help & Tech Support: Unknown ransomware \u2013 .xmrlck extension \u2013 Exchange Server encrypted\nOn December 27, 2026, our Microsoft Exchange 2019 server was affected by ransomware.\nDetails:\n\n\n\u2026",
+            "url": "https://www.bleepingcomputer.com/forums/t/820800/ransomware-xmrlck-extension-readme-restoretxt/",
+            "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
+            "publishedAt": "2026-12-28T18:27:06Z",
+            "content": "owa_text_blue.png.zip \u00a0\u00a07.95KB\r\n\u00a0\u00a01 downloads\r\n\u00a0README_RESTORE.txt \u00a0\u00a02.18KB\r\n\u00a0\u00a04 downloads\r\n\u00a0README_RESTORE.txt \u00a0\u00a02.18KB\r\n\u00a0\u00a04 downloads\r\nOn December 27, 2026, our Microsoft Exchange 2019 server was a\u2026 [+1884 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Reuters",
+            "title": "Banks focus tech resources on cyber defenses as AI fuels hacking threats",
+            "description": "Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms. That scramble is likely to intensify, as advanced AI tools make it easier for hackers to identify vulnerabili\u2026",
+            "url": "https://nypost.com/2026/12/28/business/banks-focus-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153208326_34cc92.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-28T18:22:11Z",
+            "content": "Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms.\r\nThat scramble is likely to intensify, as advance\u2026 [+7876 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Insurance Journal"
+            },
+            "author": "Sonia Sirletti",
+            "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+            "description": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over the data breach. The incident compromised card data relating to about \u2026",
+            "url": "https://www.insurancejournal.com/news/international/2026/12/28/897215.htm",
+            "urlToImage": "https://www.insurancejournal.com/app/uploads/2026/12/nexi-pay-app-on-mobile-device-bloomberg-scaled.jpg",
+            "publishedAt": "2026-12-28T18:09:46Z",
+            "content": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over the data breach.\r\n\u2026 [+1216 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Reason"
+            },
+            "author": "Zach Weissmueller",
+            "title": "2027: Are We Doomed?",
+            "description": "In 1980, Julian Simon and Paul Ehrlich made a famous bet about resources and humanity's future. Would Simon win today?",
+            "url": "https://reason.com/video/2026/12/28/2027-are-we-doomed/",
+            "urlToImage": "https://reason.com/wp-content/uploads/2026/12/Doom-3-1200x675.jpg",
+            "publishedAt": "2026-12-28T18:00:25Z",
+            "content": "In 1980, two academics made a famous bet: Are we doomed?\r\nThe pessimist biologist Paul Ehrlich, author of the 1968 book The Population Bomb, didn't think the world could feed 7 billion people. \"The p\u2026 [+19121 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "SamMobile"
+            },
+            "author": "Abhijeet Mishra",
+            "title": "SamMobile Daily Recap, December 28, 2026: Galaxy Buds Active with ear hooks, Galaxy S27 launch timeframe, and more",
+            "description": "Samsung\u2019s upcoming audio products lead this recap, with our exclusive images of the Galaxy Buds Active earbuds and the Galaxy Studio headphones. We also have a better idea of when the Galaxy S27 series could launch, and there\u2019s a new sign that the S Pen could\u2026",
+            "url": "https://www.sammobile.com/news/sammobile-daily-recap-december-28-2026/",
+            "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/10/Galaxy-Tab-S12-review-SamMobile.jpg",
+            "publishedAt": "2026-12-28T17:59:05Z",
+            "content": "Samsung\u2019s upcoming audio products lead this recap, with our exclusive images of the Galaxy Buds Active earbuds and the Galaxy Studio headphones. \n\n\n\nWe also have a better idea of when the Galaxy S27 \u2026 [+4836 chars]"
+        },
+        {
+            "source": {
+                "id": "breitbart-news",
+                "name": "Breitbart News"
+            },
+            "author": "Lucas Nolan",
+            "title": "Florida Healthcare System Battles Cyberattack Powered by China's 'Artex' AI Hacking Tool",
+            "description": "Orlando Health, a Florida healthcare system, is still working to recover from a cyberattack that forced it to take IT systems offline on the evening of December 20, carried out with China's \"Artex\" AI hacking tool, which has been used in cyberattacks worldwid\u2026",
+            "url": "https://www.breitbart.com/tech/2026/12/28/florida-healthcare-system-battles-cyberattack-powered-by-chinas-artex-ai-hacking-tool/",
+            "urlToImage": "https://media.breitbart.com/media/2026/12/China-AI-attack-tool-Artex-640x335.jpg",
+            "publishedAt": "2026-12-28T17:50:52Z",
+            "content": "<ul><li>Orlando Health took select systems offline after a December 20 cyberattack it attributed to Artex, an AI-enabled hacking tool, and said full recovery could take days or weeks.</li><li>Emergen\u2026 [+4969 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pypi.org"
+            },
+            "author": null,
+            "title": "apiverve-cvelookup added to PyPI",
+            "description": "CVE Lookup returns a vulnerability by its CVE id: description, status, dates, severity, CVSS score, CWE weaknesses and whether it is known to be exploited (CISA KEV). Search by product or vendor, filtered by severity or year. Paid plans add every CVSS vector \u2026",
+            "url": "https://pypi.org/project/apiverve-cvelookup/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-28T17:38:16Z",
+            "content": "CVE Lookup returns a vulnerability by its CVE id: description, status, dates, severity, CVSS score, CWE weaknesses and whether it is known to be exploited (CISA KEV). Search by product or vendor, fil\u2026 [+9094 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Business Standard"
+            },
+            "author": "Reuters",
+            "title": "Standard Chartered hit by second outage this month across Asia, Africa",
+            "description": "Technical glitches hit digital banking across four markets; lender rules out cybersecurity breach",
+            "url": "https://www.business-standard.com/companies/news/standard-chartered-hit-by-second-outage-this-month-across-asia-africa-126122801385_1.html",
+            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/06/full/1786011012-8063.JPG",
+            "publishedAt": "2026-12-28T17:36:52Z",
+            "content": "Standard Chartered said on Monday it was experiencing technical difficulties affecting access to online and mobile banking services across markets including Singapore, Hong Kong, Malaysia and Kenya, \u2026 [+1116 chars]"
+        }
+    ]
 }
